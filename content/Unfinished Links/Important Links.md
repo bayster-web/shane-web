@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Important Links.md
 created: 2026-11-19T23:06:23.209Z
-modified: 2026-10-07T11:42:19.667Z
-published: 2026-10-07T11:42:19.667Z
+modified: 2026-11-29T08:43:46.575Z
+published: 2026-11-29T08:43:46.575Z
 ---
 
 [[Logan Paul]] > [[Impaulsive]] Podcast > Donald Trump
@@ -28,11 +28,11 @@ Mark Cuban > Movies under **Magnet Releasing / Magnolia Pictures / 2929 Entertai
 
 ---
 
-[[Zohran Mamdani]] > Several TikTok shows (Gaydar, Subway Takes, Keep The Meter Running) -- [[Zohran Mamdani]] > [[Gaydar]] > [[Jinkx Monsoon]] > Smosh > [[Shane Dawson]]
+[[Zohran Mamdani]] > Several TikTok shows ([[Gaydar]], Subway Takes, Keep The Meter Running) -- [[Zohran Mamdani]] > [[Gaydar]] > [[Jinkx Monsoon]] > Smosh > [[Shane Dawson]]
 
 ---
 
-[[American High Shorts]] > Gaydar > Jinkx Monsoon > Smosh > Shane Dawson
+[[American High Shorts]] > [[Gaydar]] > Jinkx Monsoon > Smosh > Shane Dawson
 [[American High Shorts]] > Randall Park >
 [[American High Shorts]] > Grace Reiter > [[Saturday Night Live]] > Trisha Paytas > Shane Dawson
 

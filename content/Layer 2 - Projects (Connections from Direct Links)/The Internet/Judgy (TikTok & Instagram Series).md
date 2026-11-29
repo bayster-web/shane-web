@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Judgy (TikTok & Instagram Series).md
 created: 2026-11-19T23:06:22.561Z
-modified: 2026-10-29T21:33:00.435Z
-published: 2026-10-29T21:33:00.435Z
+modified: 2026-11-29T08:43:44.085Z
+published: 2026-11-29T08:43:44.085Z
 ---
 
 # Internet / Smaller Celebrities and Comedians
@@ -33,7 +33,7 @@ Jake Cornell
 Marty Miller - José Cuervo Sponsored Post
 Melissa Rich
 Rob Pepp - Native Sponsored Post
-Noah Miller (also did Gaydar)
+Noah Miller (also did [[Gaydar]])
 chromonicci
 SideQuestz
 Grace Johnson

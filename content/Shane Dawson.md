@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-11-19T23:06:23.445Z
-modified: 2026-11-08T15:09:31.030Z
-published: 2026-11-08T15:09:31.030Z
+modified: 2026-11-27T09:04:16.499Z
+published: 2026-11-27T09:04:16.499Z
 ---
 
 # _People Shane has directly worked with, in one way or another:_
@@ -121,6 +121,7 @@ published: 2026-11-08T15:09:31.030Z
 
 # Products / Companies that have sponsored Shane Dawson
 
+[[Aura Frames]] (via The Shane Dawson Podcast - https://www.youtube.com/watch?v=rKF85w1GbMQ)
 [[Babbel]] (via The Shane Dawson Podcast)
 [[BarkBox]] (via Shane Dawson video (We Got Another Dog!))
 [[Best Fiends]] (app) - (via Shane Dawson video (Boyfriend Punk Edits In Real Life))

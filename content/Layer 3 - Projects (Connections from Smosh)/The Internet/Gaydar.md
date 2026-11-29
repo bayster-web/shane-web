@@ -2,51 +2,73 @@
 publish: true
 permalink: /Layer 3 - Projects (Connections from Smosh)/The Internet/Gaydar.md
 created: 2026-11-19T23:06:23.047Z
-modified: 2026-11-19T15:35:35.424Z
-published: 2026-11-19T15:35:35.424Z
+modified: 2026-11-29T09:24:32.286Z
+published: 2026-11-29T09:24:32.286Z
 ---
 
+Aliyah's Interlude
+[[Amber Riley]] ([[Glee]])
+[[Amber Singletary]]
+Anneli Maley (WNBA Player)
+[[Ariana Madix]] ([[Love Island (US)]] / [[Vanderpump Rules]] Host)
+Ashton Ray
+[[Becky G]] (Musician)
 [[BenDeLaCreme]]
-[[Gianmarco Soresi]]
-[[Jinkx Monsoon]]
-Pearlmania500
-MattXIV (Matt Bernstein)
-[[Sasha Colby]]
-Nimay Ndolo
+[[Bianca Del Rio]]
+[[Brandi Carlile]]
+Bryan Safi ([[9-1-1 Franchise]])
 [[Caleb Hearon]]
-[[Vivian Wilson]] ([[Elon Musk]]'s estranged trans daughter)
-[[Dylan Mulvaney]]
-Trevor Wallace
-[[Joel Kim Booster]]
-[[King Princess]]
-[[VanillaMace]]
+Catherine McCafferty (did [[Game Changer]])
+[[Chappel Roan]]
+[[Dan and Phil - Dan Howell and Phil Lester]]
 [[Drew Afualo]]
+[[Dylan Mulvaney]]
+Emily Gracin (known online as emgracedawg)
+Emma Willmann
+[[Gianmarco Soresi]]
 Grace O'Malley
 Grace Reiter - [[American High Shorts]] & [[Saturday Night Live]]
-Ashton Ray
-Spencewuah
-Joe Santagato - [[Basement Yard]]
-soupytime
+Harvey Guillén ([[What We Do In The Shadows]])
 hellotefi
-Aliyah's Interlude
-Noah Miller
-[[Amber Singletary]]
-[[Lucy Dacus]]
-[[Towa Bird]]
-[[Chappel Roan]]
-[[Reneé Rapp]]
-[[Zohran Mamdani]]
 [[Jari Jones]]
-[[Justice Smith]]
-[[Sam Smith]]
 [[Jensen McRae]]
-[[Slayyyter]]
-[[Ariana Madix]] (Love Island US Host)
-[[Brandi Carlile]]
-[[Syd (singer)]]
-Rachel Dratch (SNL)
+[[Jinkx Monsoon]]
+[[Joel Kim Booster]]
+Joe Santagato - [[Basement Yard]]
+[[Justice Smith]]
+[[kandy Muse]]
+Kevin Aviance
+[[King Princess]]
+Lilia Buckingham
+Lisa Barlow - [[Real Housewives Franchise]] (Real Housewives of Salt Lake City)
+[[Lucy Dacus]]
+Max Isaacs ([[Marty Supreme]])
+MattXIV (Matt Bernstein)
+Melissa King ([[Top Chef]])
+MUNA (Band)
+Nimay Ndolo
+Noah Miller
 [[Orville Peck]]
-[[Tinashe]]
+Pearlmania500
+[[Peppermint]]
 [[PinkPantheress]]
-[[Shayne Topp]] - [[Smosh]]
-[[Dan and Phil - Dan Howell and Phil Lester]]
+Rachel Dratch (SNL)
+[[Rei Ami]] ([[KPOP Demon Hunters]])
+Remi Wolf ([[American Idol]])
+[[Reneé Rapp]]
+Roz Hernandez
+[[Sam Smith]]
+[[Sasha Colby]]
+[[Slayyyter]]
+[[Smosh]] - [[Shayne Topp]], [[Angela Giarratana]], [[Jacklyn Uweh]],
+soupytime
+Spencewuah (Spencer Hunt)
+[[Syd (singer)]]
+[[Tinashe]]
+[[Towa Bird]]
+Trevor Wallace
+[[VanillaMace]]
+[[Vivian Wilson]] ([[Elon Musk]]'s estranged trans daughter)
+[[Zohran Mamdani]]
+Yedoye Travis
+Renée Imperato
