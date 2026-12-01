@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Shelby Young.md
 created: 2026-11-19T23:06:22.440Z
-modified: 2026-11-19T23:18:06.212Z
-published: 2026-11-19T23:18:06.212Z
+modified: 2026-11-30T23:29:27.372Z
+published: 2026-11-30T23:29:27.372Z
 tags:
   - Smosh
   - DateEverything
@@ -84,6 +84,7 @@ Game Over, Man!
 God of War Ragnarök
 God of War Sons of Sparta
 Going to California
+[[Grand Theft Auto Franchise]] - Grand Theft Auto VI
 [[Guardians of the Galaxy Vol. 3 (2023 - MCU)]]
 Guardian Tales
 [[Hacks]]

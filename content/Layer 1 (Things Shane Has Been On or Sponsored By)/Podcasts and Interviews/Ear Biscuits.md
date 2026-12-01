@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/Ear Biscuits.md
 created: 2026-11-19T23:06:22.401Z
-modified: 2026-10-21T11:17:37.608Z
-published: 2026-10-21T11:17:37.608Z
+modified: 2026-12-01T07:31:50.689Z
+published: 2026-12-01T07:31:50.689Z
 tags:
   - ShaneOn
 ---
@@ -39,7 +39,7 @@ George Watsky
 [[GloZell Green]]
 [[Grace Helbig]]
 Hank Green
-Hannah Hart
+[[Hannah Hart]]
 Harley Morenstein
 [[iJustine (Justine Ezarik)]]
 Iman Crosson
@@ -92,7 +92,7 @@ Steve Zaragoza
 Stevie Wynne Levine & Alex Punch
 Stevie Wynne Levine & Kevin Kostelnik
 [[Tay Zonday]]
-The Fine Brothers
+[[The Fine Brothers]]
 The Gregory Brothers
 [[Toby Turner (Tobuscus)]]
 [[TomSka]]

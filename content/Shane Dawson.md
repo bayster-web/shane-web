@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-11-19T23:06:23.445Z
-modified: 2026-11-27T09:04:16.499Z
-published: 2026-11-27T09:04:16.499Z
+modified: 2026-12-01T07:31:49.663Z
+published: 2026-12-01T07:31:49.663Z
 ---
 
 # _People Shane has directly worked with, in one way or another:_
@@ -85,6 +85,7 @@ published: 2026-11-27T09:04:16.499Z
 - [[Wilmer Valderrama]] (Interviewed by Shanaynay on Shane's channel)
 - [[Zachary Quinto]] (via The Chair (documentary series, that filmed the making of his movie Not Cool, _which Zachary Quinto had his name removed off of._))
 - [[Sandra Lee (Dr. Pimple Popper)]] (via Shane and Friends Podcast)
+- [[The Fine Brothers]] (via several sketches together, HeyItsMillie and YouTubers React)
 
 ## Direct Links (Shane has appeared or worked on these things):
 
@@ -102,7 +103,7 @@ published: 2026-11-27T09:04:16.499Z
 - [[Larry King]] (via Larry King interviewing Shane Dawson)
 - [[LEGO]] Batman & Spider-Man Movie 2 (forrestfire101)
 - Mom's Basement (Faze Banks & Keemstar podcast)
-- My Drunk Kitchen (Hannah Hart webseries)
+- My Drunk Kitchen ([[Hannah Hart]] webseries)
 - MyMusic
 - Not Cool ([[Dance Central]] heavy product placement)
 - Not Too Deep with Grace Helbig (podcast)

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
 created: 2026-11-19T23:06:22.560Z
-modified: 2026-10-21T11:17:40.713Z
-published: 2026-10-21T11:17:40.713Z
+modified: 2026-12-01T07:31:50.125Z
+published: 2026-12-01T07:31:50.125Z
 tags:
   - ShaneLinks
   - GMM
@@ -170,7 +170,7 @@ Glenn Rottmann
 [[Gus Johnson]]
 H3H3Productions
 Hank Green & John Green
-Hannah Hart
+[[Hannah Hart]]
 [[iJustine (Justine Ezarik)]]
 Jack Conte and Nataly Dawn (Pomplamoose)
 [[Jacksepticeye]]

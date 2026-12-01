@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - YouTubers.md
 created: 2026-11-19T23:06:22.403Z
-modified: 2026-10-21T11:11:38.383Z
-published: 2026-10-21T11:11:38.383Z
+modified: 2026-12-01T07:30:05.641Z
+published: 2026-12-01T07:30:05.641Z
 tags:
   - ShaneOn
   - Smosh
@@ -107,7 +107,7 @@ Syd & Olivia (Ex-Writers and Podcasters)
 [[Ted Nivision]]
 The Bath Boys
 [[The Completionist]]
-The Fine Brothers
+[[The Fine Brothers]]
 [[TheOdd1sOut]]
 [[The Slow Mo Guys]] (Smoshcast)
 [[The Try Guys]] (2nd Try)
