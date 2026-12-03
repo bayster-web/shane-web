@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Keith David.md
 created: 2026-11-19T23:06:22.394Z
-modified: 2026-11-24T18:06:02.529Z
-published: 2026-11-24T18:06:02.529Z
+modified: 2026-12-03T04:06:35.643Z
+published: 2026-12-03T04:06:35.643Z
 tags:
   - DirectShane
 ---
@@ -407,3 +407,4 @@ Where the Heart Is
 Woke
 You Might Be the Killer
 [[Young Justice]]
+[[President Curtis]]

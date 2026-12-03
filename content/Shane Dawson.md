@@ -2,9 +2,11 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-11-19T23:06:23.445Z
-modified: 2026-12-01T07:31:49.663Z
-published: 2026-12-01T07:31:49.663Z
+modified: 2026-12-03T08:58:59.251Z
+published: 2026-12-03T08:58:59.251Z
 ---
+
+Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
 
 # _People Shane has directly worked with, in one way or another:_
 
@@ -86,6 +88,7 @@ published: 2026-12-01T07:31:49.663Z
 - [[Zachary Quinto]] (via The Chair (documentary series, that filmed the making of his movie Not Cool, _which Zachary Quinto had his name removed off of._))
 - [[Sandra Lee (Dr. Pimple Popper)]] (via Shane and Friends Podcast)
 - [[The Fine Brothers]] (via several sketches together, HeyItsMillie and YouTubers React)
+- [[Madelaine Petsch]] -  (via this video with Shane and Ryland, on Ryland's channel) - https://www.youtube.com/watch?v=ttAi3PUpPo4&
 
 ## Direct Links (Shane has appeared or worked on these things):
 

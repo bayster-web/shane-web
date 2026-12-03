@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Fred Tatasciore.md
 created: 2026-11-19T23:06:22.434Z
-modified: 2026-11-24T18:10:42.654Z
-published: 2026-11-24T18:10:42.654Z
+modified: 2026-12-03T04:06:11.045Z
+published: 2026-12-03T04:06:11.045Z
 tags:
   - DateEverything
   - Fortnite
@@ -359,6 +359,7 @@ Pluto
 Poupelle of Chimney Town
 [[Mighty Morphin Power Rangers]] - Power Rangers
 [[Predator (Franchise)]] - Predator: Concrete Jungle
+[[President Curtis]]
 Pretzel and the Puppies
 Primal
 [[Prince of Persia (Franchise)]] - Prince of Persia, Prince of Persia: The Forgotten Sands
@@ -562,3 +563,4 @@ Yellowbird
 Zatch Bell!
 Zatch Bell! Mamodo Fury
 Zombeavers
+[[The One Piece]]
