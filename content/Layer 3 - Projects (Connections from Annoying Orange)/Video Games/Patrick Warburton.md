@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Video Games/Patrick Warburton.md
 created: 2026-11-19T23:06:22.745Z
-modified: 2026-11-19T23:20:22.423Z
-published: 2026-11-19T23:20:22.423Z
+modified: 2026-12-04T09:16:26.589Z
+published: 2026-12-04T09:16:26.589Z
 tags:
   - AnnoyingOrange
 ---
@@ -151,7 +151,7 @@ The Soup
 [[The Twilight Zone]]
 [[The Venture Bros]]
 The Venture Bros.: Radiant Is the Blood of the Baboon Heart
-The Wedding Year
+[[The Wedding Year]]
 [[The Wild]]
 The Woman Chaser
 The X's

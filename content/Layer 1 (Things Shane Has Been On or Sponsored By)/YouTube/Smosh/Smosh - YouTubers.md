@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - YouTubers.md
 created: 2026-11-19T23:06:22.403Z
-modified: 2026-12-01T07:30:05.641Z
-published: 2026-12-01T07:30:05.641Z
+modified: 2026-12-04T09:23:58.462Z
+published: 2026-12-04T09:23:58.462Z
 tags:
   - ShaneOn
   - Smosh
@@ -64,7 +64,7 @@ j aubrey
 Jujimufu
 [[KallMeKris]]
 [[Katie Marovitch]] ([[Dropout (streaming service)]])
-Laina (Overly Attached Girlfriend Meme)
+[[Laina (Overly Attached Girlfriend Meme)]]
 [[LDShadowLady]]
 [[Linus Tech Tips]]
 [[Ludwig (streamer)]]

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Reality TV/American Idol.md
 created: 2026-11-19T23:06:22.711Z
-modified: 2026-11-25T07:37:21.016Z
-published: 2026-11-25T07:37:21.016Z
+modified: 2026-12-04T10:40:17.575Z
+published: 2026-12-04T10:40:17.575Z
 tags:
   - AnnoyingOrange
 ---
@@ -17,7 +17,7 @@ Carrie Underwood (Season 4 Winner)
 Fantasia Barrino (Season 3 Winner)
 Jordin Sparks (Season 6 Winner)
 Jennifer Hudson (Season 3 Finalist)
-Adam Lambert (Season 8 Runner-Up)
+[[Adam Lambert]] (Season 8 Runner-Up)
 Chris Daughtry (Season 4 Finalist)
 Clay Aiken (Season 2 Runner-Up)
 [[David Archuleta]] (season 7, runner-up)

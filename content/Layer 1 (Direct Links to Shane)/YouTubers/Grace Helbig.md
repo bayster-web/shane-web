@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Grace Helbig.md
 created: 2026-11-19T23:06:22.385Z
-modified: 2026-12-03T23:54:50.709Z
-published: 2026-12-03T23:54:50.709Z
+modified: 2026-12-04T09:16:27.292Z
+published: 2026-12-04T09:16:27.292Z
 tags:
   - DirectShane
 ---
@@ -24,6 +24,6 @@ TableTop (Will Wheaton Tabletop Games Show)
 The [[Late Late Show with James Corden]]
 The Nightly Show with Larry Wilmore
 The [[Rooster Teeth]] Podcast
-The Wedding Year
+[[The Wedding Year]]
 [[Trolls]]
 [[The Most Popular Girls in School]]
