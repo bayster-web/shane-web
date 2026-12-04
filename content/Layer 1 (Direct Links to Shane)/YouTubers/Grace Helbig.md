@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Grace Helbig.md
 created: 2026-11-19T23:06:22.385Z
-modified: 2026-09-05T07:06:12.322Z
-published: 2026-09-05T07:06:12.322Z
+modified: 2026-12-03T23:54:50.709Z
+published: 2026-12-03T23:54:50.709Z
 tags:
   - DirectShane
 ---
@@ -26,3 +26,4 @@ The Nightly Show with Larry Wilmore
 The [[Rooster Teeth]] Podcast
 The Wedding Year
 [[Trolls]]
+[[The Most Popular Girls in School]]

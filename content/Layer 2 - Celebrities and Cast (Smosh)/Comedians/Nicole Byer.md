@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer.md
 created: 2026-11-19T23:06:22.438Z
-modified: 2026-09-30T09:20:37.012Z
-published: 2026-09-30T09:20:37.012Z
+modified: 2026-12-03T23:56:06.941Z
+published: 2026-12-03T23:56:06.941Z
 tags:
   - Smosh
 ---
@@ -95,7 +95,7 @@ Cursed Friends
 Blaze and the Monster Machines
 [[The Muppets]] Mayhem
 Ten Year Old Tom
-Survival of the Thickest
+[[Survival of the Thickest]]
 [[Scooby-Doo Franchise]] - [[Velma]]
 Dinner Time Live with David Chang
 [[Star Trek Franchise]] - Star Trek: Lower Decks

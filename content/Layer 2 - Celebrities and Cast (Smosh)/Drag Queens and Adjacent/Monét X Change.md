@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Drag Queens and Adjacent/Monét X Change.md
 created: 2026-11-19T23:06:22.442Z
-modified: 2026-11-24T19:37:10.527Z
-published: 2026-11-24T19:37:10.527Z
+modified: 2026-12-03T23:56:07.780Z
+published: 2026-12-03T23:56:07.780Z
 tags:
   - Smosh
 ---
@@ -41,7 +41,7 @@ Dr. Jackie: Unlicensed Therapist
 [[The Simpsons]]
 [[RuPaul's Drag Race]] All Stars (Season 9)
 [[Everybody Hates Chris]] - [[Everybody Still Hates Chris]]
-Survival of the Thickest
+[[Survival of the Thickest]]
 [[The Traitors (US)]]
 Daniel's Desk
 Monét's Herstory X Change
