@@ -7,7 +7,7 @@
 [[Tenet]]
 Mickey 17
 Die My Love
-Marty Supreme
+[[Marty Supreme]]
 The Drama
 Primetime
 The Lighthouse
