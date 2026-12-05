@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-11-19T23:06:23.445Z
-modified: 2026-12-03T08:58:59.251Z
-published: 2026-12-03T08:58:59.251Z
+modified: 2026-12-05T18:26:18.010Z
+published: 2026-12-05T18:26:18.010Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
@@ -44,6 +44,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Janice Dickinson]] (via Shane and Friends podcast)
 - [[Jeffree Star]] (via several Docu-Serieses with Shane)
 - [[Jennette McCurdy]] (via Shane and Friends podcast)
+- [[Joey Graceffa]] (via various YouTube collabs)
 - [[John Michael Higgins]] (via [[internet Famous]])
 - [[JoJo (musician)]] (via Shane and Friends podcast)
 - [[Jojo Siwa]] (via YouTube collabs)

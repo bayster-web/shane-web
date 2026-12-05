@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
 created: 2026-11-19T23:06:22.560Z
-modified: 2026-12-01T07:31:50.125Z
-published: 2026-12-01T07:31:50.125Z
+modified: 2026-12-05T18:30:37.796Z
+published: 2026-12-05T18:30:37.796Z
 tags:
   - ShaneLinks
   - GMM
@@ -168,7 +168,7 @@ Gabbie Hanna
 Glenn Rottmann
 [[Grace Helbig]]
 [[Gus Johnson]]
-H3H3Productions
+H3H3Productions - [[H3H3 Podcast]]
 Hank Green & John Green
 [[Hannah Hart]]
 [[iJustine (Justine Ezarik)]]
@@ -180,7 +180,7 @@ Jake and Amir (Collegehumor / [[Dropout (streaming service)]])
 Jennelle Eliana
 JennXPenn
 Jimmy Tatro
-Joey Graceffa
+[[Joey Graceffa]]
 Kandee Johnson
 Ken 4 Life
 King Bach
@@ -189,7 +189,7 @@ LaurDIY
 Mamrie Hart
 [[Markiplier]]
 Marques Brownlee (MKBHD)
-MatPat
+[[MatPat (Game Theory)]]
 [[MyLifeAsEva - Eva Gutowski]]
 Myth (Ali Kabbani)
 [[Ninja (Streamer)]]
