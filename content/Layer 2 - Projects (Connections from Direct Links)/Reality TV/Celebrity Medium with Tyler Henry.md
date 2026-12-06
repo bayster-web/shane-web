@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Celebrity Medium with Tyler Henry.md
 created: 2026-11-19T23:06:22.533Z
-modified: 2026-11-19T18:07:58.748Z
-published: 2026-11-19T18:07:58.748Z
+modified: 2026-12-06T16:00:47.620Z
+published: 2026-12-06T16:00:47.620Z
 tags: []
 ---
 
@@ -122,7 +122,7 @@ Lucy Hale
 Macklemore
 Maddie Ziegler
 Madison Beer
-Margaret Cho
+[[Margaret Cho]]
 Maria Menounos
 Marlee Matlin
 Matthew Lawrence

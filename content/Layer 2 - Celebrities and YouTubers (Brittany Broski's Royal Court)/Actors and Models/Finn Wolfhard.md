@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Finn Wolfhard.md
 created: 2026-11-19T23:06:22.470Z
-modified: 2026-09-19T14:29:48.725Z
-published: 2026-09-19T14:29:48.725Z
+modified: 2026-12-06T16:09:58.459Z
+published: 2026-12-06T16:09:58.459Z
 tags:
   - RoyalCourt
 ---
@@ -74,3 +74,4 @@ Review Revue
 The Headgum Podcast
 The A24 Podcast
 Off Menu with Ed Gamble and James Acaster
+[[Last Meals (Mythical Kitchen)]]

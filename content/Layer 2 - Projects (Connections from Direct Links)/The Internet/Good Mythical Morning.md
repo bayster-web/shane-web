@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
 created: 2026-11-19T23:06:22.560Z
-modified: 2026-12-05T18:30:37.796Z
-published: 2026-12-05T18:30:37.796Z
+modified: 2026-12-06T16:39:33.711Z
+published: 2026-12-06T16:39:33.711Z
 tags:
   - ShaneLinks
   - GMM
@@ -150,7 +150,7 @@ Alex Wasabi
 Anna Akana
 AsapSCIENCE
 Basement Yard
-Binging With Babish
+[[Binging With Babish]]
 [[Colleen Ballinger]] - Miranda Sings
 Collins Key
 [[Courtney Miller]]
@@ -159,7 +159,7 @@ Dead Meat
 De'arra
 Dude Perfect
 Elle Mills
-Emma Chamberlain
+[[Emma Chamberlain]]
 EpicMealTime (Harley Morenstein)
 Everything's A Competition
 Gabbie Hanna
@@ -169,7 +169,7 @@ Glenn Rottmann
 [[Grace Helbig]]
 [[Gus Johnson]]
 H3H3Productions - [[H3H3 Podcast]]
-Hank Green & John Green
+[[Hank Green]] & [[John Green]]
 [[Hannah Hart]]
 [[iJustine (Justine Ezarik)]]
 Jack Conte and Nataly Dawn (Pomplamoose)
@@ -196,7 +196,7 @@ Myth (Ali Kabbani)
 [[PewDiePie]]
 [[Rosanna Pansino]]
 Shane and Ryan (Buzzfeed Unsolved/Watcher)
-Simone Giertz
+[[Simone Giertz]]
 Smac - Sarah McCreanor
 [[Smosh]]
 [[Smosh]] ([[Ian Hecox]] & [[Anthony Padilla]])

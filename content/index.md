@@ -22,6 +22,8 @@ I recommend starting here on the [[Shane Dawson]] page. This has links to most o
 
 ### [[John Michael Higgins]]
 
+### [[Last Meals (Mythical Kitchen)]]
+
 ### [[MrBeast]] / [[MrBeast Lab]]
 
 ### [[Shane Dawson]]
