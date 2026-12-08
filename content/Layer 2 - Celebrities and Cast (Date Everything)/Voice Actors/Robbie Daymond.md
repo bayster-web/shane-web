@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Robbie Daymond.md
-created: 2026-11-19T23:06:22.431Z
-modified: 2026-11-24T17:52:18.296Z
-published: 2026-11-24T17:52:18.296Z
+created: 2026-07-19T00:18:18.042Z
+modified: 2026-12-08T04:12:12.180Z
+published: 2026-12-08T04:12:12.180Z
 tags:
   - DateEverything
 ---
@@ -95,7 +95,7 @@ Kabaneri of the Iron Fortress
 Katsugeki/Touken Ranbu
 Kingsglaive: [[Final Fantasy]] XV
 K: Missing Kings
-KonoSuba
+[[KonoSuba]]
 [[Kuroko's Basketball]]
 Last Hope
 [[League of Legends]]

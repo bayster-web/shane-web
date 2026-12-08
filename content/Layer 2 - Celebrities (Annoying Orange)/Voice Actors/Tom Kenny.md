@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Tom Kenny.md
-created: 2026-11-19T23:06:22.416Z
+created: 2026-07-07T08:12:34.784Z
 modified: 2026-11-24T18:05:58.238Z
 published: 2026-11-24T18:05:58.238Z
 tags:

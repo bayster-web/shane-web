@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Unfinished Links/Other/Teppen.md
-created: 2026-11-19T23:06:23.214Z
+created: 2026-09-01T09:14:15.093Z
 modified: 2026-09-05T07:06:28.992Z
 published: 2026-09-05T07:06:28.992Z
 ---

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Fred Tatasciore.md
-created: 2026-11-19T23:06:22.434Z
+created: 2026-07-19T00:14:52.301Z
 modified: 2026-12-03T04:06:11.045Z
 published: 2026-12-03T04:06:11.045Z
 tags:

@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Brianna Knickerbocker.md
-created: 2026-11-19T23:06:22.432Z
-modified: 2026-09-15T00:33:19.512Z
-published: 2026-09-15T00:33:19.512Z
+created: 2026-07-19T00:19:36.990Z
+modified: 2026-12-08T04:12:03.259Z
+published: 2026-12-08T04:12:03.259Z
 tags:
   - DateEverything
 ---
@@ -46,7 +46,7 @@ Goodbye, Lara
 [[Granblue Fantasy (Series)]] - Granblue Fantasy: Relink, Granblue Fantasy Versus, Granblue Fantasy Versus: Rising
 [[Hunter x Hunter]]
 Isekai Quartet
-KonoSuba
+[[KonoSuba]]
 Left Alive
 [[Love Live!]]
 Magia Record: Puella Magi [[Madoka Magica]] Side Story

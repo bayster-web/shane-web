@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Matt Bomer.md
-created: 2026-11-19T23:06:22.424Z
+created: 2026-07-07T08:12:34.707Z
 modified: 2026-09-19T15:14:57.655Z
 published: 2026-09-19T15:14:57.655Z
 tags:

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Celebrity Medium with Tyler Henry.md
-created: 2026-11-19T23:06:22.533Z
+created: 2026-07-07T08:12:35.621Z
 modified: 2026-12-06T16:00:47.620Z
 published: 2026-12-06T16:00:47.620Z
 tags: []

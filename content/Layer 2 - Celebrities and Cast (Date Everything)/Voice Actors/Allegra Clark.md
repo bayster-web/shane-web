@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Allegra Clark.md
-created: 2026-11-19T23:06:22.433Z
-modified: 2026-11-24T17:51:53.633Z
-published: 2026-11-24T17:51:53.633Z
+created: 2026-07-19T00:19:45.791Z
+modified: 2026-12-08T04:12:08.717Z
+published: 2026-12-08T04:12:08.717Z
 tags:
   - DateEverything
   - Fortnite
@@ -90,7 +90,7 @@ I've Been Killing Slimes for 300 Years and Maxed Out My Level
 Jujutsu Kaisen: Cursed Clash
 Kakegurui
 Kaya-chan Isn't Scary
-KonoSuba
+[[KonoSuba]]
 [[Kuroko's Basketball]]
 Labyrinth of Refrain: Coven of Dusk
 Last Hope

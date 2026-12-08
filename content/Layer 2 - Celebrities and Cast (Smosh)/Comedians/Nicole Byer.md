@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer.md
-created: 2026-11-19T23:06:22.438Z
+created: 2026-07-07T08:12:34.834Z
 modified: 2026-12-03T23:56:06.941Z
 published: 2026-12-03T23:56:06.941Z
 tags:

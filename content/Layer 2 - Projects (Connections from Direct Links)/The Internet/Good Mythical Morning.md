@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
-created: 2026-11-19T23:06:22.560Z
+created: 2026-07-07T08:12:35.867Z
 modified: 2026-12-06T16:39:33.711Z
 published: 2026-12-06T16:39:33.711Z
 tags:

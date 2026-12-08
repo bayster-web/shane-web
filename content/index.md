@@ -1,6 +1,6 @@
 # Hello there! Welcome to my website.
 
-This is the website that is made from my web connecting common franchises, forms of media, artists, musicians, actors, and other famous people, all back to the problematic YouTuber, Shane Dawson.
+This is the website that is made from my web connecting common franchises, forms of media, artists, musicians, actors, and other famous people, all back to the problematic YouTuber, [[Shane Dawson]].
 
 This page is not made in support of him. Just tracking how much connections (past and present), that he has made and those connections' connections, and so on.
 

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Patton Oswalt.md
-created: 2026-11-19T23:06:22.412Z
+created: 2026-07-07T08:12:34.735Z
 modified: 2026-12-06T16:00:49.005Z
 published: 2026-12-06T16:00:49.005Z
 tags:

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Farrah Abraham.md
-created: 2026-11-19T23:06:22.381Z
+created: 2026-08-01T05:07:08.195Z
 modified: 2026-09-21T18:08:07.198Z
 published: 2026-09-21T18:08:07.198Z
 ---
