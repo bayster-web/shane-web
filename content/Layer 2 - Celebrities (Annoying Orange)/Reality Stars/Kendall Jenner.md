@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Reality Stars/Kendall Jenner.md
-created: 2026-07-07T08:12:34.756Z
+created: 2026-11-19T23:06:22.413Z
 modified: 2026-09-19T14:44:40.706Z
 published: 2026-09-19T14:44:40.706Z
 tags:

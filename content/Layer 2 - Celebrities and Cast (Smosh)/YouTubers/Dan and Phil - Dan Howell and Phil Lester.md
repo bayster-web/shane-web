@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/YouTubers/Dan and Phil - Dan Howell and Phil Lester.md
-created: 2026-07-07T08:12:38.052Z
+created: 2026-11-19T23:06:22.435Z
 modified: 2026-12-06T16:36:46.290Z
 published: 2026-12-06T16:36:46.290Z
 tags:

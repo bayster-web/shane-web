@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Gianmarco Soresi.md
-created: 2026-07-07T08:12:34.828Z
+created: 2026-11-19T23:06:22.437Z
 modified: 2026-11-19T23:11:10.010Z
 published: 2026-11-19T23:11:10.010Z
 tags:

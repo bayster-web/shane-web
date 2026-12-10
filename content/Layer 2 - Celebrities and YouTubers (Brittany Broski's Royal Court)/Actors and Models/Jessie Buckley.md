@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Jessie Buckley.md
-created: 2026-07-07T08:12:38.177Z
+created: 2026-11-19T23:06:22.470Z
 modified: 2026-09-19T14:24:46.846Z
 published: 2026-09-19T14:24:46.846Z
 tags:

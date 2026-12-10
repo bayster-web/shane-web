@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Courtenay Taylor.md
-created: 2026-07-19T00:19:30.618Z
-modified: 2026-11-19T23:21:56.672Z
-published: 2026-11-19T23:21:56.672Z
+created: 2026-11-19T23:06:22.434Z
+modified: 2026-12-10T04:47:58.513Z
+published: 2026-12-10T04:47:58.513Z
 tags:
   - DateEverything
   - ShutUpCartoons
@@ -111,7 +111,7 @@ Thrillville
 Twin Mirror
 [[Vampire - The Masquerade (Franchise)]] - Vampire: The Masquerade – Bloodlines
 WALL-E (Game)
-Watchmen: The End Is Nigh
+[[Watchmen (Franchise)]] - Watchmen: The End Is Nigh
 WildStar
 [[XCOM (Franchise)]] - XCOM 2, XCOM: Enemy Unknown, The Bureau: XCOM Declassified
 Because I Said So

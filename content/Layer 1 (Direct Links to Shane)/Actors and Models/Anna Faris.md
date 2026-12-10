@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Anna Faris.md
-created: 2026-07-07T08:12:34.470Z
+created: 2026-11-19T23:06:22.392Z
 modified: 2026-09-05T07:06:11.932Z
 published: 2026-09-05T07:06:11.932Z
 tags:

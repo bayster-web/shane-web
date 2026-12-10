@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Armageddon.md
-created: 2026-07-07T08:12:35.370Z
+created: 2026-11-19T23:06:22.485Z
 modified: 2026-10-25T16:59:43.373Z
 published: 2026-10-25T16:59:43.373Z
 tags: []

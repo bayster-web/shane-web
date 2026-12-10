@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Kellan Lutz.md
-created: 2026-07-07T08:12:37.890Z
+created: 2026-11-19T23:06:22.419Z
 modified: 2026-09-05T07:06:12.988Z
 published: 2026-09-05T07:06:12.988Z
 tags:

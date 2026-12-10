@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Kit Goldsmith - Caitlin Gerard.md
-created: 2026-07-07T08:12:34.498Z
+created: 2026-11-19T23:06:22.389Z
 modified: 2026-09-05T07:06:12.098Z
 published: 2026-09-05T07:06:12.098Z
 tags:

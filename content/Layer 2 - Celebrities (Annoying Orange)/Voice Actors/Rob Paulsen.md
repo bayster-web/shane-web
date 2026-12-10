@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Rob Paulsen.md
-created: 2026-07-07T08:12:34.782Z
+created: 2026-11-19T23:06:22.417Z
 modified: 2026-12-05T19:08:06.858Z
 published: 2026-12-05T19:08:06.858Z
 tags:

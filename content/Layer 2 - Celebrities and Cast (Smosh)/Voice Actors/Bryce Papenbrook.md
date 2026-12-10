@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Bryce Papenbrook.md
-created: 2026-07-07T08:12:38.004Z
+created: 2026-11-19T23:06:22.440Z
 modified: 2026-11-26T02:50:51.825Z
 published: 2026-11-26T02:50:51.825Z
 tags:

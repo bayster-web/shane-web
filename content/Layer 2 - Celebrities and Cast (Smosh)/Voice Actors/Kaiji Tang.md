@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Kaiji Tang.md
-created: 2026-07-07T08:12:38.005Z
+created: 2026-11-19T23:06:22.441Z
 modified: 2026-11-23T18:52:34.242Z
 published: 2026-11-23T18:52:34.242Z
 tags:

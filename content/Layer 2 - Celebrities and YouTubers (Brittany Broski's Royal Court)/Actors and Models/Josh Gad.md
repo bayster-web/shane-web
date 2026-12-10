@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Josh Gad.md
-created: 2026-07-07T08:12:38.178Z
-modified: 2026-09-19T15:02:11.253Z
-published: 2026-09-19T15:02:11.253Z
+created: 2026-11-19T23:06:22.472Z
+modified: 2026-12-10T04:48:46.737Z
+published: 2026-12-10T04:48:46.737Z
 tags:
   - RoyalCourt
 ---
@@ -71,11 +71,11 @@ New Girl
 Hollywood Game Night
 Monsters vs. Aliens
 The Comedians
-Sesame Street
+[[Sesame Street]]
 Phineas and Ferb
 TripTank
 Jeopardy!
-Lip Sync Battle
+[[Lip Sync Battle]]
 Sofia the First
 LEGO Frozen Northern Lights
 Talking Dead

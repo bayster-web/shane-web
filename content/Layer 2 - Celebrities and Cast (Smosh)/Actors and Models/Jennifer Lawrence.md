@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Jennifer Lawrence.md
-created: 2026-07-07T08:12:34.809Z
+created: 2026-11-19T23:06:22.444Z
 modified: 2026-09-05T07:06:13.688Z
 published: 2026-09-05T07:06:13.688Z
 tags:
