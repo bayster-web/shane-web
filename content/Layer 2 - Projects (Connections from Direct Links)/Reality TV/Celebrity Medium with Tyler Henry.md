@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Celebrity Medium with Tyler Henry.md
-created: 2026-11-19T23:06:22.533Z
-modified: 2026-12-06T16:00:47.620Z
-published: 2026-12-06T16:00:47.620Z
+created: 2026-07-07T08:12:35.621Z
+modified: 2026-12-11T18:54:18.292Z
+published: 2026-12-11T18:54:18.292Z
 tags: []
 ---
 
@@ -19,7 +19,7 @@ Arielle Kebbel
 Ashley Hamilton
 Audrina Patridge
 Austin Mahone
-Becky G
+[[Becky G]]
 [[Bella Thorne]]
 Bobby Brown
 Boy George
@@ -115,7 +115,7 @@ Lilia Buckingham
 Lil' Kim
 Linda Blair
 Lisa Vanderpump
-Lizzo
+[[Lizzo]]
 Loni Love
 Luann de Lesseps
 Lucy Hale

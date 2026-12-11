@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Courtenay Taylor.md
-created: 2026-11-19T23:06:22.434Z
+created: 2026-07-19T00:19:30.618Z
 modified: 2026-12-10T04:47:58.513Z
 published: 2026-12-10T04:47:58.513Z
 tags:

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Roger Craig Smith.md
-created: 2026-11-19T23:06:22.435Z
+created: 2026-07-16T09:13:50.230Z
 modified: 2026-11-19T23:21:56.677Z
 published: 2026-11-19T23:21:56.677Z
 tags:

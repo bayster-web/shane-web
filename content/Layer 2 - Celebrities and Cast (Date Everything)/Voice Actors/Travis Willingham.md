@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Travis Willingham.md
-created: 2026-11-19T23:06:22.435Z
+created: 2026-07-19T00:18:10.910Z
 modified: 2026-11-24T17:52:21.177Z
 published: 2026-11-24T17:52:21.177Z
 tags:

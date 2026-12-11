@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Actors and Models/Dante Basco.md
-created: 2026-11-19T23:06:22.428Z
+created: 2026-07-19T00:19:27.622Z
 modified: 2026-11-14T14:10:21.389Z
 published: 2026-11-14T14:10:21.389Z
 tags:

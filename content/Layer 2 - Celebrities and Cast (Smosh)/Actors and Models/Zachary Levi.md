@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Zachary Levi.md
-created: 2026-11-19T23:06:22.445Z
-modified: 2026-09-05T07:06:13.727Z
-published: 2026-09-05T07:06:13.727Z
+created: 2026-07-07T08:12:34.824Z
+modified: 2026-12-11T18:40:48.277Z
+published: 2026-12-11T18:40:48.277Z
 tags:
   - Smosh
 ---
@@ -73,7 +73,7 @@ David: King of Israel
 Gabriel and the Guardians
 [[First Date (Broadway)]]
 [[She Loves Me (Broadway)]]
-[[Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning]]
+[[Good Mythical Morning]]
 [[Video Game High School]]
 [[Halo (Franchise)]] - Halo: Reach
 [[Fallout Franchise]] - Fallout: New Vegas

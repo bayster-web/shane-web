@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Unfinished Links/Other/Elon Musk.md
-created: 2026-11-19T23:06:23.214Z
-modified: 2026-11-30T13:47:17.621Z
-published: 2026-11-30T13:47:17.621Z
+created: 2026-07-07T08:12:38.409Z
+modified: 2026-12-11T18:42:56.561Z
+published: 2026-12-11T18:42:56.561Z
 ---
 
 [[The Simpsons]]
@@ -14,3 +14,15 @@ published: 2026-11-30T13:47:17.621Z
 [[Saturday Night Live]]
 [[Men in Black Franchise]] - Men in Black: International
 [[Iron Man 2 (2010 - MCU)]]
+
+# Companies
+
+[[Tesla]]
+[[PayPal]]
+[[SpaceX]]
+Founder of [[OpenAI]]
+Zip2
+[[Starlink]] Internet
+The Boring Company
+[[Neuralink]]
+xAI / Grok

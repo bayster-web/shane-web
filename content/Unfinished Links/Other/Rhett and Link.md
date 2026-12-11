@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Unfinished Links/Other/Rhett and Link.md
-created: 2026-11-19T23:06:23.213Z
-modified: 2026-09-05T07:06:28.987Z
-published: 2026-09-05T07:06:28.987Z
+created: 2026-07-07T08:12:38.417Z
+modified: 2026-12-11T18:40:35.309Z
+published: 2026-12-11T18:40:35.309Z
 ---
 
-[[Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning]]
+[[Good Mythical Morning]]

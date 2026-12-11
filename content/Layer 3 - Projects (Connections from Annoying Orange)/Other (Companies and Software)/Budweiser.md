@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Other (Companies and Software)/Budweiser.md
-created: 2026-11-19T23:06:22.837Z
+created: 2026-07-07T08:12:36.801Z
 modified: 2026-09-05T07:06:21.465Z
 published: 2026-09-05T07:06:21.465Z
 tags:

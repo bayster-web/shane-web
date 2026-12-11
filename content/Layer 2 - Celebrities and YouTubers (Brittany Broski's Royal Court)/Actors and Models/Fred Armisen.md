@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Fred Armisen.md
-created: 2026-11-19T23:06:22.473Z
-modified: 2026-10-08T03:51:02.748Z
-published: 2026-10-08T03:51:02.748Z
+created: 2026-07-07T08:12:38.167Z
+modified: 2026-12-11T18:43:44.689Z
+published: 2026-12-11T18:43:44.689Z
 tags:
   - RoyalCourt
 ---
@@ -89,7 +89,7 @@ Human Giant
 [[Yo Gabba Gabba]]!
 [[The Sarah Silverman Program]]
 Blue Man Group: How to Be a Megastar 2.0
-Saturday Night Live Weekend Update Thursday
+[[Saturday Night Live]] Weekend Update Thursday
 [[Tim and Eric Awesome Show]], Great Job!
 [[Parks and Recreation]]
 Ugly Americans

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Drag Queens and Adjacent/Monét X Change.md
-created: 2026-11-19T23:06:22.442Z
+created: 2026-07-07T08:12:37.915Z
 modified: 2026-12-03T23:56:07.780Z
 published: 2026-12-03T23:56:07.780Z
 tags:

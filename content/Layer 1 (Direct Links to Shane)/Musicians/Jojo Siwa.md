@@ -1,14 +1,14 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Musicians/Jojo Siwa.md
-created: 2026-11-19T23:06:22.378Z
-modified: 2026-09-05T07:06:12.209Z
-published: 2026-09-05T07:06:12.209Z
+created: 2026-07-07T08:12:34.537Z
+modified: 2026-12-11T18:30:58.793Z
+published: 2026-12-11T18:30:58.793Z
 tags:
   - DirectShane
 ---
 
-Abby's Ultimate Dance Competition
+[[Abby's Ultimate Dance Competition]]
 [[All That (2019 Reboot)]]
 (Hashtag) AMFAD: All My Friends Are Dead
 [[Bizaardvark]]
