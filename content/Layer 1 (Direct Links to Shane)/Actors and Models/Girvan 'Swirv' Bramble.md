@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Girvan 'Swirv' Bramble.md
 created: 2026-07-07T08:12:34.484Z
-modified: 2026-11-19T23:20:46.711Z
-published: 2026-11-19T23:20:46.711Z
+modified: 2026-12-12T04:11:21.423Z
+published: 2026-12-12T04:11:21.423Z
 tags:
   - DirectShane
 ---
@@ -16,7 +16,7 @@ Bel-Air
 Better Things
 Danger Force
 Dante's Hotel
-[[Dune - Part One]]
+[[Dune (Franchise)]] - Dune - Part One
 Dutch
 Dutch II: Angel's Revenge
 [[The Walking Dead Franchise]] - Fear The Walking Dead

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Brittany Broski's Royal Court.md
 created: 2026-07-03T22:31:13.012Z
-modified: 2026-12-10T04:31:50.372Z
-published: 2026-12-10T04:31:50.372Z
+modified: 2026-12-12T04:03:30.657Z
+published: 2026-12-12T04:03:30.657Z
 tags:
   - ShaneLinks
   - RoyalCourt
@@ -91,5 +91,6 @@ The Pitt Cast ([[Isa Briones]] and [[Patrick Ball]])
 [[Hunter Schafer]]
 [[Brittany Snow]]
 [[Malin Akerman]]
+[[Anya Taylor-Joy]]
 
 _Partnered with Nintendo for [[The Legend of Zelda (Franchise)]] - OOT Remake_ - https://youtu.be/O1fgerrVkNI

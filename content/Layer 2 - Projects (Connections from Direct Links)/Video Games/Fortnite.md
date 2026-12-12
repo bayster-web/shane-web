@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Video Games/Fortnite.md
 created: 2026-07-07T08:12:35.911Z
-modified: 2026-11-19T23:10:16.541Z
-published: 2026-11-19T23:10:16.541Z
+modified: 2026-12-12T04:12:34.759Z
+published: 2026-12-12T04:12:34.759Z
 tags:
   - ShaneLinks
   - Fortnite
@@ -100,7 +100,7 @@ Disney Tsum Tsum
 [[Doom Franchise]]
 [[Dragon Ball Franchise]]
 [[Dumb Ways to Die]]
-[[Dune - Part One]]
+[[Dune (Franchise)]] - Dune - Part One
 Easy Life/Hard Life & [[The O2 (Arena)]]
 [[Ed, Edd n Eddy]]
 [[Edward Scissorhands]]
@@ -297,7 +297,7 @@ SypherPK
 [[The Black Phone]]
 [[TheBurntPeanut]]
 TheGrefg
-[[The Incredibles]]
+[[The Incredibles (2004)]]
 [[The Kardashians]] - Kim Kardashian
 The Kid LAROI
 [[The Matrix Franchise]]

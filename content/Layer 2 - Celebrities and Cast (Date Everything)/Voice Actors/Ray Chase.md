@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Ray Chase.md
 created: 2026-07-19T00:18:21.563Z
-modified: 2026-11-24T18:10:41.772Z
-published: 2026-11-24T18:10:41.772Z
+modified: 2026-12-12T04:11:21.520Z
+published: 2026-12-12T04:11:21.520Z
 tags:
   - DateEverything
 ---
@@ -52,7 +52,7 @@ D4: Dark Dreams Don't Die
 Dissidia [[Final Fantasy]] NT
 Dragalia Lost
 [[Dragon Ball Franchise]] - Dragon Ball Super
-Dune: Awakening
+[[Dune (Franchise)]] - Dune: Awakening
 Edens Zero
 [[Epic Seven]]
 [[Evangelion]] Death (True)2

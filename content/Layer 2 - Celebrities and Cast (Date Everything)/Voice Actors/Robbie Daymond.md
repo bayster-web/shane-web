@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Robbie Daymond.md
 created: 2026-07-19T00:18:18.042Z
-modified: 2026-12-08T04:12:12.180Z
-published: 2026-12-08T04:12:12.180Z
+modified: 2026-12-12T04:11:21.535Z
+published: 2026-12-12T04:11:21.535Z
 tags:
   - DateEverything
 ---
@@ -52,7 +52,7 @@ Diablo IV
 [[Digimon]] Adventure tri.
 [[Doom Franchise]] - Doom: The Dark Ages
 [[Double Dragon (Franchise)]] - Double Dragon Revive
-Dune Awakening
+[[Dune (Franchise)]] - Dune Awakening
 Durarara!!×2
 Ever After High
 Exception
