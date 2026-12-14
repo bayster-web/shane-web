@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Ziwe.md
 created: 2026-07-07T08:12:35.881Z
-modified: 2026-12-11T18:54:09.686Z
-published: 2026-12-11T18:54:09.686Z
+modified: 2026-12-14T14:13:35.563Z
+published: 2026-12-14T14:13:35.563Z
 tags:
   - ShaneLinks
 ---
@@ -33,3 +33,4 @@ Roy Wood Jr
 [[Caleb Hearon]]
 Anna Delvey
 [[George Santos]]
+[[Julia Fox]]

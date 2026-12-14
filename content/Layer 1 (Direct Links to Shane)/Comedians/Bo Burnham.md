@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Comedians/Bo Burnham.md
 created: 2026-07-07T08:12:34.521Z
-modified: 2026-09-30T09:24:05.949Z
-published: 2026-09-30T09:24:05.949Z
+modified: 2026-12-14T13:56:30.198Z
+published: 2026-12-14T13:56:30.198Z
 tags:
   - DirectShane
 ---
@@ -20,7 +20,7 @@ Inside
 Key and Peele
 [[Kroll Show]]
 [[Late Late Show with James Corden]]
-[[Late Night with Seth Mayers]]
+[[Late Night with Seth Meyers]]
 Make Happy
 [[Parks and Recreation]]
 [[Promising Young Woman]]

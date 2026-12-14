@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Stan Lee.md
 created: 2026-08-18T19:05:28.014Z
-modified: 2026-11-19T23:20:22.433Z
-published: 2026-11-19T23:20:22.433Z
+modified: 2026-12-14T14:05:50.910Z
+published: 2026-12-14T14:05:50.910Z
 ---
 
 [[Fantastic Four - Rise of the Silver Surfer (2007)]]
@@ -65,7 +65,7 @@ Cloak & Dagger
 [[X-Men (Live-Action Film Series)]] - X-Men (2000), X-Men: The Last Stand (2006), X-Men Apocalypse (2016)
 [[Deadpool]] (2016)
 Tobey Maguire Spider-Man movies - [[Spider-Man (2002. Movie)]]. [[Spider-Man 2 (2004, Movie)]], [[Spider-Man 3 (2007, Movie)]]
-Andrew Garfield Spider-Man movies - [[The Amazing Spider-Man (2012)]], [[The Amazing Spider-Man 2 (2014)]]
+[[Andrew Garfield]] Spider-Man movies - [[The Amazing Spider-Man (2012)]], [[The Amazing Spider-Man 2 (2014)]]
 [[Fantastic Four (2005)]]
 [[Fantastic Four - Rise of the Silver Surfer (2007)]]
 [[Venom (2018)]]
