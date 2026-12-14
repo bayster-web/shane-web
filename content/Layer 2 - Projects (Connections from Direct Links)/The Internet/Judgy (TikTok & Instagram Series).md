@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Judgy (TikTok & Instagram Series).md
-created: 2026-08-26T05:15:05.821Z
+created: 2026-11-19T23:06:22.561Z
 modified: 2026-11-29T08:43:44.085Z
 published: 2026-11-29T08:43:44.085Z
 ---

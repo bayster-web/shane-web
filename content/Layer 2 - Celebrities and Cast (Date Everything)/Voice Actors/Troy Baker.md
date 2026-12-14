@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Troy Baker.md
-created: 2026-07-19T00:14:22.320Z
-modified: 2026-12-10T04:47:58.540Z
-published: 2026-12-10T04:47:58.540Z
+created: 2026-11-19T23:06:22.431Z
+modified: 2026-12-14T21:03:54.590Z
+published: 2026-12-14T21:03:54.590Z
 tags:
   - DateEverything
   - Fortnite
@@ -260,7 +260,7 @@ Titansgrave: The Ashes of Valkana
 Justice League: Battle for Metropolis
 DC FanDome
 Fungeons & Flagons
-War Thunder: "Air Superiority" Update Trailer
+[[War Thunder]]: "Air Superiority" Update Trailer
 Radiant Black: The Audiobook
 Striking Range
 Comanche Moon
