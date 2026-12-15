@@ -215,10 +215,11 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
+    message: Created with Quartz v5.4.2 © 2026 // This Shane Web site is sponsored by DraftKings Casino! Okay, no, not really, but I do have a couple of affilate/referral links, if you wish to use them.
       links:
         Shane Web GitHub: https://github.com/bayster-web/shane-web
         RainBet: https://rainbet.com/?r=shaneweb
-        BC Game: https://bc.game/i-mxfx8epf-n/
+        BCGame: https://bc.game/i-mxfx8epf-n
         Gamdom: https://gamdom.com/r/bailster
     layout:
       position: footer
