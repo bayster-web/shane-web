@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-11-19T23:06:23.445Z
-modified: 2026-12-06T16:28:34.557Z
-published: 2026-12-06T16:28:34.557Z
+modified: 2026-12-15T14:16:41.035Z
+published: 2026-12-15T14:16:41.035Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
@@ -14,6 +14,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Andrew James Allen]] (via [[Smiley]])
 - [[Andy Milonakis]] (via Shane and Friends podcast)
 - [[Anna Faris]] (via her podcast, Anna Faris is Unqualified)
+- [[Blaire White]] (via Shane and Friends podcast, and youtube collabs - https://www.youtube.com/watch?v=sAv0DSfmEUA)
 - [[Bobby Lee]] (via Shane and Friends podcast)
 - [[Bo Burnham]] (via Shane and Friends podcast)
 - [[Bruno Amato]] (via [[internet Famous]])

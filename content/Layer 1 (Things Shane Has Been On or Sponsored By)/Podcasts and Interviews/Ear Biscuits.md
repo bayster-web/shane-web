@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/Ear Biscuits.md
 created: 2026-11-19T23:06:22.401Z
-modified: 2026-12-06T16:12:34.653Z
-published: 2026-12-06T16:12:34.653Z
+modified: 2026-12-15T14:20:08.384Z
+published: 2026-12-15T14:20:08.384Z
 tags:
   - ShaneOn
 ---
@@ -79,7 +79,7 @@ Olan Rogers
 Olga Kay
 Peter Shukoff
 [[PewDiePie]]
-Philip DeFranco
+[[Philip DeFranco]]
 Pomplamoose
 [[Rainn Wilson]]
 Roi Fabito & Alex Burriss

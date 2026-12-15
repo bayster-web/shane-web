@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Important Links.md
 created: 2026-11-19T23:06:23.209Z
-modified: 2026-12-14T16:10:44.291Z
-published: 2026-12-14T16:10:44.291Z
+modified: 2026-12-15T14:06:13.399Z
+published: 2026-12-15T14:06:13.399Z
 ---
 
 [[Logan Paul]] > [[Impaulsive]] Podcast > Donald Trump
@@ -50,6 +50,8 @@ Hot Topic > Spencers > Spirit Halloween > Spirit Halloween: The Movie > Christop
 [[Razzlekhan]] > Biggest Heist Ever (Netflix Doco) > Ryan Jacobucci > FBI > [[Kellan Lutz]] > Annoying Orange > Shane Dawson
 
 ---
+
+[[Saltydkdan]] > Sega (Sponsored Sonic X Shadow Generations Video) - https://youtu.be/B44cMik\_-C4
 
 Wendy Rocket > Bloomberg
 https://archive.is/20260727211301/https://www.bloomberg.com/news/articles/2026-07-21/nintendo-scores-hit-with-tomodachi-life-as-gamers-seek-escape-with-life-sims
