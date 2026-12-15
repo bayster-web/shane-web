@@ -216,8 +216,10 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Shane Web GitHub: https://github.com/bayster-web/shane-web
+        RainBet: https://rainbet.com/?r=shaneweb
+        BC Game: https://bc.game/i-mxfx8epf-n/
+        Gamdom: https://gamdom.com/r/bailster
     layout:
       position: footer
       priority: 50
