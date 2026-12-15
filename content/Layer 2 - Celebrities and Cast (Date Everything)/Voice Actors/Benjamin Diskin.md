@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Benjamin Diskin.md
 created: 2026-11-19T23:06:22.431Z
-modified: 2026-11-19T23:20:01.972Z
-published: 2026-11-19T23:20:01.972Z
+modified: 2026-12-14T04:05:40.684Z
+published: 2026-12-14T04:05:40.684Z
 tags:
   - DateEverything
 ---
@@ -55,7 +55,7 @@ Disney Twisted-Wonderland The Animation
 Dorohedoro
 [[Drake & Josh]]
 Drifting Home
-Dune Awakening
+[[Dune (Franchise)]] - Dune Awakening
 Erased
 [[Evangelion]] Death (True)2
 [[Final Fantasy]] VII Rebirth

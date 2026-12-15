@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-11-19T23:06:23.445Z
-modified: 2026-12-03T08:58:59.251Z
-published: 2026-12-03T08:58:59.251Z
+modified: 2026-12-06T16:28:34.557Z
+published: 2026-12-06T16:28:34.557Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
@@ -34,7 +34,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Gigi Gorgeous]] (via short films I Hate Myselfie 1 and 2, as well as Youtube Collabs, and the Shane and Friends podcast)
 - [[Girvan 'Swirv' Bramble]] (via short film I Hate Myselfie 2)
 - [[GloZell Green]] (via YouTube collabs)
-- [[Grace Helbig]] (via YouTube collabs, Shane and Friends podcast, her own podcast "Not Too Deep with Grace Helbig", and her E! show The Grace Helbig Show)
+- [[Grace Helbig]] (via YouTube collabs, Shane and Friends podcast, her own podcast "Not Too Deep with Grace Helbig", and her E! show [[The Grace Helbig Show]])
 - [[Hank Chen]] (via [[Bob Thunder - Internet Assassin]])
 - [[Harley Graham]] (via Shane Dawson TV short film "How Shananay Stole Christmas")
 - [[Harry Boxley]] (via Shane Dawson TV video, "iCarly Spoof!!")
@@ -44,6 +44,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Janice Dickinson]] (via Shane and Friends podcast)
 - [[Jeffree Star]] (via several Docu-Serieses with Shane)
 - [[Jennette McCurdy]] (via Shane and Friends podcast)
+- [[Joey Graceffa]] (via various YouTube collabs)
 - [[John Michael Higgins]] (via [[internet Famous]])
 - [[JoJo (musician)]] (via Shane and Friends podcast)
 - [[Jojo Siwa]] (via YouTube collabs)

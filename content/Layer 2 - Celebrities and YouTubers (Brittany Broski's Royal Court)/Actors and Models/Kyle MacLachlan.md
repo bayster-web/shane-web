@@ -2,14 +2,14 @@
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Kyle MacLachlan.md
 created: 2026-11-19T23:06:23.218Z
-modified: 2026-11-29T04:07:09.407Z
-published: 2026-11-29T04:07:09.407Z
+modified: 2026-12-12T04:11:21.558Z
+published: 2026-12-12T04:11:21.558Z
 tags:
   - RoyalCourt
 ---
 
 The Changeling
-Dune
+[[Dune (Franchise)]] - Dune (1984 Movie)
 Blue Velvet
 The Hidden
 Don't Tell Her It's Me
@@ -97,6 +97,6 @@ Dream Productions
 Primos
 Overcompensating
 The Lowdown
-Dune (1992 PC Game)
+[[Dune (Franchise)]] - Dune (1992 PC Game)
 [[Grand Theft Auto Franchise]] - Grand Theft Auto III
 [[The Caretaker (Broadway)]]

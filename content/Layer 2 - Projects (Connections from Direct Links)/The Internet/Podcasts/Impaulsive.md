@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Podcasts/Impaulsive.md
 created: 2026-11-19T23:06:22.655Z
-modified: 2026-11-24T19:40:04.156Z
-published: 2026-11-24T19:40:04.156Z
+modified: 2026-12-06T16:16:59.977Z
+published: 2026-12-06T16:16:59.977Z
 ---
 
 [[Logan Paul]] - Host
@@ -32,7 +32,7 @@ published: 2026-11-24T19:40:04.156Z
 [[TommyInnit]]
 [[Trisha Paytas]]
 Oz Pearlman
-Neil deGrasse Tyson
+[[Neil deGrasse Tyson]]
 United States Senator John Fetterman
 [[Andrew Cuomo]]
 [[Donald Trump]]
@@ -56,13 +56,13 @@ Rhe Ripley (WWE)
 [[Ice Cube]]
 Coby Rhodes (WWE)
 Chanel West Coast
-Seth Rollins (WWE)
+[[Seth Rollins]] (WWE)
 Edge (WWE/AEW)
 Shawn Michaels (WWE)
 Michael Blackson
 [[Rob Dyrdek]]
 Lazarbeam (Streamer)
-Andrew Santino (Actor/Comedian)
+[[Andrew Santino]] (Actor/Comedian)
 [[Farrah Abraham]]
 Chet Hanks (Tom Hanks' son)
 Mark Cuban (Billionaire + Shark Tank - (Future Note - Movies under Magnet Releasing / Magnolia Pictures links back to him.))

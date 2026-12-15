@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Robbie Daymond.md
 created: 2026-11-19T23:06:22.431Z
-modified: 2026-11-24T17:52:18.296Z
-published: 2026-11-24T17:52:18.296Z
+modified: 2026-12-14T04:05:40.704Z
+published: 2026-12-14T04:05:40.704Z
 tags:
   - DateEverything
 ---
@@ -52,7 +52,7 @@ Diablo IV
 [[Digimon]] Adventure tri.
 [[Doom Franchise]] - Doom: The Dark Ages
 [[Double Dragon (Franchise)]] - Double Dragon Revive
-Dune Awakening
+[[Dune (Franchise)]] - Dune Awakening
 Durarara!!×2
 Ever After High
 Exception
@@ -95,7 +95,7 @@ Kabaneri of the Iron Fortress
 Katsugeki/Touken Ranbu
 Kingsglaive: [[Final Fantasy]] XV
 K: Missing Kings
-KonoSuba
+[[KonoSuba]]
 [[Kuroko's Basketball]]
 Last Hope
 [[League of Legends]]

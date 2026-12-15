@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - Sponsors.md
 created: 2026-11-19T23:06:22.402Z
-modified: 2026-11-19T23:12:16.665Z
-published: 2026-11-19T23:12:16.665Z
+modified: 2026-12-14T23:32:27.463Z
+published: 2026-12-14T23:32:27.463Z
 tags:
   - Smosh
 ---
@@ -16,7 +16,7 @@ tags:
 [[Amazon Prime Video]] - (Scouts Guide to the Zombie Apocalypse/Utopia (season 1)) - (Games Channel)
 Anchor FM (Merged into Spotify for Creators) - (Smoshcast)
 [[Athletic Brewing Co]] (SmoshCast - Smosh Mouth)
-[[Athletic Greens]] (AG1) - (SmoshCast - Smosh Mouth)
+[[Athletic Greens (AG1)]] - (SmoshCast - Smosh Mouth)
 [[Audible]] (Main Channel & Smosh Pit (Reddit Stories))
 [[Aura Frames]] (Reddit Stories (Smosh Pit))
 Benevolent and Protective Order of Elks & The DEA - Drug Awareness Program (Smosh Pit)
@@ -26,7 +26,7 @@ Benevolent and Protective Order of Elks & The DEA - Drug Awareness Program (Smos
 [[Brodo (Bone Broth)]] (SmoshCast - Smosh Mouth)
 [[Burger King]] (Smosh Games)
 [[Call of Duty Franchise]] - Infinite Warfare, Black Ops 4 (Games Channel)
-[[Casper Mattress]] (SmoshCast - Smosh Mouth)
+[[Casper (Mattress)]] (SmoshCast - Smosh Mouth)
 [[Clearasil]] (Main Channel)
 [[Columbia Sportswear]] (Reddit Stories (Smosh Pit))
 [[Comcast (Xfinity)]] - Watchable, Xfinity Mobile (Main Channel & Pit)
@@ -111,3 +111,13 @@ National Highway Traffic Safety Administration (Smosh Pit and Games Channel)
 [[ZBiotics]] (SmoshCast - Smosh Mouth)
 [[ZipRecruiter]] (SmoshCast)
 [[Zocdoc]] (Smosh Pit, Smoshcast, Smoshalike)
+[[Zenni]] (SmoshCast)
+[[Ka'Chava]] (SmoshCast)
+[[Ladder (Fitness App)]] (SmoshCast)
+[[Fabletics]] (SmoshCast)
+[[Grow Therapy]] (SmoshCast)
+[[StitchFix]] (SmoshCast)
+[[Vinted]] (SmoshCast)
+[[3 Day Blinds]] (SmoshCast)
+[[SeatGeek]] (SmoshCast)
+[[DripDrop]] (SmoshCast)

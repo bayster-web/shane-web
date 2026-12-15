@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
 created: 2026-11-19T23:06:22.560Z
-modified: 2026-12-01T07:31:50.125Z
-published: 2026-12-01T07:31:50.125Z
+modified: 2026-12-10T06:04:07.787Z
+published: 2026-12-10T06:04:07.787Z
 tags:
   - ShaneLinks
   - GMM
@@ -149,8 +149,8 @@ Alex Wasabi
 [[Angela Giarratana]]
 Anna Akana
 AsapSCIENCE
-Basement Yard
-Binging With Babish
+[[Basement Yard]]
+[[Binging With Babish]]
 [[Colleen Ballinger]] - Miranda Sings
 Collins Key
 [[Courtney Miller]]
@@ -159,7 +159,7 @@ Dead Meat
 De'arra
 Dude Perfect
 Elle Mills
-Emma Chamberlain
+[[Emma Chamberlain]]
 EpicMealTime (Harley Morenstein)
 Everything's A Competition
 Gabbie Hanna
@@ -168,8 +168,8 @@ Gabbie Hanna
 Glenn Rottmann
 [[Grace Helbig]]
 [[Gus Johnson]]
-H3H3Productions
-Hank Green & John Green
+H3H3Productions - [[H3H3 Podcast]]
+[[Hank Green]] & [[John Green]]
 [[Hannah Hart]]
 [[iJustine (Justine Ezarik)]]
 Jack Conte and Nataly Dawn (Pomplamoose)
@@ -180,7 +180,7 @@ Jake and Amir (Collegehumor / [[Dropout (streaming service)]])
 Jennelle Eliana
 JennXPenn
 Jimmy Tatro
-Joey Graceffa
+[[Joey Graceffa]]
 Kandee Johnson
 Ken 4 Life
 King Bach
@@ -189,14 +189,14 @@ LaurDIY
 Mamrie Hart
 [[Markiplier]]
 Marques Brownlee (MKBHD)
-MatPat
+[[MatPat (Game Theory)]]
 [[MyLifeAsEva - Eva Gutowski]]
 Myth (Ali Kabbani)
 [[Ninja (Streamer)]]
 [[PewDiePie]]
 [[Rosanna Pansino]]
 Shane and Ryan (Buzzfeed Unsolved/Watcher)
-Simone Giertz
+[[Simone Giertz]]
 Smac - Sarah McCreanor
 [[Smosh]]
 [[Smosh]] ([[Ian Hecox]] & [[Anthony Padilla]])

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer.md
 created: 2026-11-19T23:06:22.438Z
-modified: 2026-12-03T23:56:06.941Z
-published: 2026-12-03T23:56:06.941Z
+modified: 2026-12-14T14:05:55.360Z
+published: 2026-12-14T14:05:55.360Z
 tags:
   - Smosh
 ---
@@ -159,7 +159,7 @@ Cool Playlist
 Be Here for a While
 Two Girls One Ghost
 The Worst with Greta Titelman
-Conan O'Brien Needs a Friend
+[[Conan O'Brien]] Needs a Friend
 Three Questions with Andy Richter
 Scam Goddess
 A Mediocre Time with Tom and Dan

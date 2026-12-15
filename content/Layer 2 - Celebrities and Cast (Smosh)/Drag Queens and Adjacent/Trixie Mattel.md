@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Drag Queens and Adjacent/Trixie Mattel.md
 created: 2026-11-19T23:06:22.442Z
-modified: 2026-09-21T18:58:13.409Z
-published: 2026-09-21T18:58:13.409Z
+modified: 2026-12-06T15:55:04.034Z
+published: 2026-12-06T15:55:04.034Z
 tags:
   - Smosh
 ---
@@ -80,7 +80,7 @@ Stand Out: An LGBTQ+ Celebration
 Walk In
 Awards for Excellence in Audio
 Tammie Talks
-Last Meals (Mythical Kitchen)
+[[Last Meals (Mythical Kitchen)]]
 The Kelly Mantle Show
 Sloppy Seconds
 Lovett or Leave It

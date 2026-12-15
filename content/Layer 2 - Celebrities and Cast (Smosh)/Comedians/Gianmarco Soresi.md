@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Gianmarco Soresi.md
 created: 2026-11-19T23:06:22.437Z
-modified: 2026-11-19T23:11:10.010Z
-published: 2026-11-19T23:11:10.010Z
+modified: 2026-12-14T23:15:31.622Z
+published: 2026-12-14T23:15:31.622Z
 tags:
   - Smosh
 ---
@@ -44,3 +44,7 @@ Verified Stand-Up
 [[Crowd Control]] - [[Dropout (streaming service)]]
 [[Have I Got News for You (US)]]
 [[Parlor Room]] - [[Dropout (streaming service)]]
+[[Subway Takes (TikTok Series)]]
+[[Gaydar]]
+[[Last Meals (Mythical Kitchen)]]
+[[Smosh]] (Reddit Stories)

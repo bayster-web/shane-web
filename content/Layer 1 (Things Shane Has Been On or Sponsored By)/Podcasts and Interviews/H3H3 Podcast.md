@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/H3H3 Podcast.md
 created: 2026-11-19T23:06:22.400Z
-modified: 2026-09-05T07:06:12.581Z
-published: 2026-09-05T07:06:12.581Z
+modified: 2026-12-14T15:52:18.246Z
+published: 2026-12-14T15:52:18.246Z
 tags:
   - ShaneOn
 ---
@@ -42,7 +42,7 @@ Jacksfilms
 [[Jake Paul]]
 Jenna Marbles
 Jesse Wellens
-John Schnatter (Papa Johns' founder)
+John Schnatter ([[Papa Johns]]' founder)
 Joji
 JonTron
 Julien Solomita
@@ -67,7 +67,7 @@ Tai Lopez
 [[Tana Mongeau]]
 Theo Von
 Tim Heidecker
-Tom Segura
+[[Tom Segura]]
 totalBiscuit
 VideoGameDunkey
 Vsauce

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Troy Baker.md
 created: 2026-11-19T23:06:22.431Z
-modified: 2026-11-19T23:20:02.025Z
-published: 2026-11-19T23:20:02.025Z
+modified: 2026-12-14T21:03:54.590Z
+published: 2026-12-14T21:03:54.590Z
 tags:
   - DateEverything
   - Fortnite
@@ -244,7 +244,7 @@ Unearthed: Trail of Ibn Battuta
 Unhinged
 [[Valkyria Chronicles (Franchise)]] - Valkyria Chronicles II
 [[Vampire Knight (Series)]] Vampire Knight Guilty
-Watchmen (2024)
+[[Watchmen (Franchise)]] - Watchmen (2024)
 White Knight Chronicles
 White Knight Chronicles II
 WildStar
@@ -260,7 +260,7 @@ Titansgrave: The Ashes of Valkana
 Justice League: Battle for Metropolis
 DC FanDome
 Fungeons & Flagons
-War Thunder: "Air Superiority" Update Trailer
+[[War Thunder]]: "Air Superiority" Update Trailer
 Radiant Black: The Audiobook
 Striking Range
 Comanche Moon

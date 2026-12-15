@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Rob Paulsen.md
 created: 2026-11-19T23:06:22.417Z
-modified: 2026-11-19T23:21:18.379Z
-published: 2026-11-19T23:21:18.379Z
+modified: 2026-12-11T18:33:22.003Z
+published: 2026-12-11T18:33:22.003Z
 tags:
   - AnnoyingOrange
 ---
@@ -34,7 +34,7 @@ Animaniacs Splat Ball
 Animaniacs: Ten Pin Alley
 Animaniacs: The Great Edgar Hunt
 Animaniacs: Wakko's Wish
-Animaniacs x MasterClass: The Brain Teaches World Domination
+Animaniacs x [[MasterClass]]: The Brain Teaches World Domination
 [[Annoying Orange (TV Show or YouTube Series)]]
 Another Egg and Chicken Movie
 A Pup Named Scooby-Doo
@@ -274,7 +274,7 @@ Mickey, Donald, Goofy: The Three Musketeers
 Mickey Mouse
 [[Mickey Mouse Clubhouse]]
 Mickey Mouse Works
-Mickey's House of Villains
+[[Mickey's House of Villains]]
 Mickey's Magical Christmas: Snowed in at the House of Mouse
 Mickey's Twice Upon a Christmas
 Midnight Patrol: Adventures in the Dream Zone

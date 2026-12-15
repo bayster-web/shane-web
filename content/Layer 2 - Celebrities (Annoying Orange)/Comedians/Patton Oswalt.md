@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Patton Oswalt.md
 created: 2026-11-19T23:06:22.412Z
-modified: 2026-11-19T23:20:22.396Z
-published: 2026-11-19T23:20:22.396Z
+modified: 2026-12-06T16:00:49.005Z
+published: 2026-12-06T16:00:49.005Z
 tags:
   - AnnoyingOrange
 ---
@@ -145,7 +145,7 @@ Old/New
 [[Pig Goat Banana Cricket]]
 Please Stand By
 [[Portlandia]]
-Pulp Comics: Margaret Cho
+Pulp Comics: [[Margaret Cho]]
 [[Raising Hope]]
 [[Ratatouille]]
 Reaper

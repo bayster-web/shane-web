@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Allegra Clark.md
 created: 2026-11-19T23:06:22.433Z
-modified: 2026-11-24T17:51:53.633Z
-published: 2026-11-24T17:51:53.633Z
+modified: 2026-12-14T04:05:40.672Z
+published: 2026-12-14T04:05:40.672Z
 tags:
   - DateEverything
   - Fortnite
@@ -53,7 +53,7 @@ Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles
 [[Dragon Age Franchise]] - Dragon Age: Inquisition
 Dragon Pilot: Hisone and Masotan
 [[Dragon's Dogma]]
-Dune: Awakening
+[[Dune (Franchise)]] - Dune: Awakening
 Edens Zero
 Eternal Return
 [[Everybody's Golf (Hot Shots Golf)]] - Everybody's Golf Hot Shots
@@ -90,7 +90,7 @@ I've Been Killing Slimes for 300 Years and Maxed Out My Level
 Jujutsu Kaisen: Cursed Clash
 Kakegurui
 Kaya-chan Isn't Scary
-KonoSuba
+[[KonoSuba]]
 [[Kuroko's Basketball]]
 Labyrinth of Refrain: Coven of Dusk
 Last Hope

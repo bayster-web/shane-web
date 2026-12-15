@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 3 - Projects (Connections from Smosh)/The Internet/Gaydar.md
 created: 2026-11-19T23:06:23.047Z
-modified: 2026-12-04T10:40:14.287Z
-published: 2026-12-04T10:40:14.287Z
+modified: 2026-12-10T06:12:54.751Z
+published: 2026-12-10T06:12:54.751Z
 ---
 
 [[Adam Lambert]]
@@ -37,7 +37,7 @@ hellotefi
 [[Joel Kim Booster]]
 Joe Santagato - [[Basement Yard]]
 [[Justice Smith]]
-[[kandy Muse]]
+[[Kandy Muse]]
 Kevin Aviance
 [[King Princess]]
 Lilia Buckingham
@@ -73,3 +73,4 @@ Trevor Wallace
 [[Zohran Mamdani]]
 Yedoye Travis
 Renée Imperato
+[[Joe Locke]]

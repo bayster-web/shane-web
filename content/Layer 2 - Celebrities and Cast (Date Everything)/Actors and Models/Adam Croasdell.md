@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Actors and Models/Adam Croasdell.md
 created: 2026-11-19T23:06:22.427Z
-modified: 2026-09-05T07:06:13.362Z
-published: 2026-09-05T07:06:13.362Z
+modified: 2026-12-12T04:11:21.465Z
+published: 2026-12-12T04:11:21.465Z
 tags:
   - DateEverything
 ---
@@ -23,7 +23,7 @@ Dark Realm
 [[Date Everything!]]
 [[Dead Island Franchise]] - Dead Island: Riptide
 [[Doc McStuffins]]
-Dune Awakening
+[[Dune (Franchise)]] - Dune Awakening
 [[EastEnders]]
 Extraction
 [[Fable (Series)]] - Fable: The Journey

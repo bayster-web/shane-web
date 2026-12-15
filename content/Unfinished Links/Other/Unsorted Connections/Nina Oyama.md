@@ -9,7 +9,7 @@ A Bite to Eat with Alice
 [[Guy Montgomery's Guy Mont-Spelling Bee (NZ)]]
 [[Thank God You're Here (AU)]]
 The Cook Up with Adam Liaw
-[[Have You Been Paying Attention]]? (AU)
+[[Have You Been Paying Attention (AU)]]?
 [[Would I Lie To You (AU)]]
 Celebrity Letters and Numbers (Celebrity Countdown AU)
 Win the Week

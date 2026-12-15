@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Musicians/T-Pain.md
 created: 2026-11-19T23:06:23.222Z
-modified: 2026-10-08T03:42:09.806Z
-published: 2026-10-08T03:42:09.806Z
+modified: 2026-12-11T18:49:13.545Z
+published: 2026-12-11T18:49:13.545Z
 tags:
   - Smosh
 ---
@@ -18,7 +18,7 @@ Lottery Ticket (Keith David movie)
 BET Hip Hop Awards
 [[MTV Cribs]]
 [[Saturday Night Live]]
-CMT Music Awards
+[[CMT Music Awards]]
 [[Robot Chicken]]
 [[Squidbillies]]
 [[The Cleveland Show]]
@@ -87,7 +87,7 @@ Twista
 Charlie Wilson
 Jamie Foxx
 Ace Hood
-Ciara
+[[Ciara]]
 Ludacris
 Ruslana
 [[The Lonely Island]]
@@ -137,7 +137,7 @@ Gucci Mane
 Alex Aiono
 Omarion
 ImDavisss
-GloRilla
+[[GloRilla]]
 **Mark Zuckerberg** ([[Meta (Facebook)]])
 Kesha
 Flo Milla

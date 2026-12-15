@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/Ear Biscuits.md
 created: 2026-11-19T23:06:22.401Z
-modified: 2026-12-01T07:31:50.689Z
-published: 2026-12-01T07:31:50.689Z
+modified: 2026-12-06T16:12:34.653Z
+published: 2026-12-06T16:12:34.653Z
 tags:
   - ShaneOn
 ---
@@ -38,7 +38,7 @@ Freddie Wong
 George Watsky
 [[GloZell Green]]
 [[Grace Helbig]]
-Hank Green
+[[Hank Green]]
 [[Hannah Hart]]
 Harley Morenstein
 [[iJustine (Justine Ezarik)]]
@@ -48,7 +48,7 @@ Jason Markk
 Jenna Marbles
 Joe Bereta
 Joe Penna
-John Green
+[[John Green]]
 Joseph Garrett
 Josh Sundquist
 Julian Smith

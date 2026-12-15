@@ -11,7 +11,7 @@ Die My Love
 The Drama
 Primetime
 The Lighthouse
-Dune: Part Three
+[[Dune (Franchise)]] - Dune: Part Three
 Vanity Fair
 How to Be
 Little Ashes
