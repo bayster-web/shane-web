@@ -1,15 +1,18 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Brittany Broski's Royal Court.md
-created: 2026-11-19T23:06:22.560Z
-modified: 2026-12-12T04:03:30.657Z
-published: 2026-12-12T04:03:30.657Z
+created: 2026-07-03T22:31:13.012Z
+modified: 2026-12-16T09:27:06.701Z
+published: 2026-12-16T09:27:06.701Z
 tags:
   - ShaneLinks
   - RoyalCourt
 ---
 
-[[Matt Smith]]
+Hosted by [[Brittany Broski]]
+
+# Guests (in Release Order)
+
 [[Orville Peck]]
 [[Drew Afualo]]
 [[Cody Ko]]
@@ -34,7 +37,7 @@ tags:
 [[Leah Kateb]]
 [[Michelle Visage]]
 [[Rob McElhenney]]
-[[Laufey]]
+[[Laufey ]]
 [[Kaitlyn Dever]]
 [[Caleb Hearon]]
 [[Geraldine Viswanathan]]
@@ -59,17 +62,17 @@ tags:
 [[Paul Mescal]]
 [[Da'Vine Joy Randolph]]
 [[Jessie Buckley]]
-[[Rachel Sennott]]
+\[\[Rachel Sennott
 [[Myha'la]]
 [[Marcello Hernández]]
 [[Dylan O'Brien]]
-The Bridgerton Cast ([[Yerin Ha]] and [[Luke Thompson]])
+[[Bridgerton]] - ([[Yerin Ha]] and [[Luke Thompson]])
 [[Marcus Mumford]]
 [[Harry Styles]]
-[[Bob the Drag Queen]]
+[[Bob The Drag Queen]]
 [[Dove Cameron]]
 [[Elijah Wood]]
-The Pitt Cast ([[Isa Briones]] and [[Patrick Ball]])
+[[The Pitt]] -  ([[Isa Briones]] and [[Patrick Ball]])
 [[Tony Hawk (Person)]]
 [[Bob Odenkirk]]
 [[Chase Infiniti]]
@@ -79,18 +82,28 @@ The Pitt Cast ([[Isa Briones]] and [[Patrick Ball]])
 [[Sam Fender]]
 [[Brooke & Conner Make A Podcast]]
 [[Sombr]]
-[[Matt Damon]]
+[[Milly Alcock]]
+[[Matt Smith]]
 [[Mindy Kaling]]
+[[Matt Damon]]
 [[Anne Hathaway]]
-[[Sandra Bullock]]
+[[Kit Connor]]
+[[Joe Locke]]
+[[Sasha Colby]]
+[[House of the Dragon]] - ([[Tom Glynn-Carney]] and [[Steve Toussaint]])
+[[Kristen Stewart]]
+[[Alia Shawkat]]
+[[Madelyn Cline]]
+[[Adam Scott]]
 [[Nicole Kidman]]
+[[Sandra Bullock]]
+[[Maitreyi Ramakrishnan]]
+[[Lili Reinhart]]
+[[Riz Ahmed]]
 [[Drew Barrymore]]
-[[Basement Yard]]
+The [[Basement Yard]]
 [[VanillaMace]]
 [[Mckenna Grace]]
 [[Hunter Schafer]]
-[[Brittany Snow]]
-[[Malin Akerman]]
-[[Anya Taylor-Joy]]
 
 _Partnered with Nintendo for [[The Legend of Zelda (Franchise)]] - OOT Remake_ - https://youtu.be/O1fgerrVkNI

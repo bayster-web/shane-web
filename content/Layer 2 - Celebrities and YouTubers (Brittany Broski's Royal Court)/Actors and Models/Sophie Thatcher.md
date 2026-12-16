@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Sophie Thatcher.md
-created: 2026-11-19T23:06:22.474Z
+created: 2026-07-07T08:12:38.212Z
 modified: 2026-11-23T19:26:53.398Z
 published: 2026-11-23T19:26:53.398Z
 tags:

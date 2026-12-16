@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Drag Queens and Adjacent/Michelle Visage.md
-created: 2026-11-19T23:06:22.381Z
+created: 2026-07-07T08:12:34.527Z
 modified: 2026-12-04T00:08:15.848Z
 published: 2026-12-04T00:08:15.848Z
 tags:

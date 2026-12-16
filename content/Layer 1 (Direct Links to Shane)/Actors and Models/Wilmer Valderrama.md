@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Wilmer Valderrama.md
-created: 2026-11-19T23:06:22.393Z
+created: 2026-07-07T08:12:34.516Z
 modified: 2026-09-05T07:06:12.180Z
 published: 2026-09-05T07:06:12.180Z
 tags:

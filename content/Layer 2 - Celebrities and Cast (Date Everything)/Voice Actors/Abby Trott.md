@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Abby Trott.md
-created: 2026-11-19T23:06:22.429Z
-modified: 2026-12-14T04:05:40.671Z
-published: 2026-12-14T04:05:40.671Z
+created: 2026-07-19T00:19:57.378Z
+modified: 2026-09-05T07:06:13.380Z
+published: 2026-09-05T07:06:13.380Z
 tags:
   - DateEverything
   - Fortnite

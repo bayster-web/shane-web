@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Musicians/Dove Cameron.md
-created: 2026-11-19T23:06:22.465Z
+created: 2026-07-07T08:12:38.160Z
 modified: 2026-11-19T23:20:22.417Z
 published: 2026-11-19T23:20:22.417Z
 tags:

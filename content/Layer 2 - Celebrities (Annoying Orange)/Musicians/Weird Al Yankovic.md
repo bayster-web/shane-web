@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Musicians/Weird Al Yankovic.md
-created: 2026-11-19T23:06:22.411Z
+created: 2026-07-07T08:12:34.753Z
 modified: 2026-11-19T23:14:30.883Z
 published: 2026-11-19T23:14:30.883Z
 tags:
