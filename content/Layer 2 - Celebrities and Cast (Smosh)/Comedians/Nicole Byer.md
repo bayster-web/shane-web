@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer.md
-created: 2026-07-07T08:12:34.834Z
-modified: 2026-12-14T14:05:55.360Z
-published: 2026-12-14T14:05:55.360Z
+created: 2026-11-19T23:06:22.438Z
+modified: 2026-12-16T17:48:07.356Z
+published: 2026-12-16T17:48:07.356Z
 tags:
   - Smosh
 ---
@@ -37,7 +37,7 @@ Are You the One? The Aftermatch Live
 Friends of the People
 Like, Share, Die
 [[Comedy Bang! Bang!]]
-Angie Tribeca
+[[Angie Tribeca]]
 Animals.
 Lady Dynamite
 Party Over Here

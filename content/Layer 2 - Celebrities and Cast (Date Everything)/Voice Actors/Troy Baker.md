@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Troy Baker.md
-created: 2026-07-19T00:14:22.320Z
+created: 2026-11-19T23:06:22.431Z
 modified: 2026-12-14T21:03:54.590Z
 published: 2026-12-14T21:03:54.590Z
 tags:

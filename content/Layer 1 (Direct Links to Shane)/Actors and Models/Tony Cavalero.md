@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Tony Cavalero.md
-created: 2026-07-07T08:12:34.513Z
-modified: 2026-09-05T07:06:12.165Z
-published: 2026-09-05T07:06:12.165Z
+created: 2026-11-19T23:06:22.391Z
+modified: 2026-12-16T17:48:05.623Z
+published: 2026-12-16T17:48:05.623Z
 tags:
   - DirectShane
 ---
@@ -11,7 +11,7 @@ tags:
 [[2 Broke Girls]]
 Agent Elvis
 American Princess
-Angie Tribeca
+[[Angie Tribeca]]
 [[Archer]]
 Ben and Kate
 [[Big City Greens]]

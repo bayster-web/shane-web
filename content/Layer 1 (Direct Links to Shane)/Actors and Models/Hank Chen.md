@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Hank Chen.md
-created: 2026-07-07T08:12:34.485Z
-modified: 2026-09-05T07:06:12.042Z
-published: 2026-09-05T07:06:12.042Z
+created: 2026-11-19T23:06:22.389Z
+modified: 2026-12-16T17:30:34.396Z
+published: 2026-12-16T17:30:34.396Z
 tags:
   - DirectShane
 ---
@@ -11,7 +11,7 @@ tags:
 Life-Size 2
 [[Hacks]]
 Holiday in Santa Fe
-The OA
+[[The OA]]
 [[Full Frontal with Samantha Bee]]
 Alex, Inc
 [[Legion]]

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - Sponsors.md
-created: 2026-07-07T08:12:34.670Z
+created: 2026-11-19T23:06:22.402Z
 modified: 2026-12-14T23:32:27.463Z
 published: 2026-12-14T23:32:27.463Z
 tags:

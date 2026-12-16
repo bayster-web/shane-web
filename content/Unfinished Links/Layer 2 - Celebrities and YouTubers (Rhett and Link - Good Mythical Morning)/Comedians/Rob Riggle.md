@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Rhett and Link - Good Mythical Morning)/Comedians/Rob Riggle.md
-created: 2026-07-07T08:12:38.353Z
-modified: 2026-10-08T03:59:19.896Z
-published: 2026-10-08T03:59:19.896Z
+created: 2026-11-19T23:06:23.392Z
+modified: 2026-12-16T17:48:06.508Z
+published: 2026-12-16T17:48:06.508Z
 tags:
   - GMM
 ---
@@ -114,7 +114,7 @@ Albert
 [[Lip Sync Battle]]
 Son of Zorn
 [[The Simpsons]]
-Angie Tribeca
+[[Angie Tribeca]]
 [[Bob's Burgers]]
 [[Big Hero 6 - The Series]]
 The Epic Tales of Captain Underpants

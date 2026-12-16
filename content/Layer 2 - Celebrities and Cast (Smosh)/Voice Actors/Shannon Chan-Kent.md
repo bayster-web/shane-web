@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Shannon Chan-Kent.md
-created: 2026-07-07T08:12:38.012Z
-modified: 2026-09-05T07:06:13.862Z
-published: 2026-09-05T07:06:13.862Z
+created: 2026-11-19T23:06:22.439Z
+modified: 2026-12-16T17:36:41.058Z
+published: 2026-12-16T17:36:41.058Z
 tags:
   - Smosh
 ---
@@ -50,7 +50,7 @@ Maryoku Yummy
 [[Mega Man (Franchise)]] - Mega Man: Fully Charged
 Mobile Suit Gundam 00
 Mobile Suit Gundam 00 the Movie: A Wakening of the Trailblazer
-[[My Little Pony]] - My Little Pony: Equestria Girls, My Little Pony: Equestria Girls – Rainbow Rocks, My Little Pony: Equestria Girls – Friendship Games, My Little Pony: Equestria Girls – Legend of Everfree, My Little Pony: Equestria Girls – Forgotten Friendship, My Little Pony: The Movie, My Little Pony: Equestria Girls – Sunset's Backstage Pass, My Little Pony: Friendship Is Magic, My Little Pony: Rainbow Roadtrip, My Little Pony: Pony Life
+[[My Little Pony]] - [[My Little Pony]]: Equestria Girls, [[My Little Pony]]: Equestria Girls – Rainbow Rocks, [[My Little Pony]]: Equestria Girls – Friendship Games, [[My Little Pony]]: Equestria Girls – Legend of Everfree, [[My Little Pony]]: Equestria Girls – Forgotten Friendship, [[My Little Pony]]: The Movie, [[My Little Pony]]: Equestria Girls – Sunset's Backstage Pass, [[My Little Pony]]: Friendship Is Magic, [[My Little Pony]]: Rainbow Roadtrip, [[My Little Pony]]: Pony Life
 Nerds and Monsters
 [[Ninjago]]
 Novelmore

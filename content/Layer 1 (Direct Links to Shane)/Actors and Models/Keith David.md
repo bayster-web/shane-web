@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Keith David.md
-created: 2026-07-07T08:12:34.496Z
-modified: 2026-12-04T09:16:23.568Z
-published: 2026-12-04T09:16:23.568Z
+created: 2026-11-19T23:06:22.394Z
+modified: 2026-12-16T17:49:56.090Z
+published: 2026-12-16T17:49:56.090Z
 tags:
   - DirectShane
 ---
@@ -311,7 +311,7 @@ Stars and Bars
 Stomp the Yard 2: Homecoming
 Stranded
 Stretch Armstrong & the Flex Fighters
-Strip Law
+[[Strip Law]]
 Summer Camp Island
 [[Superhero Movie]]
 Superior Donuts

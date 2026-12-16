@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Eve Sigall.md
-created: 2026-06-30T00:08:23.850Z
-modified: 2026-09-19T14:28:09.837Z
-published: 2026-09-19T14:28:09.837Z
+created: 2026-11-19T23:06:22.394Z
+modified: 2026-12-16T17:30:34.816Z
+published: 2026-12-16T17:30:34.816Z
 tags:
   - DirectShane
 ---
@@ -49,7 +49,7 @@ The Baxters
 The Kids Are Alright
 The Napa Boys
 The Night Caller
-The OA
+[[The OA]]
 [[The Office (US)]]
 The Woman in the House Across the Street from the Girl in the Window
 [[This is Us]]

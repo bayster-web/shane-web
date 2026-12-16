@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Bruno Amato.md
-created: 2026-07-07T08:12:34.472Z
-modified: 2026-11-19T23:20:22.393Z
-published: 2026-11-19T23:20:22.393Z
+created: 2026-11-19T23:06:22.396Z
+modified: 2026-12-16T17:48:03.535Z
+published: 2026-12-16T17:48:03.535Z
 tags:
   - DirectShane
 ---
@@ -16,7 +16,7 @@ American Heiress
 [[American Housewife]]
 American Princess
 Anger Management (TV Show)
-Angie Tribeca
+[[Angie Tribeca]]
 Animal Kingdom
 [[Austin & Ally]]
 Baby Daddy

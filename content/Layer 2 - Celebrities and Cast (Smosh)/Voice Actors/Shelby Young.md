@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Shelby Young.md
-created: 2026-07-07T08:12:38.014Z
-modified: 2026-11-30T23:29:27.372Z
-published: 2026-11-30T23:29:27.372Z
+created: 2026-11-19T23:06:22.440Z
+modified: 2026-12-16T17:52:21.668Z
+published: 2026-12-16T17:52:21.668Z
 tags:
   - Smosh
   - DateEverything
@@ -227,7 +227,7 @@ Underdog
 Untamed
 Vivo
 Voicemails for Isabelle
-Wake Up Dead Man: A Knives Out Mystery
+[[Knives Out (Franchise)]] - Wake Up Dead Man: A Knives Out Mystery
 Waltzing Anna
 WandaVision
 [[What If (Show)]]?

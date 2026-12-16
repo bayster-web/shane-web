@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Musicians/Weird Al Yankovic.md
-created: 2026-07-07T08:12:34.753Z
-modified: 2026-11-19T23:14:30.883Z
-published: 2026-11-19T23:14:30.883Z
+created: 2026-11-19T23:06:22.411Z
+modified: 2026-12-16T17:49:55.701Z
+published: 2026-12-16T17:49:55.701Z
 tags:
   - AnnoyingOrange
 ---
@@ -103,7 +103,7 @@ Seriously...Phil Collins
 Spy Hard
 Square One Television
 [[Star vs. The Forces of Evil]]
-Strip Law
+[[Strip Law]]
 [[Stuart Fails to Save the Universe]]
 Tapeheads
 [[Teen Titans Go!]]

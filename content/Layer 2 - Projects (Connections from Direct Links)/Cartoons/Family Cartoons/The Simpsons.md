@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Cartoons/Family Cartoons/The Simpsons.md
-created: 2026-07-07T08:12:35.060Z
-modified: 2026-11-01T02:31:10.780Z
-published: 2026-11-01T02:31:10.780Z
+created: 2026-11-19T23:06:22.593Z
+modified: 2026-12-16T11:39:36.172Z
+published: 2026-12-16T11:39:36.172Z
 tags:
   - ShaneLinks
 ---
@@ -23,7 +23,7 @@ tags:
 [[CCs (Chips)]] - https://youtu.be/nLDFsybebJ0
 [[Suntory]] (C.C. Lemon) - https://youtu.be/d1EdoUCIUeU
 [[TGI Fridays]] - https://youtu.be/RnFz9AENyVc
-[[Ramada (Hotel Chain)]] - https://youtu.be/RnFz9AEhttps://youtu.be/RnFz9AENyVcNyVc
+[[Ramada (Hotel Chain)]] - https://youtu.be/RnFz9AE
 1-800-COLLECT - https://youtu.be/RnFz9AENyVc
 [[Doritos]] - https://youtu.be/RnFz9AENyVc
 [[Intel]] (Pentium II) - https://youtu.be/RnFz9AENyVc
@@ -47,3 +47,4 @@ Fox Sports - https://youtu.be/RnFz9AENyVc
 [[Subway]] (no video for the ad has been found.)
 [[Kinder Surprise]] - https://youtu.be/8EBdwtQf8GU
 [[Jack in the Box]] - https://youtu.be/U9DxdGrkyOw
+[[Playboy Magazine]] (Front Cover, November 2009) - https://www.playboy.com/read/marge-simpson-playboy / https://simpsonswiki.com/wiki/Playboy

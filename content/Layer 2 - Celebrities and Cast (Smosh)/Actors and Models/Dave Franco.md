@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Dave Franco.md
-created: 2026-07-07T08:12:34.800Z
+created: 2026-11-19T23:06:22.447Z
 modified: 2026-09-30T09:20:37.220Z
 published: 2026-09-30T09:20:37.220Z
 tags:

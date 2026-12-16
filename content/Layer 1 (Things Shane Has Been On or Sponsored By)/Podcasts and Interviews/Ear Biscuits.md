@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/Ear Biscuits.md
-created: 2026-06-27T21:01:21.064Z
-modified: 2026-12-15T14:20:08.384Z
-published: 2026-12-15T14:20:08.384Z
+created: 2026-11-19T23:06:22.401Z
+modified: 2026-12-16T17:51:10.812Z
+published: 2026-12-16T17:51:10.812Z
 tags:
   - ShaneOn
 ---
@@ -96,6 +96,6 @@ Stevie Wynne Levine & Kevin Kostelnik
 The Gregory Brothers
 [[Toby Turner (Tobuscus)]]
 [[TomSka]]
-Troye Sivan
+[[Troye Sivan]]
 [[Tyler Oakley]]
 Vitaly Zdorovetskiy
