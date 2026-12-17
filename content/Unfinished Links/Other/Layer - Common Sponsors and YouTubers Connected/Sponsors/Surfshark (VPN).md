@@ -1,3 +1,0 @@
-# Sponsored YouTubers
-
-[[TomSka]]
