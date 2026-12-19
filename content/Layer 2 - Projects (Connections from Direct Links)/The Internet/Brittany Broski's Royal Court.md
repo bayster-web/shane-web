@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Brittany Broski's Royal Court.md
-created: 2026-11-19T23:06:22.560Z
-modified: 2026-12-16T09:27:06.701Z
-published: 2026-12-16T09:27:06.701Z
+created: 2026-07-03T22:31:13.012Z
+modified: 2026-12-19T04:51:40.910Z
+published: 2026-12-19T04:51:40.910Z
 tags:
   - ShaneLinks
   - RoyalCourt
@@ -105,5 +105,9 @@ The [[Basement Yard]]
 [[VanillaMace]]
 [[Mckenna Grace]]
 [[Hunter Schafer]]
+[[Brittany Snow]]
+[[Malin Akerman]]
+[[Anya Taylor-Joy]]
+[[Last Meals (Mythical Kitchen)]] Host - [[Josh Scherer]]
 
 _Partnered with Nintendo for [[The Legend of Zelda (Franchise)]] - OOT Remake_ - https://youtu.be/O1fgerrVkNI

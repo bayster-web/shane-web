@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Podcasts/Impaulsive.md
-created: 2026-11-19T23:06:22.655Z
-modified: 2026-12-06T16:16:59.977Z
-published: 2026-12-06T16:16:59.977Z
+created: 2026-08-01T04:46:12.248Z
+modified: 2026-12-18T21:10:16.674Z
+published: 2026-12-18T21:10:16.674Z
 ---
 
 [[Logan Paul]] - Host
@@ -103,7 +103,7 @@ Ty Dolla \$ign
 Livvy Dunne (Social Media Person)
 Travis Scott
 Shareef O'Neal ([[Shaquille O'Neal]]'s son)
-The Chainsmokers
+[[The Chainsmokers]]
 Alix Earle
 [[Guy Fieri]]
 Odell Beckham Jr. (NFL wide receiver)

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Comedians/Bo Burnham.md
-created: 2026-11-19T23:06:22.371Z
+created: 2026-07-07T08:12:34.521Z
 modified: 2026-12-14T13:56:30.198Z
 published: 2026-12-14T13:56:30.198Z
 tags:

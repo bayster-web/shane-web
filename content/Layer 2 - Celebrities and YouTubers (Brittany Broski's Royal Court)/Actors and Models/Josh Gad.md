@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Josh Gad.md
-created: 2026-11-19T23:06:22.472Z
+created: 2026-07-07T08:12:38.178Z
 modified: 2026-12-10T04:48:46.737Z
 published: 2026-12-10T04:48:46.737Z
 tags:

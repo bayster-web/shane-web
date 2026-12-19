@@ -1,5 +1,5 @@
 [[Good Mythical Morning]] - Mythical Brand/Company
-Host - Josh Scherer
+Host - [[Josh Scherer]]
 
 # People Who Have Been Guests
 

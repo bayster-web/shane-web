@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Celebrity Medium with Tyler Henry.md
-created: 2026-11-19T23:06:22.533Z
-modified: 2026-12-11T18:54:18.292Z
-published: 2026-12-11T18:54:18.292Z
+created: 2026-07-07T08:12:35.621Z
+modified: 2026-12-18T21:41:55.188Z
+published: 2026-12-18T21:41:55.188Z
 tags: []
 ---
 
@@ -171,7 +171,7 @@ RuPaul
 Ryan Lochte
 Savannah Chrisley
 Scheana Shay
-Selma Blair
+[[Selma Blair]]
 Shaniece Hairston
 Shanola Hampton
 Sofía Vergara

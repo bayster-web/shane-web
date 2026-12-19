@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Shane Dawson.md
-created: 2026-11-19T23:06:23.445Z
-modified: 2026-12-15T14:16:41.035Z
-published: 2026-12-15T14:16:41.035Z
+created: 2026-07-07T08:12:38.423Z
+modified: 2026-12-19T03:52:30.359Z
+published: 2026-12-19T03:52:30.359Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
@@ -112,6 +112,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - MyMusic
 - Not Cool ([[Dance Central]] heavy product placement)
 - Not Too Deep with Grace Helbig (podcast)
+- [[Rob Has A Podcast]] (twice)
 - **[[Smiley]]**
 - [[The Grace Helbig Show]] (E! TV Show)
 - You Deserve A Drink (Mamrie Hart webseries)
@@ -122,6 +123,8 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[McDonalds]] Commercial (https://www.youtube.com/watch?v=6sYZifMP1QI)
 - [[Just Dance (Series)]] - Just Dance 4 Commercial (https://www.youtube.com/watch?v=K9zMen63b7k)
 - [[Keywords Press (Imprint of Atria - Simon and Schuster)]] (via both of his books)
+
+Spottable in the audience at a taping of [[Big Brother (US)]] Season 15, Episode 31 - ![[Pasted image 20261219140907.png]]
 
 # **[[Smosh]]**
 

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Smosh Cast/Amanda Lehan-Canto.md
-created: 2026-11-19T23:06:23.254Z
+created: 2026-07-07T08:12:37.950Z
 modified: 2026-11-12T04:49:41.131Z
 published: 2026-11-12T04:49:41.131Z
 tags:

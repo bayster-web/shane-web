@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Trisha Paytas.md
-created: 2026-11-19T23:06:22.388Z
+created: 2026-07-06T11:43:57.391Z
 modified: 2026-11-07T06:51:56.078Z
 published: 2026-11-07T06:51:56.078Z
 tags:
