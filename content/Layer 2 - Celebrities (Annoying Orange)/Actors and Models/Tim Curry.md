@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Tim Curry.md
-created: 2026-07-07T08:12:34.725Z
+created: 2026-11-19T23:06:22.424Z
 modified: 2026-11-24T18:06:06.586Z
 published: 2026-11-24T18:06:06.586Z
 tags:

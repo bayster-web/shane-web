@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Dune (Franchise).md
-created: 2026-07-07T08:12:35.381Z
+created: 2026-12-12T11:26:32.096Z
 modified: 2026-10-29T21:41:51.719Z
 published: 2026-10-29T21:41:51.719Z
 tags: []

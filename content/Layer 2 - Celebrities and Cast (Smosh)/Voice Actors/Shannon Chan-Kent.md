@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Shannon Chan-Kent.md
-created: 2026-07-07T08:12:38.012Z
+created: 2026-11-19T23:06:22.439Z
 modified: 2026-12-16T17:36:41.058Z
 published: 2026-12-16T17:36:41.058Z
 tags:
