@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Sarah Natochenny.md
-created: 2026-11-19T23:06:22.441Z
+created: 2026-07-07T08:12:38.010Z
 modified: 2026-11-14T14:10:33.190Z
 published: 2026-11-14T14:10:33.190Z
 tags:

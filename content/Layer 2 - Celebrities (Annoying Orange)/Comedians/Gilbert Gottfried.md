@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Gilbert Gottfried.md
-created: 2026-11-19T23:06:22.412Z
+created: 2026-07-07T08:12:34.731Z
 modified: 2026-12-11T18:33:20.041Z
 published: 2026-12-11T18:33:20.041Z
 tags:

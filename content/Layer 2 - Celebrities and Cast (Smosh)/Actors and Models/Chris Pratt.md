@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Chris Pratt.md
-created: 2026-11-19T23:06:22.446Z
+created: 2026-07-07T08:12:34.798Z
 modified: 2026-11-19T23:16:09.448Z
 published: 2026-11-19T23:16:09.448Z
 tags:

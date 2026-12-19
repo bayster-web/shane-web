@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Nicholas Hoult.md
-created: 2026-11-19T23:06:22.475Z
+created: 2026-07-07T08:12:38.197Z
 modified: 2026-10-24T16:59:17.055Z
 published: 2026-10-24T16:59:17.055Z
 tags:

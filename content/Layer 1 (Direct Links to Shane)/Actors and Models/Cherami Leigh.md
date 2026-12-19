@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Cherami Leigh.md
-created: 2026-11-19T23:06:22.396Z
-modified: 2026-12-14T04:05:40.653Z
-published: 2026-12-14T04:05:40.653Z
+created: 2026-07-07T08:12:34.474Z
+modified: 2026-11-24T18:11:59.911Z
+published: 2026-11-24T18:11:59.911Z
 tags:
   - DirectShane
   - Fortnite

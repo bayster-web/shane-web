@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Video Games/Destiny 2.md
-created: 2026-11-19T23:06:22.548Z
+created: 2026-07-07T08:12:35.908Z
 modified: 2026-09-05T07:06:17.581Z
 published: 2026-09-05T07:06:17.581Z
 tags:
