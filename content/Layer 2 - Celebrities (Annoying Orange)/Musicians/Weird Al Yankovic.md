@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Musicians/Weird Al Yankovic.md
-created: 2026-07-07T08:12:34.753Z
-modified: 2026-12-16T17:49:55.701Z
-published: 2026-12-16T17:49:55.701Z
+created: 2026-11-19T23:06:22.411Z
+modified: 2026-12-20T14:46:37.553Z
+published: 2026-12-20T14:46:37.553Z
 tags:
   - AnnoyingOrange
 ---
@@ -48,6 +48,7 @@ Galavant
 Gaming Show (In My Parents' Garage)
 Garfunkel and Oates
 Good Morning Today
+[[Grand Theft Auto Franchise]] - Grand Theft Auto VI
 [[Gravity Falls]]
 [[Gutenberg! The Musical! (Broadway)]]
 [[Hailey's On It]]!

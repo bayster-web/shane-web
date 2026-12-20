@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Commercials/Taco Bell.md
-created: 2026-07-07T08:12:34.585Z
+created: 2026-11-19T23:06:22.399Z
 modified: 2026-09-24T16:17:40.068Z
 published: 2026-09-24T16:17:40.068Z
 tags:

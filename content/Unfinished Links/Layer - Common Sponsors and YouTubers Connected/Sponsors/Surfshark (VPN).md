@@ -1,3 +1,5 @@
+Merged with [[NordVPN]]'s parent company -- seperately owns [[Incogni]]
+
 # Sponsored YouTubers
 
 [[TomSka]]

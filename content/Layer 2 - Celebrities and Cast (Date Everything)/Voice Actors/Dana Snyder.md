@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Dana Snyder.md
-created: 2026-07-16T09:12:29.391Z
-modified: 2026-11-19T23:21:56.674Z
-published: 2026-11-19T23:21:56.674Z
+created: 2026-11-19T23:06:22.428Z
+modified: 2026-12-20T14:45:23.807Z
+published: 2026-12-20T14:45:23.807Z
 tags:
   - DateEverything
 ---
@@ -39,7 +39,6 @@ DC Super Friends
 Farzar
 [[Fish Hooks]]
 [[Gamer's Guide to Pretty Much Everything]]
-[[Grand Theft Auto Franchise]] - Grand Theft Auto VI
 Harvey Beaks
 Hell and Back
 [[Jellystone]]!

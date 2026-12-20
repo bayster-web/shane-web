@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Smosh Cast/Damien Haas.md
-created: 2026-07-07T08:12:37.966Z
-modified: 2026-09-05T07:06:28.223Z
-published: 2026-09-05T07:06:28.223Z
+created: 2026-11-19T23:06:23.254Z
+modified: 2026-12-20T14:44:29.634Z
+published: 2026-12-20T14:44:29.634Z
 tags:
   - Smosh
   - Fortnite
@@ -26,7 +26,7 @@ Fae Farm
 [[Fortnite]]
 [[Fortnite]]: Chapter 2 & 4 & 5 & 6
 [[Glee]]
-[[Grand Theft Auto Franchise]] - GTA V
+[[Grand Theft Auto Franchise]] - Grand Theft Auto V, Grand Theft Auto VI
 [[Halo (Franchise)]] - Halo Wars 2, Halo: The Fall of Reach
 [[Hoppers]]
 Hunting Simulator 2: A Ranger's Life
