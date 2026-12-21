@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Howie Mandel.md
-created: 2026-11-19T23:06:22.438Z
+created: 2026-07-07T08:12:34.829Z
 modified: 2026-12-10T04:48:59.226Z
 published: 2026-12-10T04:48:59.226Z
 tags:

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Shelby Young.md
-created: 2026-11-19T23:06:22.440Z
+created: 2026-07-07T08:12:38.014Z
 modified: 2026-12-16T17:52:21.668Z
 published: 2026-12-16T17:52:21.668Z
 tags:

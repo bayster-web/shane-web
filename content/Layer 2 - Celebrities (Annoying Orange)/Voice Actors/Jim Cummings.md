@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Jim Cummings.md
-created: 2026-11-19T23:06:22.416Z
+created: 2026-07-07T08:12:34.777Z
 modified: 2026-12-11T18:33:22.453Z
 published: 2026-12-11T18:33:22.453Z
 tags:

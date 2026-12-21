@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/MrBeast.md
-created: 2026-11-19T23:06:22.561Z
+created: 2026-07-07T08:12:35.873Z
 modified: 2026-12-19T17:17:53.711Z
 published: 2026-12-19T17:17:53.711Z
 tags:

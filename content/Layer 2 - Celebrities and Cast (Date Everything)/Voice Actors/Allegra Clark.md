@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Allegra Clark.md
-created: 2026-11-19T23:06:22.433Z
-modified: 2026-12-14T04:05:40.672Z
-published: 2026-12-14T04:05:40.672Z
+created: 2026-07-19T00:19:45.791Z
+modified: 2026-12-12T04:11:21.480Z
+published: 2026-12-12T04:11:21.480Z
 tags:
   - DateEverything
   - Fortnite

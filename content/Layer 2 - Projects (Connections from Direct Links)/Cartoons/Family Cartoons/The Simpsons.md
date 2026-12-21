@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Cartoons/Family Cartoons/The Simpsons.md
-created: 2026-11-19T23:06:22.593Z
+created: 2026-07-07T08:12:35.060Z
 modified: 2026-12-16T11:39:36.172Z
 published: 2026-12-16T11:39:36.172Z
 tags:

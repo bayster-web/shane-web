@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Drake Bell.md
-created: 2026-11-19T23:06:22.394Z
+created: 2026-07-16T14:11:45.743Z
 modified: 2026-11-19T23:20:01.936Z
 published: 2026-11-19T23:20:01.936Z
 tags:

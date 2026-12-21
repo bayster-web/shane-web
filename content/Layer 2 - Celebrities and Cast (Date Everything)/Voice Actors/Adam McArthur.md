@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Adam McArthur.md
-created: 2026-11-19T23:06:22.428Z
+created: 2026-07-19T00:19:55.592Z
 modified: 2026-09-05T07:06:13.382Z
 published: 2026-09-05T07:06:13.382Z
 tags:

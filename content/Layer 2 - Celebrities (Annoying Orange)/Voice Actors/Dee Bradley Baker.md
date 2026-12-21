@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Dee Bradley Baker.md
-created: 2026-11-19T23:06:22.416Z
+created: 2026-07-07T08:12:34.773Z
 modified: 2026-11-26T02:50:51.823Z
 published: 2026-11-26T02:50:51.823Z
 tags:

@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Unfinished Links/Other/Elon Musk.md
-created: 2026-11-19T23:06:23.214Z
+created: 2026-07-07T08:12:38.409Z
 modified: 2026-12-11T18:42:56.561Z
 published: 2026-12-11T18:42:56.561Z
 ---

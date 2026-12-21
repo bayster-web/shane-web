@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Tiffany Haddish.md
-created: 2026-11-19T23:06:22.439Z
+created: 2026-07-07T08:12:34.837Z
 modified: 2026-11-24T19:36:43.356Z
 published: 2026-11-24T19:36:43.356Z
 tags:
