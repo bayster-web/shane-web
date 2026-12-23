@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Jim Cummings.md
-created: 2026-07-07T08:12:34.777Z
-modified: 2026-12-11T18:33:22.453Z
-published: 2026-12-11T18:33:22.453Z
+created: 2026-11-19T23:06:22.416Z
+modified: 2026-12-23T02:31:12.132Z
+published: 2026-12-23T02:31:12.132Z
 tags:
   - AnnoyingOrange
 ---
@@ -254,7 +254,7 @@ The Hot Rod Dogs and Cool Car Cats
 [[The Hunchback of Notre Dame]]
 [[The Hunchback of Notre Dame II]]
 The Incredible Hulk
-[[Layer 3 - Projects (Big Connections to Annoying Orange Cast)/Movies/Kids Movies/Disney/The Incredibles]]
+[[The Incredibles (2004)]]
 [[The Jungle Book 2]]
 The King of Kings
 The Land Before Time VII: The Stone of Cold Fire

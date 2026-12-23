@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Richard (Steven) Horvitz.md
-created: 2026-07-07T08:12:38.009Z
+created: 2026-11-19T23:06:22.439Z
 modified: 2026-11-24T19:40:04.140Z
 published: 2026-11-24T19:40:04.140Z
 tags:

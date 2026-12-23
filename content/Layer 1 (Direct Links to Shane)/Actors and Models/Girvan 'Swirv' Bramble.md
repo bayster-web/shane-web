@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Girvan 'Swirv' Bramble.md
-created: 2026-07-07T08:12:34.484Z
+created: 2026-11-19T23:06:22.391Z
 modified: 2026-12-12T04:11:21.423Z
 published: 2026-12-12T04:11:21.423Z
 tags:

@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Zachary Quinto.md
-created: 2026-07-07T08:12:34.518Z
-modified: 2026-09-05T07:06:12.187Z
-published: 2026-09-05T07:06:12.187Z
+created: 2026-11-19T23:06:22.392Z
+modified: 2026-12-16T17:31:23.712Z
+published: 2026-12-16T17:31:23.712Z
 tags:
   - DirectShane
 ---

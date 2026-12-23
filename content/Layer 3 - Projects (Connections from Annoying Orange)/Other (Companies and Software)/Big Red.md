@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Other (Companies and Software)/Big Red.md
-created: 2026-07-07T08:12:36.799Z
+created: 2026-11-19T23:06:22.837Z
 modified: 2026-09-05T07:06:21.453Z
 published: 2026-09-05T07:06:21.453Z
 tags:
