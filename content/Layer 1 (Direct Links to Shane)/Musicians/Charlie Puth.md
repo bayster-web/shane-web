@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Musicians/Charlie Puth.md
 created: 2026-07-07T08:12:34.533Z
-modified: 2026-12-26T02:27:28.963Z
-published: 2026-12-26T02:27:28.963Z
+modified: 2026-12-26T06:35:57.096Z
+published: 2026-12-26T06:35:57.096Z
 tags:
   - DirectShane
   - CharliePuth
