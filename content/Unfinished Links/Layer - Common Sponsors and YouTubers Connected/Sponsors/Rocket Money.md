@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer - Common Sponsors and YouTubers Connected/Sponsors/Rocket Money.md
 created: 2026-11-19T23:06:22.408Z
-modified: 2026-12-19T20:33:38.299Z
-published: 2026-12-19T20:33:38.299Z
+modified: 2026-12-25T03:44:06.465Z
+published: 2026-12-25T03:44:06.465Z
 tags:
   - ShaneOn
 ---
@@ -18,3 +18,4 @@ https://www.rocketcompanies.com/press-release/adding-rocket-fuel-to-your-finance
 [[Shane Dawson]]
 [[Smosh]] Reddit Stories
 [[Garrett Watts]] - https://youtu.be/azvI6AsfQoE
+[[Jacksfilms]] - https://youtu.be/MvJz\_MdmdAU

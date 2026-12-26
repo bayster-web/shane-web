@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer.md
-created: 2026-11-19T23:06:22.438Z
-modified: 2026-12-16T17:48:07.356Z
-published: 2026-12-16T17:48:07.356Z
+created: 2026-07-07T08:12:34.834Z
+modified: 2026-12-26T02:37:49.317Z
+published: 2026-12-26T02:37:49.317Z
 tags:
   - Smosh
 ---
@@ -48,7 +48,7 @@ Transparent
 [[BoJack Horseman]]
 Loosely Exactly Nicole
 [[Celebrity Family Feud]]
-Michael Bolton's Big, Sexy Valentine's Day Special
+[[Michael Bolton]]'s Big, Sexy Valentine's Day Special
 [[Young & Hungry]]
 [[Star vs. the Forces of Evil]]
 [[Nailed It]]!

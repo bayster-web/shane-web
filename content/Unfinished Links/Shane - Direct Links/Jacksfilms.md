@@ -1,12 +1,16 @@
 ---
 publish: true
 permalink: /Unfinished Links/Shane - Direct Links/Jacksfilms.md
-created: 2026-11-19T23:06:23.209Z
-modified: 2026-12-20T23:03:06.271Z
-published: 2026-12-20T23:03:06.271Z
+created: 2026-07-07T08:12:38.412Z
+modified: 2026-12-25T06:31:09.211Z
+published: 2026-12-25T06:31:09.211Z
 ---
 
 MOVE UNDER [[Shane Dawson]]
+
+# Sponsors
+
+Opus Clip - https://www.youtube.com/watch?v=8EN\_QJN9pUM
 
 # YouTubers Collabed With
 

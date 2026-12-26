@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Sponsors/CookUnity.md
-created: 2026-11-19T23:06:22.404Z
+created: 2026-07-07T08:12:34.630Z
 modified: 2026-09-05T07:06:12.622Z
 published: 2026-09-05T07:06:12.622Z
 tags:

@@ -114,7 +114,7 @@ Bajillion Dollar Propertie\$
 The Adult Swim Golf Classic
 [[The Good Place]]
 [[Big Little Lies]]
-Michael Bolton's Big, Sexy Valentine's Day Special
+[[Michael Bolton]]'s Big, Sexy Valentine's Day Special
 [[Veep]]
 Wet Hot American Summer: Ten Years Later
 Do You Want to See a Dead Body?

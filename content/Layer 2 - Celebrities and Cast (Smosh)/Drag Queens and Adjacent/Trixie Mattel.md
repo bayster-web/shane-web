@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Drag Queens and Adjacent/Trixie Mattel.md
-created: 2026-11-19T23:06:22.442Z
+created: 2026-07-07T08:12:37.917Z
 modified: 2026-12-06T15:55:04.034Z
 published: 2026-12-06T15:55:04.034Z
 tags:

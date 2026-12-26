@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Fred Armisen.md
-created: 2026-11-19T23:06:22.473Z
-modified: 2026-12-11T18:43:44.689Z
-published: 2026-12-11T18:43:44.689Z
+created: 2026-07-07T08:12:38.167Z
+modified: 2026-12-26T02:37:49.736Z
+published: 2026-12-26T02:37:49.736Z
 tags:
   - RoyalCourt
 ---
@@ -129,7 +129,7 @@ Difficult People
 Man Seeking Woman
 Blunt Talk
 [[Unbreakable Kimmy Schmidt]]
-Michael Bolton's Big, Sexy Valentine's Day Special
+[[Michael Bolton]]'s Big, Sexy Valentine's Day Special
 [[Son of Zorn]]
 Animals.
 Comrade Detective

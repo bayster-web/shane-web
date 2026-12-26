@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Musicians/Charlie Puth.md
-created: 2026-11-19T23:06:22.379Z
-modified: 2026-11-07T06:42:56.382Z
-published: 2026-11-07T06:42:56.382Z
+created: 2026-07-07T08:12:34.533Z
+modified: 2026-12-26T02:27:28.963Z
+published: 2026-12-26T02:27:28.963Z
 tags:
   - DirectShane
   - CharliePuth
@@ -125,7 +125,7 @@ Lil Dicky's Earth -
 [[John Legend]]
 [[Psy]]
 [[Bad Bunny]]
-[[Kris Wu (Exo)]]
+[[Kris Wu (EXO)]]
 [[Backstreet Boys]]
 [[Leonardo DiCaprio]]
 

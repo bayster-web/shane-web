@@ -1,7 +1,7 @@
 ---
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/Ear Biscuits.md
-created: 2026-11-19T23:06:22.401Z
+created: 2026-06-27T21:01:21.064Z
 modified: 2026-12-16T17:51:10.812Z
 published: 2026-12-16T17:51:10.812Z
 tags:

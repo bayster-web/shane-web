@@ -1,9 +1,9 @@
 ---
 publish: true
 permalink: /Shane Dawson.md
-created: 2026-11-19T23:06:23.445Z
-modified: 2026-12-19T05:36:27.288Z
-published: 2026-12-19T05:36:27.288Z
+created: 2026-07-07T08:12:38.423Z
+modified: 2026-12-19T05:36:19.564Z
+published: 2026-12-19T05:36:19.564Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
