@@ -1,16 +1,23 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Sonic VAs/Colleen O'Shaughnessey
+created: 2026-11-24T17:56:05.120Z
+modified: 2026-11-24T18:59:01.475Z
+published: 2026-11-24T18:59:01.475Z
+---
 Adventures in Voice Acting
 [[Alpha Protocol]]
-Axel: The Biggest Little Hero (2013)
+Axel: The Biggest Little Hero (2013) 
 Battle B-Daman
 B-Daman Crossfire
 Black Jack
-[[Bleach Franchise]]
-Bleach: Memories of Nobody (2006)
+[[Bleach Franchise]] 
+Bleach: Memories of Nobody (2006) 
 Bleach series
 Bleach: Thousand-Year Blood War
 [[Blue Exorcist]]
 [[Boruto]]: Naruto Next Generations
-Boruto: Naruto the Movie (2015)
+Boruto: Naruto the Movie (2015) 
 [[Bungo Stray Dogs]]
 Chainsmoker Cat
 [[Cookie Run]] - Cookie Run: Kingdom
@@ -37,7 +44,7 @@ Hanazuki: Full of Treasures
 [[Hearthstone]]
 [[Hitman (Franchise)]] - Hitman (2016)
 [[Homestuck]]: The Animated Pilot
-Horton Hears a Who!
+Horton Hears a Who! 
 I Know That Voice
 Important Things with Demetri Martin
 [[Initial D]] First Stage
@@ -62,29 +69,29 @@ Mirage of Blaze
 [[Mobile Suit Gundam]]: The Origin
 [[Mobile Suit Gundam]] Unicorn
 Monster
-Monsters University
-Murder and Cocktails
+Monsters University 
+Murder and Cocktails 
 [[My Next Life as a Villainess]]: All Routes Lead to Doom!
 [[Naruto]]
 Naruto series
 Naruto: Shippuden
-Naruto Shippuden the Movie: The Will of Fire
+Naruto Shippuden the Movie: The Will of Fire 
 Nier: Automata Ver1.1a
 Nodame Cantabile
 [[OK K.O. - Let's Be Heroes]]
-Okko's Inn
+Okko's Inn 
 Overman King Gainer
-Party Central
+Party Central 
 [[Persona (Franchise)]] - Persona 5 Strikers
 Pinkfong Wonderstar
-[[Ponyo]]
+[[Ponyo]] 
 [[Psychonauts (Series)]] - Psychonauts
 Random! Cartoons
 Red Ninja: End of Honor
-Road to Ninja: Naruto the Movie
+Road to Ninja: Naruto the Movie 
 Rogue Galaxy
 [[Sailor Moon]]
-[[Sailor Moon]] Super S: The Movie / Sailor Moon Super S Plus: Ami's First Love
+[[Sailor Moon]] Super S: The Movie / Sailor Moon Super S Plus: Ami's First Love 
 [[Shenmue (Franchise)]] - Shenmue III
 Slayers Evolution–R
 Slayers Revolution
@@ -96,7 +103,7 @@ South Park: The Fractured but Whole
 South Park: The Stick of Truth
 Special Agent Oso
 Spider-Man
-[[Spirited Away]]
+[[Spirited Away]] 
 SpongeBob SquarePants Featuring Nicktoons: Globs of Doom
 Star Wars: The Old Republic
 Static Shock
@@ -107,29 +114,29 @@ Tenkai Knights
 The Adventures of Kid Danger (2018)
 The Avengers: Earth's Mightiest Heroes (2010–2013)
 The Kids from Room 402
-The Last: Naruto the Movie
+The Last: Naruto the Movie 
 [[The Legend of Heroes Franchise]] - The Legend of Heroes: Trails Through Daybreak, The Legend of Heroes: Trails Through Daybreak II
 The Life and Times of Juniper Lee
 [[The Loud House]]
 The Oogieloves in the Big Balloon Adventure
 The Orbital Children
-The Orbital Children
+The Orbital Children 
 The Painting Harlequin
 The Replacements
 Tokyo Pig
 Towa and the Guardians of the Sacred Tree
 Tower of Fantasy
-Toy Story 3 (2010)
+Toy Story 3 (2010) 
 [[Valkyria Chronicles (Franchise)]] - Valkyria Chronicles, Valkyria Chronicles II
 [[Vampire Knight (Series)]]
 Vandread
 [[Violet Evergarden]]: Eternity and the Auto Memory Doll I
-[[Violet Evergarden]]: The Movie
+[[Violet Evergarden]]: The Movie 
 Violetta
 [[Scooby-Doo Franchise]] - What's New, Scooby-Doo?
 What's with Andy? (2001–2002)
 WildStar
-[[Winx Club]]: The Mystery of the Abyss
+[[Winx Club]]: The Mystery of the Abyss 
 Xenosaga Episode II: Jenseits von Gut und Böse
 Zatch Bell!
 Zatch Bell! Mamodo Fury

@@ -1,3 +1,10 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Madelyn Cline
+created: 2026-12-16T09:22:21.014Z
+modified: 2026-12-16T17:53:36.169Z
+published: 2026-12-16T17:53:36.169Z
+---
 23rd Psalm: Redemption
 Children of Wax
 Bridge the Cap

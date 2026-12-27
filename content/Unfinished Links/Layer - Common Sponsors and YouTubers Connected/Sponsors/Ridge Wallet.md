@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer - Common Sponsors and YouTubers Connected/Sponsors/Ridge Wallet.md
+permalink: /Unfinished Links/Layer - Common Sponsors and YouTubers Connected/Sponsors/Ridge Wallet
 created: 2026-11-19T23:06:22.407Z
 modified: 2026-09-05T07:06:12.692Z
 published: 2026-09-05T07:06:12.692Z
 tags:
   - ShaneOn
 ---
+

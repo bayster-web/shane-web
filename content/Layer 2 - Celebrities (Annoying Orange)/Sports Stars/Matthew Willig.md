@@ -1,15 +1,14 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Sports Stars/Matthew Willig.md
-created: 2026-07-07T08:12:34.762Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Sports Stars/Matthew Willig
+created: 2026-11-19T23:06:22.413Z
 modified: 2026-11-19T23:20:22.402Z
 published: 2026-11-19T23:20:22.402Z
 tags:
   - AnnoyingOrange
 ---
 
-# [[NFL (Football)]]
-
+# [[NFL (Football)]] 
 [[New York Jets]] (1992–1995)
 [[Atlanta Falcons]] (1996–1997)
 [[Green Bay Packers]] (1998)
@@ -20,7 +19,6 @@ tags:
 [[St. Louis Rams]] (2005)
 
 # Acting
-
 Full Contact
 The Benchwarmers
 A Girl and a Gun
@@ -87,7 +85,6 @@ The Ballad of Buster Scruggs
 [[Spider-Man Franchise]] - Spider-Man: Shattered Dimensions
 
 # Commercials
-
 [[Capital One]] (alongside David Spade)
 [[Bud Light]]
 [[Halls]] (cough drop)

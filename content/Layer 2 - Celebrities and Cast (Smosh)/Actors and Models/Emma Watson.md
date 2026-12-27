@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Emma Watson.md
-created: 2026-07-07T08:12:34.802Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Emma Watson
+created: 2026-11-19T23:06:22.444Z
 modified: 2026-09-05T07:06:13.666Z
 published: 2026-09-05T07:06:13.666Z
 tags:
@@ -25,6 +25,5 @@ Ballet Shoes
 [[One Night Only]] Music Video (Say You Don't Want It)
 
 # Commercials
-
 [[Prada]] Paradoxe - https://www.youtube.com/watch?v=dzOqyG73KuE
 [[Lancôme]] - https://youtu.be/dPJvhBnOhsI

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Tom Kenny.md
-created: 2026-07-07T08:12:34.784Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Tom Kenny
+created: 2026-11-19T23:06:22.416Z
 modified: 2026-11-24T18:05:58.238Z
 published: 2026-11-24T18:05:58.238Z
 tags:
@@ -284,11 +284,9 @@ Woody Woodpecker Goes to Camp
 [[WordGirl]]
 Xiaolin Showdown
 Zambezia
-
 # Video Games
-
 Adventure Time: Pirates of the Enchiridion
-_ALL SPONGEBOB SQUAREPANTS GAMES_
+*ALL SPONGEBOB SQUAREPANTS GAMES*
 Brave: The Search for Spirit Dancer
 Cartoon Network Racing
 CatDog: Quest for the Golden Hydrant

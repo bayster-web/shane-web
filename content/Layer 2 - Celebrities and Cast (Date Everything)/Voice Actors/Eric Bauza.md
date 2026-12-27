@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Eric Bauza.md
-created: 2026-07-19T00:14:50.291Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Eric Bauza
+created: 2026-11-19T23:06:22.431Z
 modified: 2026-11-24T18:06:12.540Z
 published: 2026-11-24T18:06:12.540Z
 tags:
@@ -120,7 +120,7 @@ Ren & Stimpy "Adult Party Cartoon"
 Samurai Rabbit: The Usagi Chronicles
 [[Sanjay and Craig]]
 Saturday Morning All Star Hits!
-[[Scooby-Doo Franchise]] - Scooby-Doo! and [[WWE]]: Curse of the Speed Demon, Scooby-Doo! Frankencreepy, Scooby-Doo! Moon Monster Madness, Scooby-Doo! Mystery Incorporated,
+[[Scooby-Doo Franchise]] - Scooby-Doo! and [[WWE]]: Curse of the Speed Demon, Scooby-Doo! Frankencreepy, Scooby-Doo! Moon Monster Madness, Scooby-Doo! Mystery Incorporated, 
 Scooby-Doo! Stage Fright
 [[Smurfs Franchise]] - Smurfs: The Lost Village
 [[Solar Opposites]]

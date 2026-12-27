@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Patton Oswalt.md
-created: 2026-07-07T08:12:34.735Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Patton Oswalt
+created: 2026-11-19T23:06:22.412Z
 modified: 2026-12-06T16:00:49.005Z
 published: 2026-12-06T16:00:49.005Z
 tags:
@@ -29,7 +29,7 @@ Aqua Teen Hunger Force Zombie Ninja Pro-Am
 [[Archer]]
 A Very [[Harold & Kumar]] 3D Christmas
 Axe Cop
-Bajillion Dollar Propertie\$
+Bajillion Dollar Propertie$
 Balls of Fury
 [[Batman Franchise]] - [[Batman Beyond]]
 Battle Creek
@@ -124,7 +124,7 @@ MEAD
 Mickey and the Roadster Racers
 Mighty Med
 Miles from Tomorrowland
-[[Minecraft - Story Mode]]
+[[Minecraft - Story Mode]] 
 [[Modern Family]]
 M.O.D.O.K.
 Mr. Show with Bob and David

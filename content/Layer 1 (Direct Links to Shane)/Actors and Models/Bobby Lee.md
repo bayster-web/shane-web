@@ -1,14 +1,14 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Bobby Lee.md
-created: 2026-07-07T08:12:34.471Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Bobby Lee
+created: 2026-11-19T23:06:22.393Z
 modified: 2026-12-06T15:55:19.065Z
 published: 2026-12-06T15:55:19.065Z
 tags:
   - DirectShane
 ---
 
-\=3 - [[Ray William Johnson (Equals Three)]]
+=3 - [[Ray William Johnson (Equals Three)]]
 2 Different Tears ([[Wonder Girls]] music video)
 Alone Together
 [[American Dad]]

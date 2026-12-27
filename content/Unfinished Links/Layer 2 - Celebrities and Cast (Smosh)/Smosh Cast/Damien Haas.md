@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Smosh Cast/Damien Haas.md
-created: 2026-07-07T08:12:37.966Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Smosh Cast/Damien Haas
+created: 2026-11-19T23:06:23.254Z
 modified: 2026-12-20T14:44:29.634Z
 published: 2026-12-20T14:44:29.634Z
 tags:
@@ -50,7 +50,7 @@ Sparks of Tomorrow
 Steel Ball Run: [[JoJo's Bizarre Adventure]]
 [[The Callisto Protocol]]
 The Lay of LaLa Land
-[[The Legend of Heroes Franchise]] - The Legend of Heroes: Trails Beyond the Horizon, The Legend of Heroes: Trails through Daybreak, The Legend of Heroes: Trails through Daybreak II,
+[[The Legend of Heroes Franchise]] - The Legend of Heroes: Trails Beyond the Horizon, The Legend of Heroes: Trails through Daybreak, The Legend of Heroes: Trails through Daybreak II, 
 [[The Rose of Versailles]]
 [[The Walking Dead Franchise]] - The Walking Dead: Survivors
 [[Thomas Sanders]] - Sanders Shorts

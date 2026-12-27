@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Date Everything)/Movies/Franchises/The Conjuring (Franchise).md
-created: 2026-07-23T17:06:32.249Z
+permalink: /Layer 3 - Projects (Date Everything)/Movies/Franchises/The Conjuring (Franchise)
+created: 2026-11-19T23:06:23.184Z
 modified: 2026-09-05T07:06:26.783Z
 published: 2026-09-05T07:06:26.783Z
 tags:
   - DateEverything
 ---
+

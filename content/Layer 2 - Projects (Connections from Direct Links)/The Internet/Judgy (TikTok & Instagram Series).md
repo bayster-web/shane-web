@@ -1,13 +1,13 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Judgy (TikTok & Instagram Series).md
-created: 2026-08-26T05:15:05.821Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Judgy (TikTok & Instagram Series)
+created: 2026-11-19T23:06:22.561Z
 modified: 2026-12-19T05:35:07.963Z
 published: 2026-12-19T05:35:07.963Z
 ---
 
-# Internet / Smaller Celebrities and Comedians
 
+# Internet / Smaller Celebrities and Comedians
 [[Smosh]] - [[Ian Hecox]] & [[Anthony Padilla]]
 [[Tana Mongeau]]
 Jake Shane
@@ -49,8 +49,12 @@ Gus Heagerty
 Cory Peter Lane
 Lauren Davis - Buldak Sponsored Post
 Glorelys
-Grace O'malley
+Grace O'malley 
 Sam Rocha
+
+
+
+
 
 National Women's Soccer League Sponsored Post
 Hinge Sponsored Post
@@ -58,8 +62,8 @@ Suave Sponsored Post
 Flamingo Sponsored Post
 Laura Geller Beauty Sponsored Post
 
-# Celebrities
 
+# Celebrities
 [[Chase Stokes]]
 [[Joey King]] & [[Maisie Williams]] - Practical Magic 2 promo
 [[Mo Gilligan]]

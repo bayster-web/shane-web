@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Drama Shows/The West Wing.md
-created: 2026-07-07T08:12:35.266Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Drama Shows/The West Wing
+created: 2026-11-19T23:06:22.543Z
 modified: 2026-09-05T07:06:15.262Z
 published: 2026-09-05T07:06:15.262Z
 tags:
   - ShaneLinks
 ---
+

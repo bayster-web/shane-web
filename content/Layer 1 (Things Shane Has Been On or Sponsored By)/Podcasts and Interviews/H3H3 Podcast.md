@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/H3H3 Podcast.md
-created: 2026-06-27T21:10:45.369Z
+permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/H3H3 Podcast
+created: 2026-11-19T23:06:22.400Z
 modified: 2026-12-16T09:16:06.460Z
 published: 2026-12-16T09:16:06.460Z
 tags:
@@ -73,5 +73,6 @@ VideoGameDunkey
 Vsauce
 Whitney Cummings
 Yung Gravy
+
 
 [[Payday 2]] (Game)

@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Musicians (Charlie Puth)/Celebrities/Lil Dicky.md
-created: 2026-05-30T19:19:52.552Z
+permalink: /Layer 2 - Celebrities and Musicians (Charlie Puth)/Celebrities/Lil Dicky
+created: 2026-11-19T23:06:22.452Z
 modified: 2026-09-05T07:06:14.037Z
 published: 2026-09-05T07:06:14.037Z
 tags:
   - CharliePuth
 ---
+

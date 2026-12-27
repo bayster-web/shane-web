@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Rosanna Pansino.md
-created: 2026-07-07T08:12:34.567Z
+permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Rosanna Pansino
+created: 2026-11-19T23:06:22.387Z
 modified: 2026-09-05T07:06:12.365Z
 published: 2026-09-05T07:06:12.365Z
 tags:
@@ -33,3 +33,4 @@ The [[Late Show with Stephen Colbert]]
 The Lohdown with Lindsay Lohan (Podcast)
 
 [[Shigeru Miyamoto]] was on her channel. - https://youtu.be/DNUcDkNI24o?t=447
+

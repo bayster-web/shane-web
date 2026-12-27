@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Rob Paulsen.md
-created: 2026-07-07T08:12:34.782Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Rob Paulsen
+created: 2026-11-19T23:06:22.417Z
 modified: 2026-12-11T18:33:22.003Z
 published: 2026-12-11T18:33:22.003Z
 tags:
@@ -112,9 +112,7 @@ ClayFighter: Sculptor's Cut
 [[Codename Kids Next Door]]
 Comic Book: The Movie
 Comic Book: The Movie
-
 # Commercials
-
 Courtesy Clerk
 [[Cow and Chicken]]
 Cranberry Christmas
@@ -386,7 +384,7 @@ Svengoolie
 Swat Kats: The Radical Squadron
 Swift
 [[Taco Bell]]
-Tak 2: The Staff of Dreams, Tak 3: The Great Juju Challenge, Tak & the Power of Juju,
+Tak 2: The Staff of Dreams, Tak 3: The Great Juju Challenge, Tak & the Power of Juju, 
 [[TaleSpin]]
 Tasty Time with ZeFronk
 Taz-Mania

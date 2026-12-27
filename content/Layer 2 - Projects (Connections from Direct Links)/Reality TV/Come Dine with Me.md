@@ -1,8 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Come Dine with Me.md
-created: 2026-07-07T08:12:35.624Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Come Dine with Me
+created: 2026-11-19T23:06:22.525Z
 modified: 2026-09-05T07:06:16.733Z
 published: 2026-09-05T07:06:16.733Z
 tags: []
 ---
+

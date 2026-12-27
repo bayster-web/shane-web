@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Tiffany (New York) Pollard.md
-created: 2026-07-07T08:12:34.542Z
+permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Tiffany (New York) Pollard
+created: 2026-11-19T23:06:22.380Z
 modified: 2026-12-11T18:33:11.692Z
 published: 2026-12-11T18:33:11.692Z
 tags:
@@ -24,3 +24,4 @@ I Love New York
 [[Watch What Happens Live]]
 [[Worst Cooks in America]]
 [[Ziwe]]
+

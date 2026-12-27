@@ -1,5 +1,12 @@
+---
+publish: true
+permalink: /Unfinished Links/Other/Robert Pattinson
+created: 2026-11-19T23:06:23.215Z
+modified: 2026-12-12T04:11:21.667Z
+published: 2026-12-12T04:11:21.667Z
+---
 [[Twilight (Franchise)]] - Twilight, The Twilight Saga: New Moon, The Twilight Saga: Eclipse, The Twilight Saga: Breaking Dawn – Part 1, The Twilight Saga: Breaking Dawn – Part 2
-[[Batman Franchise]] - The Batman, The Batman: Part II
+[[Batman Franchise]] - The Batman, The Batman: Part II 
 [[007 (Franchise)]] - Newest James Bond
 [[The Odyssey (2026)]]
 [[Harry Potter (Franchise)]] - Harry Potter and the Goblet of Fire (2005)

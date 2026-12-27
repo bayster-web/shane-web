@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/John DiMaggio.md
-created: 2026-07-07T08:12:34.779Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/John DiMaggio
+created: 2026-11-19T23:06:22.417Z
 modified: 2026-11-24T18:10:42.479Z
 published: 2026-11-24T18:10:42.479Z
 tags:
@@ -217,7 +217,7 @@ Underdog
 Vampire Hunter D: Bloodlust
 [[Vampire - The Masquerade (Franchise)]] – Bloodlines
 Van Helsing: The London Assignment
-[[Voltron - Legendary Defender]]
+[[Voltron - Legendary Defender]] 
 [[We Bare Bears]]
 Whispers: An Elephant's Tale
 Wonder Woman

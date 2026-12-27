@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer - Common Sponsors and YouTubers Connected/Sponsors/MasterClass.md
+permalink: /Unfinished Links/Layer - Common Sponsors and YouTubers Connected/Sponsors/MasterClass
 created: 2026-11-19T23:06:23.119Z
 modified: 2026-09-05T07:06:25.533Z
 published: 2026-09-05T07:06:25.533Z
 tags:
   - Smosh
 ---
+

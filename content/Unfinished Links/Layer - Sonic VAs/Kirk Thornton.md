@@ -1,3 +1,10 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Sonic VAs/Kirk Thornton
+created: 2026-11-24T17:55:47.804Z
+modified: 2026-11-26T02:59:36.153Z
+published: 2026-11-26T02:59:36.153Z
+---
 [[Afro Samurai]]
 Akane-banashi
 [[Akira]]
@@ -50,7 +57,7 @@ Drifting Dragons
 Duel Masters
 [[Dungeons & Dragons]]: Dragonshard
 Durarara!!×2
-[[Dynasty Warriors (Franchise)]]
+[[Dynasty Warriors (Franchise)]] 
 Earth Defense Force 2025
 Edgar & Ellen
 Enchanted Arms

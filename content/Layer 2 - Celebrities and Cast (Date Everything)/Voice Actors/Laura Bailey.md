@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Laura Bailey.md
-created: 2026-07-19T00:18:49.786Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Laura Bailey
+created: 2026-11-19T23:06:22.435Z
 modified: 2026-11-24T18:05:54.319Z
 published: 2026-11-24T18:05:54.319Z
 tags:
@@ -83,7 +83,7 @@ Genesis of Aquarion
 Glass Fleet
 Glitter Force
 Graduation Day
-[[Guardians of the Galaxy (Cartoon)]]
+[[Guardians of the Galaxy (Cartoon)]] 
 Gunslinger Girl
 Gunslinger Girl -Il Teatrino-
 [[Halo (Franchise)]] - Halo 4, Halo 5: Guardians

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Musicians/Michael Corcoran.md
-created: 2026-07-07T08:12:34.539Z
+permalink: /Layer 1 (Direct Links to Shane)/Musicians/Michael Corcoran
+created: 2026-11-19T23:06:22.379Z
 modified: 2026-12-26T02:31:32.319Z
 published: 2026-12-26T02:31:32.319Z
 tags:
@@ -21,6 +21,8 @@ Niki Watkins
 [[Shane Dawson]]
 Mickey Drummond
 Elizabeth Gillies (his now-wife, met as teenager on Victorious)
+
+
 
 # Shows worked on:
 

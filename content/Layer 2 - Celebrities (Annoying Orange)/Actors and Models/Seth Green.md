@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Seth Green.md
-created: 2026-07-07T08:12:34.721Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Seth Green
+created: 2026-11-19T23:06:22.426Z
 modified: 2026-11-19T23:20:01.944Z
 published: 2026-11-19T23:20:01.944Z
 tags:
@@ -213,7 +213,8 @@ Young People's Specials
 [[Butterball (Turkey)]] - https://youtu.be/ylkLu83UNLM
 [[Sci-Fi Channel]] - https://www.youtube.com/watch?v=gwopTs-W6T4
 
-# Music Videos
 
+
+# Music Videos
 [[Fall Out Boy]] - This Ain't A Scene, It's An Arms Race
 [[Weird Al Yankovic]] - White and Nerdy

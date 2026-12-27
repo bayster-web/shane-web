@@ -1,3 +1,10 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Lili Reinhart
+created: 2026-12-16T09:22:13.045Z
+modified: 2026-12-16T17:33:14.538Z
+published: 2026-12-16T17:33:14.538Z
+---
 Lilith
 Not Waving but Drowning
 The Kings of Summer

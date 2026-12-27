@@ -1,14 +1,15 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/YouTubers and Streamers/VanillaMace.md
-created: 2026-07-13T07:41:01.633Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/YouTubers and Streamers/VanillaMace
+created: 2026-11-19T23:06:23.387Z
 modified: 2026-11-07T06:44:12.504Z
 published: 2026-11-07T06:44:12.504Z
 tags:
   - Smosh
 ---
 
-[[Brittany Broski's Royal Court]] - https://www.youtube.com/watch?v=H38uaz-0x\_Q
+[[Brittany Broski's Royal Court]] - https://www.youtube.com/watch?v=H38uaz-0x_Q
 [[Smosh]] - https://www.youtube.com/watch?v=KsbetjDgqSk
 [[Gaydar]] - https://www.youtube.com/watch?v=4DA7Xvn1wMI
 [[bbno$]] - https://youtu.be/2Px16OD1qcU
+

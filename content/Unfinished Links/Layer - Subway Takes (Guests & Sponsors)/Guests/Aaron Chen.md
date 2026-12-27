@@ -1,3 +1,10 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Subway Takes (Guests & Sponsors)/Guests/Aaron Chen
+created: 2026-12-14T18:00:39.089Z
+modified: 2026-12-14T16:10:44.321Z
+published: 2026-12-14T16:10:44.321Z
+---
 The Dink
 Dirty Bird
 1800 Success
@@ -12,8 +19,8 @@ Pilot Week
 [[Drunk History (AU)]]
 At Home Alone Together
 Stepmom Blues
-[[Fisk]]
-[[Rosehaven]]
+[[Fisk]] 
+[[Rosehaven]] 
 Love Me
 Koala Man
 Fam Time

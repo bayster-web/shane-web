@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Cree Summer.md
-created: 2026-07-07T08:12:34.771Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Cree Summer
+created: 2026-11-19T23:06:22.415Z
 modified: 2026-12-10T04:47:58.510Z
 published: 2026-12-10T04:47:58.510Z
 tags:
@@ -54,7 +54,7 @@ Camp Candy
 Cartoon Network Universe: [[FusionFall]]
 ChalkZone
 [[Class of 3000]]
-[[Clifford the Big Red Dog]] -
+[[Clifford the Big Red Dog]] - 
 Clifford's Really Big Movie
 Clifford the Big Red Dog Learning Activities
 Clifford the Big Red Dog Musical Memory Games
@@ -151,7 +151,7 @@ Medusa's Revenge
 Miles from Tomorrowland
 [[Milo Murphy's Law]]
 Mixels
-M\&M's The Lost Formulas
+M&M's The Lost Formulas
 Moonbeam City
 [[Moon Girl and Devil Dinosaur]]
 [[Mortal Kombat Franchise]] - Mortal Kombat: Defenders of the Realm
@@ -215,7 +215,7 @@ Strange Frame: Love & Sax
 Swarm
 Sweet Justice
 [[Teen Titans Go!]]
-[[Teen Titans Go! & DC Super Hero Girls - Mayhem in the Multiverse]]
+[[Teen Titans Go! & DC Super Hero Girls - Mayhem in the Multiverse]] 
 [[The Boondocks]]
 The Buzz on Maggie
 [[The Care Bears]] Family

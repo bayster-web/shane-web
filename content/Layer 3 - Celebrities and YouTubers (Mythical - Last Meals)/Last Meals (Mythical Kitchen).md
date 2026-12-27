@@ -1,8 +1,14 @@
+---
+publish: true
+permalink: /Layer 3 - Celebrities and YouTubers (Mythical - Last Meals)/Last Meals (Mythical Kitchen)
+created: 2026-12-06T15:55:04.904Z
+modified: 2026-12-19T04:49:10.903Z
+published: 2026-12-19T04:49:10.903Z
+---
 [[Good Mythical Morning]] - Mythical Brand/Company
 Host - [[Josh Scherer]]
 
 # People Who Have Been Guests
-
 [[Rhett & Link]]
 [[24kGoldn]]
 [[Maria Bamford]]
@@ -38,7 +44,7 @@ Jake Johnson
 [[Meghan Trainor]]
 [[Joseph Gordon-Levitt]]
 [[Sean Evans]] ([[Hot Ones]] Host)
-[[Smosh]] - [[Shayne Topp]], [[Courtney Miller]], [[Anthony Padilla]], [[Angela Giarratana]],
+[[Smosh]] - [[Shayne Topp]], [[Courtney Miller]], [[Anthony Padilla]], [[Angela Giarratana]], 
 [[Terry Crews]]
 [[Tony Hawk (Person)]]
 [[Gaten Matarazzo]]
@@ -89,7 +95,7 @@ Jake Johnson
 [[Ilona Maher]]
 [[Neil deGrasse Tyson]]
 [[Macaulay Culkin]]
-[[Matthew Mercer]]
+[[Matthew Mercer]] 
 [[Vic Michaelis]]
 [[The Try Guys]] - [[Keith Habersberger]]
 [[Jennette McCurdy]]

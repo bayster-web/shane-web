@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Collaborations (Fortnite)/Metallica.md
-created: 2026-07-14T11:44:06.021Z
+permalink: /Unfinished Links/Layer 2 - Collaborations (Fortnite)/Metallica
+created: 2026-11-19T23:06:23.336Z
 modified: 2026-09-05T07:06:30.010Z
 published: 2026-09-05T07:06:30.010Z
 tags:
   - Fortnite
 ---
+

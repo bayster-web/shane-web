@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Arden Cho.md
-created: 2026-07-07T08:12:34.797Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Arden Cho
+created: 2026-11-19T23:06:22.447Z
 modified: 2026-09-19T14:28:09.844Z
 published: 2026-09-19T14:28:09.844Z
 tags:
@@ -16,8 +16,8 @@ Picture Perfect
 The Baytown Outlaws
 Stuck
 The Honor List
-Cheap AF
-Perfect Girl
+Cheap AF 
+Perfect Girl 
 [[Mad TV]]
 [[CSI Franchise]] - CSI: NY
 [[Pretty Little Liars]]

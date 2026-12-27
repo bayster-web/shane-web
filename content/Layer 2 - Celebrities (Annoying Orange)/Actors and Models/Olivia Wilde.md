@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Olivia Wilde.md
-created: 2026-07-07T08:12:34.713Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Olivia Wilde
+created: 2026-11-19T23:06:22.420Z
 modified: 2026-11-19T23:16:09.442Z
 published: 2026-11-19T23:16:09.442Z
 tags:
@@ -73,7 +73,6 @@ The Studio
 [[1984 (Broadway)]]
 
 # Music Videos
-
 [[Drake]] - Nice for What
 [[Red Hot Chilli Peppers]] - Dark Necessities
 [[Edward Sharpe and the Magnetic Zeros]] - No Love Like Yours

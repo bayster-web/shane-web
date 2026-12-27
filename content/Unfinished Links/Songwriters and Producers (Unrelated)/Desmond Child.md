@@ -1,15 +1,16 @@
 ---
 publish: true
-permalink: /Unfinished Links/Songwriters and Producers (Unrelated)/Desmond Child.md
-created: 2026-12-26T02:31:59.256Z
+permalink: /Unfinished Links/Songwriters and Producers (Unrelated)/Desmond Child
+created: 2026-12-26T23:38:41.500Z
 modified: 2026-12-26T02:41:02.389Z
 published: 2026-12-26T02:41:02.389Z
 tags:
   - ShaneLinks
 ---
 
-# Artists worked with:
 
+
+# Artists worked with:
 Ace Frehley
 Ace Young
 [[Aerosmith]]

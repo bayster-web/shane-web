@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Other/Elon Musk.md
-created: 2026-07-07T08:12:38.409Z
+permalink: /Unfinished Links/Other/Elon Musk
+created: 2026-11-19T23:06:23.214Z
 modified: 2026-12-11T18:42:56.561Z
 published: 2026-12-11T18:42:56.561Z
 ---
@@ -16,7 +16,6 @@ published: 2026-12-11T18:42:56.561Z
 [[Iron Man 2 (2010 - MCU)]]
 
 # Companies
-
 [[Tesla]]
 [[PayPal]]
 [[SpaceX]]

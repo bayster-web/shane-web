@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Gone Girl.md
-created: 2026-07-07T08:12:35.388Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Gone Girl
+created: 2026-11-19T23:06:22.485Z
 modified: 2026-10-25T17:20:30.897Z
 published: 2026-10-25T17:20:30.897Z
 tags: []
@@ -10,20 +10,20 @@ tags: []
 # Cast
 
 [[Ben Affleck]]
-Rosamund Pike
+Rosamund Pike 
 [[Neil Patrick Harris]]
 [[Tyler Perry]]
-Carrie Coon
+Carrie Coon 
 Kim Dickens
 Patrick Fugit
 [[Missi Pyle]]
-[[Emily Ratajkowski]]
-Casey Wilson
-Lola Kirke
+[[Emily Ratajkowski]] 
+Casey Wilson 
+Lola Kirke 
 Boyd Holbrook
 Lisa Banes
-Sela Ward
+Sela Ward 
 Scoot McNairy
-[[Scott Takeda]]
+[[Scott Takeda]] 
 David Clennon
-Kathleen Rose Perkins
+Kathleen Rose Perkins 

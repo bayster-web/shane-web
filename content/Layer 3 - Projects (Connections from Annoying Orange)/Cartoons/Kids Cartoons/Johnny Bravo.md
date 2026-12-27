@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Cartoons/Kids Cartoons/Johnny Bravo.md
-created: 2026-07-07T08:12:36.149Z
+permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Cartoons/Kids Cartoons/Johnny Bravo
+created: 2026-11-19T23:06:22.870Z
 modified: 2026-09-05T07:06:19.025Z
 published: 2026-09-05T07:06:19.025Z
 tags:
   - AnnoyingOrange
 ---
+

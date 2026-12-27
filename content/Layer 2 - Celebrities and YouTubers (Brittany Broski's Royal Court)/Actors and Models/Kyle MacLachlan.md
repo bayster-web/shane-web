@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Kyle MacLachlan.md
+permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Kyle MacLachlan
 created: 2026-11-19T23:06:23.218Z
 modified: 2026-12-12T04:11:21.558Z
 published: 2026-12-12T04:11:21.558Z
@@ -99,4 +99,4 @@ Overcompensating
 The Lowdown
 [[Dune (Franchise)]] - Dune (1992 PC Game)
 [[Grand Theft Auto Franchise]] - Grand Theft Auto III
-[[The Caretaker (Broadway)]]
+[[The Caretaker (Broadway)]] 

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
-created: 2026-07-07T08:12:35.867Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning
+created: 2026-11-19T23:06:22.560Z
 modified: 2026-12-10T06:04:07.787Z
 published: 2026-12-10T06:04:07.787Z
 tags:
@@ -10,7 +10,6 @@ tags:
 ---
 
 # Guests - Celebrities
-
 [[Daniel Radcliffe]]
 [[Lady Antebellum (Lady A)]]
 [[Lindsey Stirling]]
@@ -92,7 +91,7 @@ The New Day ([[Kofi Kingston]] / [[Xavier Woods]])
 [[Alfonso Ribeiro]]
 [[Kelly Rowland]] (Destiny's Child)
 [[Ian Somerhalder]]
-[[Cameron Monaghan]]
+[[Cameron Monaghan]] 
 [[Rainn Wilson]]
 [[Joe Manganiello]]
 [[Terry Crews]]
@@ -143,8 +142,9 @@ Cookie Monster ([[Sesame Street]]) - yes, really.
 [[Stephanie Beatriz]]
 [[Mckenna Grace]]
 
-# Guests - YouTubers / Streamers
 
+
+# Guests - YouTubers / Streamers
 Alex Wasabi
 [[Angela Giarratana]]
 Anna Akana
@@ -153,7 +153,7 @@ AsapSCIENCE
 [[Binging With Babish]]
 [[Colleen Ballinger]] - Miranda Sings
 Collins Key
-[[Courtney Miller]]
+[[Courtney Miller]] 
 Coyote Peterson
 Dead Meat
 De'arra
@@ -216,7 +216,6 @@ Zach King
 Zay Dupree
 
 # Company Sponsors
-
 [[Coca-Cola]] Freestyle - https://youtu.be/hpAPHvCWmks
 [[BetterHelp]] - https://www.youtube.com/watch?v=tWzzi8URNso
 National Pork Board - https://youtu.be/ReJzgKpKxDU

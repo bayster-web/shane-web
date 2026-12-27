@@ -1,3 +1,10 @@
+---
+publish: true
+permalink: /Unfinished Links/Other/Unsorted Connections/Nina Oyama
+created: 2026-11-19T23:06:23.414Z
+modified: 2026-12-14T16:09:41.523Z
+published: 2026-12-14T16:09:41.523Z
+---
 [[Taskmaster (AU)]]
 Class Clowns (AU)
 Race Around the World

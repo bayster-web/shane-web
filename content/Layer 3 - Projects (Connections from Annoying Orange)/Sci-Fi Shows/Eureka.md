@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Sci-Fi Shows/Eureka.md
-created: 2026-07-07T08:12:37.063Z
+permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Sci-Fi Shows/Eureka
+created: 2026-11-19T23:06:22.747Z
 modified: 2026-09-05T07:06:21.965Z
 published: 2026-09-05T07:06:21.965Z
 tags:
   - AnnoyingOrange
 ---
+

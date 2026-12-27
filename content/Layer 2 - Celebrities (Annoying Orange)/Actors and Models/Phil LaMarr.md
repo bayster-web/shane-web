@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Phil LaMarr.md
-created: 2026-07-07T08:12:34.716Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Phil LaMarr
+created: 2026-11-19T23:06:22.426Z
 modified: 2026-12-10T04:47:58.504Z
 published: 2026-12-10T04:47:58.504Z
 tags:
@@ -85,7 +85,7 @@ Deep
 [[Despicable Me Franchise]] - Minions & Monsters
 Devil May Care
 [[Diablo Franchise]] - Diablo III
-[[Disenchantment]]
+[[Disenchantment]] 
 Dissidia Final Fantasy NT
 [[Doom Franchise]] - Doom 3
 [[Dota 2]]
@@ -227,7 +227,7 @@ Philly
 [[Pickle and Peanut]]
 [[Pound Puppies]]
 Prep & Landing: Naughty vs. Nice
-[[Prototype (Series)]] - \[PROTOTYPE]
+[[Prototype (Series)]] - [PROTOTYPE]
 [[Pulp Fiction]]
 [[Quake Franchise]] - Quake 4
 Quiz Lady

@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Musicians (Charlie Puth)/Celebrities/Kenny G.md
-created: 2026-05-30T19:13:25.826Z
+permalink: /Layer 2 - Celebrities and Musicians (Charlie Puth)/Celebrities/Kenny G
+created: 2026-11-19T23:06:22.451Z
 modified: 2026-09-05T07:06:14.025Z
 published: 2026-09-05T07:06:14.025Z
 tags:
   - CharliePuth
 ---
+

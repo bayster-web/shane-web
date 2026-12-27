@@ -1,3 +1,10 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Subway Takes (Guests & Sponsors)/Guests/Sam Campbell
+created: 2026-12-14T18:00:40.220Z
+modified: 2026-12-14T16:08:00.963Z
+published: 2026-12-14T16:08:00.963Z
+---
 Red Christmas
 Small Town Hackers
 The Trough
@@ -7,7 +14,7 @@ Get Real Dude - Comedy Blaps
 Know It Alls: History
 Pls Like
 [[The Hundred with Andy Lee]]
-Bloods
+Bloods 
 Companion
 [[Don't Hug Me I'm Scared]]
 Red Flag

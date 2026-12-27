@@ -1,9 +1,10 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Actors and Voice Actors (Date Everything)/Charlie Wes.md
-created: 2026-07-19T00:19:33.946Z
+permalink: /Unfinished Links/Layer 2 - Actors and Voice Actors (Date Everything)/Charlie Wes
+created: 2026-11-19T23:06:23.225Z
 modified: 2026-09-05T07:06:27.612Z
 published: 2026-09-05T07:06:27.612Z
 tags:
   - DateEverything
 ---
+
