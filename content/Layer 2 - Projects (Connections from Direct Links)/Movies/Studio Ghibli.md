@@ -1,10 +1,3 @@
----
-publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Studio Ghibli
-created: 2026-11-19T23:06:22.488Z
-modified: 2026-11-24T18:06:17.065Z
-published: 2026-11-24T18:06:17.065Z
----
 # Movies
 
 [[Castle in the Sky]]
@@ -34,6 +27,7 @@ Earwig and the Witch
 Ronja, the Robber's Daughter
 
 # **Distributive works**
+
 These Western animated films (plus one Japanese film) have been distributed by Studio Ghibli, and now through their label, [Ghibli Museum Library](https://en.wikipedia.org/wiki/Ghibli_Museum_Library)
 
 |_[Mr. Bug Goes to Town](https://en.wikipedia.org/wiki/Mr._Bug_Goes_to_Town)_|

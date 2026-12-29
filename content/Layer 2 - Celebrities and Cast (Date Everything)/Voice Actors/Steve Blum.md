@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Steve Blum
-created: 2026-11-19T23:06:22.432Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Steve Blum.md
+created: 2026-07-19T00:14:24.401Z
 modified: 2026-11-26T02:49:35.169Z
 published: 2026-11-26T02:49:35.169Z
 tags:
@@ -122,7 +122,7 @@ Fuse
 [[FusionFall]]
 [[Generator Rex]]
 [[Ghost in the Shell]]
-[[Ghost in the Shell]]: SAC_2045
+[[Ghost in the Shell]]: SAC\_2045
 Ghost Slayers Ayashi
 Giant Robo
 [[G.I. Joe (Franchise)]] - G.I. Joe: Resolute, G.I. Joe: The Rise of Cobra
@@ -237,7 +237,7 @@ Monkie Kid: A Hero is Born
 [[Mortal Kombat Franchise]] - Mortal Kombat 1, Mortal Kombat 11, Mortal Kombat Legends: Scorpion's Revenge, Mortal Kombat: Onslaught, Mortal Kombat X
 MotorStorm: Apocalypse
 [[My Life as a Teenage Robot]]
-[[Naruto]
+\[\[Naruto]
 [[Naruto]]: Shippuden
 Naruto Shippuden: Clash of Ninja Revolution III
 Naruto: The Broken Bond

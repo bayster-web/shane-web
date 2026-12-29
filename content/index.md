@@ -1,10 +1,3 @@
----
-publish: true
-permalink: /index
-created: 2026-11-19T23:06:23.444Z
-modified: 2026-12-08T00:53:21.057Z
-published: 2026-12-08T00:53:21.057Z
----
 # Hello there! Welcome to my website.
 
 This is the website that is made from my web connecting common franchises, forms of media, artists, musicians, actors, and other famous people, all back to the problematic YouTuber, [[Shane Dawson]].
@@ -13,10 +6,9 @@ This page is not made in support of him. Just tracking how much connections (pas
 
 I recommend starting here on the [[Shane Dawson]] page. This has links to most of the people he has collaborated with, or at least had on his podcast, or worked with in some way.
 
-## PLEASE NOTE - If some pages are unfinished, that is because I constantly work on this project, and may not have gotten to those pages yet. 
+## PLEASE NOTE - If some pages are unfinished, that is because I constantly work on this project, and may not have gotten to those pages yet.
 
--- Admin Bay.
-
+\-- Admin Bay.
 
 # Recommended Links:
 

@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Arden Cho
-created: 2026-11-19T23:06:22.447Z
-modified: 2026-09-19T14:28:09.844Z
-published: 2026-09-19T14:28:09.844Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Arden Cho.md
+created: 2026-07-07T08:12:34.797Z
+modified: 2026-12-29T01:22:28.768Z
+published: 2026-12-29T01:22:28.768Z
 tags:
   - Smosh
 ---
@@ -16,15 +16,15 @@ Picture Perfect
 The Baytown Outlaws
 Stuck
 The Honor List
-Cheap AF 
-Perfect Girl 
+Cheap AF
+Perfect Girl
 [[Mad TV]]
 [[CSI Franchise]] - CSI: NY
 [[Pretty Little Liars]]
 [[Rizzoli & Isles]]
 Walking the Halls
 [[Teen Wolf (Show)]]
-[[Castle]]
+[[Castle (TV Show)]]
 [[Hawaii Five-0]]
 Tween Fest
 Freakish

@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/J. Michael Tatum
-created: 2026-11-19T23:06:22.430Z
-modified: 2026-12-14T04:05:40.686Z
-published: 2026-12-14T04:05:40.686Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/J. Michael Tatum.md
+created: 2026-07-19T00:19:05.170Z
+modified: 2026-09-05T07:06:13.495Z
+published: 2026-09-05T07:06:13.495Z
 tags:
   - DateEverything
 ---
@@ -34,7 +34,7 @@ Chio's School Road
 Chrome Shelled Regios
 Code:Breaker
 [[Code Geass]]: Akito the Exiled
-Code: Realize − Guardian of Rebirth 
+Code: Realize − Guardian of Rebirth
 Code Vein II
 Corpse Princess
 Daimidaler the Sound Robot
@@ -122,7 +122,7 @@ Record Of Ragnarok
 Requiem of the Rose King
 Restaurant to Another World
 Rideback
-Rin \~ Daughters of Mnemosyne
+Rin ~ Daughters of Mnemosyne
 Romeo x Juliet
 Rosario + Vampire
 Rumbling Hearts

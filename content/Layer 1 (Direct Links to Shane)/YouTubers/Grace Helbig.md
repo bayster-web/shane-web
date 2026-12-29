@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Grace Helbig
-created: 2026-11-19T23:06:22.385Z
-modified: 2026-12-04T09:16:27.292Z
-published: 2026-12-04T09:16:27.292Z
+permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Grace Helbig.md
+created: 2026-07-07T08:12:34.555Z
+modified: 2026-12-29T01:29:35.839Z
+published: 2026-12-29T01:29:35.839Z
 tags:
   - DirectShane
 ---
@@ -27,3 +27,5 @@ The [[Rooster Teeth]] Podcast
 [[The Wedding Year]]
 [[Trolls]]
 [[The Most Popular Girls in School]]
+
+# [[Not Too Deep with Grace Helbig]]

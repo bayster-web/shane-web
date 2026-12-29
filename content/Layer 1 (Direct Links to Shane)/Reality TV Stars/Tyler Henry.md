@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Tyler Henry
-created: 2026-11-19T23:06:22.380Z
+permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Tyler Henry.md
+created: 2026-07-07T08:12:34.543Z
 modified: 2026-09-05T07:06:12.262Z
 published: 2026-09-05T07:06:12.262Z
 tags:
@@ -9,7 +9,7 @@ tags:
 ---
 
 Access Hollywood
-[[Celebrity Medium with Tyler Henry]] 
+[[Celebrity Medium with Tyler Henry]]
 [[Keeping Up with the Kardashians]]
 [[Larry King]]
 Life After Death with Tyler Henry

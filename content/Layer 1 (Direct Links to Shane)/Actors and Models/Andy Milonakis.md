@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Andy Milonakis
-created: 2026-11-19T23:06:22.390Z
-modified: 2026-09-05T07:06:11.957Z
-published: 2026-09-05T07:06:11.957Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Andy Milonakis.md
+created: 2026-06-05T11:09:13.030Z
+modified: 2026-12-29T01:20:38.199Z
+published: 2026-12-29T01:20:38.199Z
 tags:
   - DirectShane
 ---
@@ -19,7 +19,7 @@ Dumbbells
 [[Extreme Movie]]
 Funny Pages
 Future-Worm!
-GGN: Snoop Dogg's Double G News Network
+GGN: [[Snoop Dogg]]'s Double G News Network
 Halloweed
 Ice Poseidon (Twitch Streamer)
 [[Jimmy Kimmel Live]]

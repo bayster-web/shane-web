@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Abby Trott
-created: 2026-11-19T23:06:22.429Z
-modified: 2026-12-14T04:05:40.671Z
-published: 2026-12-14T04:05:40.671Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Abby Trott.md
+created: 2026-07-19T00:19:57.378Z
+modified: 2026-09-05T07:06:13.380Z
+published: 2026-09-05T07:06:13.380Z
 tags:
   - DateEverything
   - Fortnite
@@ -37,7 +37,7 @@ Engage Kiss
 [[Fire Emblem Franchise]] - Fire Emblem Heroes, Fire Emblem: Three Houses, Fire Emblem Warriors: Three Hopes
 [[Fortnite]] Battle Royale
 [[Fortnite]]: Save the World
-[[Ghost in the Shell]]: SAC_2045
+[[Ghost in the Shell]]: SAC\_2045
 [[Granblue Fantasy (Series)]] - Granblue Fantasy Versus: Rising
 [[Hunter x Hunter]]
 [[Infinity Nikki]]

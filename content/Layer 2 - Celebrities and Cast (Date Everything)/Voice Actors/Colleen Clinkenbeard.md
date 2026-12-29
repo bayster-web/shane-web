@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Colleen Clinkenbeard
-created: 2026-11-19T23:06:22.430Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Colleen Clinkenbeard.md
+created: 2026-07-19T00:19:31.525Z
 modified: 2026-09-05T07:06:13.448Z
 published: 2026-09-05T07:06:13.448Z
 tags:
@@ -76,7 +76,7 @@ Heroines Run the Show
 Hero Tales
 [[Hetalia]]: Paint It, White!
 High School DxD
-Hina Logi \~from Luck & Logic\~
+Hina Logi ~from Luck & Logic~
 [[Initial D]]
 Joker Game
 Juni Taisen: Zodiac War

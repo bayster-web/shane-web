@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/The Disaster Artist
-created: 2026-11-19T23:06:22.484Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/The Disaster Artist.md
+created: 2026-07-07T08:12:35.405Z
 modified: 2026-09-05T07:06:15.968Z
 published: 2026-09-05T07:06:15.968Z
 tags:
   - ShaneLinks
 ---
-

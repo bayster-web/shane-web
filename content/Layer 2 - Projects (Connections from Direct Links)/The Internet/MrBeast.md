@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/MrBeast
-created: 2026-11-19T23:06:22.561Z
-modified: 2026-12-19T17:17:53.711Z
-published: 2026-12-19T17:17:53.711Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/MrBeast.md
+created: 2026-07-07T08:12:35.873Z
+modified: 2026-12-28T09:28:10.094Z
+published: 2026-12-28T09:28:10.094Z
 tags:
   - ShaneLinks
 ---
@@ -26,26 +26,19 @@ Under the Boardwalk
 [[Mariah Carey]] - Type Dangerous (Music Video)
 [[TIME Magazine]]  (The World's 100 Most Influential People)
 
-
 # People in MrBeast videos
+
 [[Gordon Ramsay]] - https://www.youtube.com/shorts/FD-0KG-h2-c
 [[Arnold Schwarzenegger]] - https://www.youtube.com/shorts/K1hX54cdhA8
 [[Magnuss Carlsen (Chess Player)]] - https://www.youtube.com/watch?v=I-7gwccInV8
 [[Cristiano Ronaldo]] - https://www.youtube.com/watch?v=0BjlBnfHcHM
 [[Druski]] - Beast Games
 [[Lil Yachty]] - Beast Games
-[[Justin Timberlake]] - https://www.youtube.com/watch?v=3ryID_SwU5E
-[[Mark Cuban]] - https://www.youtube.com/watch?v=3ryID_SwU5E
+[[Justin Timberlake]] - https://www.youtube.com/watch?v=3ryID\_SwU5E
+[[Mark Cuban]] - https://www.youtube.com/watch?v=3ryID\_SwU5E
 
+## 30 Celebrities Fight for \$1,000,000
 
-
-
-
-
-
-
-
-## 30 Celebrities Fight for $1,000,000
 [[5 Seconds of Summer]] ([[Luke Hemmings]], [[Ashton Irwin]], [[Callum Hood]], [[Michael Clifford]])
 [[Alessia Cara]] - https://youtu.be/QJI0an6irrA
 [[Audrey Nuna]] - https://youtu.be/QJI0an6irrA
@@ -54,7 +47,7 @@ Under the Boardwalk
 [[Diplo]] - https://youtu.be/QJI0an6irrA
 [[Dwight Howard]] (Basketballer) - https://youtu.be/QJI0an6irrA
 [[Eugenio Derbez]] - https://youtu.be/QJI0an6irrA
-[[Fifth Harmony]] ([[Ally Brooke]], 
+[[Fifth Harmony]] ([[Ally Brooke]],
 [[Giada De Laurentiis]] - https://youtu.be/QJI0an6irrA
 [[Hasan Minhaj]] - https://youtu.be/QJI0an6irrA
 [[Howie Mandel]] - https://youtu.be/QJI0an6irrA
@@ -63,8 +56,8 @@ Under the Boardwalk
 [[Kevin Hart]] - https://www.youtube.com/shorts/RB71Z-vVvCc / https://youtu.be/QJI0an6irrA
 [[Lil Rel Howery]] - https://youtu.be/QJI0an6irrA
 [[Marsai Martin]] - https://youtu.be/QJI0an6irrA
-[[Matt Rife]] - https://youtu.be/QJI0an6irrA 
-[[Paris Hilton]] - https://youtu.be/QJI0an6irrA 
+[[Matt Rife]] - https://youtu.be/QJI0an6irrA
+[[Paris Hilton]] - https://youtu.be/QJI0an6irrA
 [[Paul Scheer]] - https://youtu.be/QJI0an6irrA
 [[Sal Vulcano]] - https://youtu.be/QJI0an6irrA
 [[Selma Blair]] - https://youtu.be/QJI0an6irrA
@@ -75,7 +68,8 @@ Under the Boardwalk
 [[Yung Gravy]] - https://youtu.be/QJI0an6irrA
 [[Yvonne Orji]] - https://youtu.be/QJI0an6irrA
 
-## 50 YouTubers Fight for $1,000,000
+## 50 YouTubers Fight for \$1,000,000
+
 [[AJ Shabeel]] - https://www.youtube.com/watch?v=4SNThp0YiU4
 [[Alexandra Botez]] - https://www.youtube.com/watch?v=4SNThp0YiU4
 [[AmineMaTue (French Streamer)]] - https://www.youtube.com/watch?v=4SNThp0YiU4
@@ -125,48 +119,49 @@ Under the Boardwalk
 [[TheOdd1sOut]] - https://www.youtube.com/watch?v=4SNThp0YiU4
 [[valkyrae]] - https://www.youtube.com/watch?v=4SNThp0YiU4
 [[Vikkstar123]] - https://www.youtube.com/watch?v=4SNThp0YiU4
--
+-------------------------------------------------------------
 
-## 50 YouTube Legends Fight for $1,000,000
-[[Alex Wassabi]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Ali-A]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Bailey Sarian]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[BasicallyIDoWrk]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Brooklyn McKnight (BrookylnAndBailey)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[CaptainSparklez]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Casey Neistat]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Chad Hurley (Former YouTube CEO)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-Coby Cotton & Cory Cotton (representing [[Dude Perfect]]) - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Collins Key]] / Devan Key - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Mindy McKnight (Cutegirls Hairstyles)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[DeStorm Power]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Epic Rap Battles of History]] (EpicLLOYD) - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Epic Meal Time]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Faze Adapt]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Fernafloo (Salvadoran YouTuber)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[FouseyTube]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Freddie Wong]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[JC Caylen]] ([[O2L (Our 2nd Life)]]) - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Jelly (Dutch YouTuber)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Jeana (PrankvsPrank)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Jesse (PrankvsPrank)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Jimmy Wong]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[King Bach]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Linus Tech Tips]]  - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Lucas Cruikshank (FRED)]]  - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Matthew Santoro]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Meg DeAngelis - Maybaby]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[MyLifeAsEva - Eva Gutowski]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Joe Penna (MysteryGuitarMan)]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Philip DeFranco]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[PrestonPlayz]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[RCLBeauty101]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Ricegum]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Roman Atwood]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Sam Gorski]] & [[Niko Pueringer]] ([[Corridor Digital]]) - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Syndicate]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Tay Zonday]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[Timothy DeLaGhetto]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[VanossGaming]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[IAMWILDCAT]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
-[[WoodysGamertag]] - https://www.youtube.com/watch?v=__fmDj0ZJ1Q
+## 50 YouTube Legends Fight for \$1,000,000
+
+[[Alex Wassabi]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Ali-A]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Bailey Sarian]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[BasicallyIDoWrk]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Brooklyn McKnight (BrookylnAndBailey)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[CaptainSparklez]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Casey Neistat]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Chad Hurley (Former YouTube CEO)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+Coby Cotton & Cory Cotton (representing [[Dude Perfect]]) - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Collins Key]] / Devan Key - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Mindy McKnight (Cutegirls Hairstyles)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[DeStorm Power]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Epic Rap Battles of History]] (EpicLLOYD) - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Epic Meal Time]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Faze Adapt]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Fernafloo (Salvadoran YouTuber)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[FouseyTube]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Freddie Wong]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[JC Caylen]] ([[O2L (Our 2nd Life)]]) - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Jelly (Dutch YouTuber)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Jeana (PrankvsPrank)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Jesse (PrankvsPrank)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Jimmy Wong]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[King Bach]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Linus Tech Tips]]  - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Lucas Cruikshank (FRED)]]  - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Matthew Santoro]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Meg DeAngelis - Maybaby]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[MyLifeAsEva - Eva Gutowski]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Joe Penna (MysteryGuitarMan)]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Philip DeFranco]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[PrestonPlayz]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[RCLBeauty101]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Ricegum]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Roman Atwood]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Sam Gorski]] & [[Niko Pueringer]] ([[Corridor Digital]]) - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Syndicate]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Tay Zonday]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[Timothy DeLaGhetto]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[VanossGaming]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[IAMWILDCAT]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q
+[[WoodysGamertag]] - https://www.youtube.com/watch?v=\_\_fmDj0ZJ1Q

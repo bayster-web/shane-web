@@ -1,10 +1,3 @@
----
-publish: true
-permalink: /Unfinished Links/Layer - Sonic VAs/Vic Mignogna
-created: 2026-11-19T22:50:59.495Z
-modified: 2026-11-24T17:54:26.018Z
-published: 2026-11-24T17:54:26.018Z
----
 7 Days to Die
 009-1
 Accel World
@@ -144,7 +137,7 @@ Show by Rock!! series
 Shuffle!
 Sin: The Movie
 Sister Princess
-[[Sonic the Hedgehog]] series - 
+[[Sonic the Hedgehog]] series -
 [[Soul Eater]]
 Space Dandy
 Spiral: The Bonds of Reasoning

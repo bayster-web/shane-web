@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Zachary Quinto
-created: 2026-11-19T23:06:22.392Z
-modified: 2026-12-16T17:31:23.712Z
-published: 2026-12-16T17:31:23.712Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Zachary Quinto.md
+created: 2026-07-07T08:12:34.518Z
+modified: 2026-12-29T01:23:19.232Z
+published: 2026-12-29T01:23:19.232Z
 tags:
   - DirectShane
 ---
@@ -26,7 +26,7 @@ Girl Walks Into A Bar
 [[Hannibal]]
 Haunted
 Hawaii
-[[Heroes]]
+[[Heroes (Drama TV Show)]]
 He Went That Way
 [[Hitman (Franchise)]] - Hitman: Agent 47
 Hotel Artemis

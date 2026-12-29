@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Bob Odenkirk
-created: 2026-11-19T23:06:22.469Z
-modified: 2026-09-05T07:06:14.304Z
-published: 2026-09-05T07:06:14.304Z
+permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Bob Odenkirk.md
+created: 2026-07-07T08:12:38.142Z
+modified: 2026-12-29T01:21:01.711Z
+published: 2026-12-29T01:21:01.711Z
 tags:
   - RoyalCourt
 ---
@@ -133,13 +133,12 @@ Undone
 [[The Simpsons]]
 The Kominsky Method
 Corporate
-[[Mom]]
+[[Mom (Sitcom)]]
 [[I Think You Should Leave with Tim Robinson]]
 [[Chicago Party Aunt]]
 Lucky Hank
 [[The Bear]]
 [[Glengarry Glen Ross (Broadway)]]
-
 
 # Music Videos
 

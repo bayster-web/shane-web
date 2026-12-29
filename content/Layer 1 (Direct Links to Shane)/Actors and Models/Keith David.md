@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Keith David
-created: 2026-11-19T23:06:22.394Z
-modified: 2026-12-16T17:49:56.090Z
-published: 2026-12-16T17:49:56.090Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Keith David.md
+created: 2026-07-07T08:12:34.496Z
+modified: 2026-12-29T01:23:36.744Z
+published: 2026-12-29T01:23:36.744Z
 tags:
   - DirectShane
 ---
@@ -17,7 +17,7 @@ tags:
 Against the Dark
 Against the Law
 [[Agent Cody Banks]]
-Agent Cody Banks 2: Destination London
+[[Agent Cody Banks]] 2: Destination London
 Aladdin
 All About Steve
 [[Allen Gregory]]
@@ -220,7 +220,7 @@ Mark Twain
 [[Masters of the Universe]]: Revolution
 Meet Monica Velour
 [[Megamind]]
-Megamind: Mega Team Unite
+[[Megamind]]: Mega Team Unite
 Men at Work
 Mike & Nick & Nick & Alice
 Miss Miami
@@ -265,7 +265,7 @@ Platoon
 Play on Podcasts
 Pluto
 Portal to Hell
-President Curtis
+[[President Curtis]]
 Pretty When You Cry
 [[Princess Mononoke]]
 Prizefighter
@@ -280,7 +280,7 @@ Reality Bites
 Remember Me: The Mahalia Jackson Story
 [[Requiem for a Dream]]
 [[Rick and Morty]]
-Rick and Morty Megasphere
+[[Rick and Morty]] Megasphere
 Road House
 [[Robot Chicken]]
 [[Saints Row Franchise]] -Saints Row 1, 2 and 4
@@ -305,7 +305,7 @@ Speechless
 [[Spider-Man Franchise]] - [[Spider-Man - The New Animated Series]]
 [[SpongeBob Squarepants]]
 Spork
-Stargirl
+[[Stargirl]]
 Stars and Bars
 [[Star vs. The Forces of Evil]]
 Stomp the Yard 2: Homecoming

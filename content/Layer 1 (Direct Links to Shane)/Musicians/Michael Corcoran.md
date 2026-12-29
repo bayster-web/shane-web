@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Musicians/Michael Corcoran
-created: 2026-11-19T23:06:22.379Z
-modified: 2026-12-26T02:31:32.319Z
-published: 2026-12-26T02:31:32.319Z
+permalink: /Layer 1 (Direct Links to Shane)/Musicians/Michael Corcoran.md
+created: 2026-07-07T08:12:34.539Z
+modified: 2026-12-29T01:25:38.548Z
+published: 2026-12-29T01:25:38.548Z
 tags:
   - DirectShane
 ---
@@ -21,8 +21,6 @@ Niki Watkins
 [[Shane Dawson]]
 Mickey Drummond
 Elizabeth Gillies (his now-wife, met as teenager on Victorious)
-
-
 
 # Shows worked on:
 
@@ -45,7 +43,7 @@ La La's Full Court Life
 The X Life
 Brandy & Ray J: A Family Business
 [[I'm in the Band]]
-Merry Christmas, Drake & Josh
+Merry Christmas, [[Drake & Josh]]
 [[Drake & Josh]]
 [[Zoey 101]]
 [[Trolls]]

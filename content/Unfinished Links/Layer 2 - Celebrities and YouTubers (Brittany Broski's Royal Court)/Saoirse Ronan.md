@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Saoirse Ronan
-created: 2026-11-19T23:06:23.221Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Saoirse Ronan.md
+created: 2026-07-07T08:12:38.210Z
 modified: 2026-11-24T19:12:55.363Z
 published: 2026-11-24T19:12:55.363Z
 tags:
@@ -48,10 +48,11 @@ The Three Incestuous Sisters
 The Clinic
 Proof
 [[Robot Chicken]]
-[[Saturday Night Live]] 
+[[Saturday Night Live]]
 [[The Crucible (Broadway)]]
 
 # Music Videos
+
 [[Ed Sheeran]] - Galway Girl
 Bat for Lashes - Garden's Heart
 [[Hozier]] - Cherry Wine

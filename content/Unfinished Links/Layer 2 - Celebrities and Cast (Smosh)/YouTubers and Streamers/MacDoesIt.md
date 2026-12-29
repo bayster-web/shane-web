@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/YouTubers and Streamers/MacDoesIt
-created: 2026-11-19T23:06:23.366Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/YouTubers and Streamers/MacDoesIt.md
+created: 2026-07-07T08:12:38.092Z
 modified: 2026-09-05T07:06:28.581Z
 published: 2026-09-05T07:06:28.581Z
 tags:
   - Smosh
 ---
-

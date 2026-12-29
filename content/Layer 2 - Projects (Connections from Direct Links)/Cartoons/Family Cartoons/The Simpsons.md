@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Cartoons/Family Cartoons/The Simpsons
-created: 2026-11-19T23:06:22.593Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Cartoons/Family Cartoons/The Simpsons.md
+created: 2026-07-07T08:12:35.060Z
 modified: 2026-12-16T11:39:36.172Z
 published: 2026-12-16T11:39:36.172Z
 tags:
@@ -9,16 +9,17 @@ tags:
 ---
 
 # Celebrities
+
 [[Elon Musk]]
 [[Lady Gaga]]
 
-
 # Brand Deals and Advertisements
+
 [[Monopoly Go]] - https://www.youtube.com/watch?v=pDxn0CD41b0
 [[Jack in the Box]] - https://fixupx.com/OOCCouchGags/status/2090085843310354542
 [[Burger King]] - https://youtu.be/e1FDyi7TnW4
 [[Church's Chicken]] - https://youtu.be/C1oS8a-uOaU
-[[KFC]] - https://www.youtube.com/watch?v=S90GTdS_PwY
+[[KFC]] - https://www.youtube.com/watch?v=S90GTdS\_PwY
 [[CCs (Chips)]] - https://youtu.be/nLDFsybebJ0
 [[Suntory]] (C.C. Lemon) - https://youtu.be/d1EdoUCIUeU
 [[TGI Fridays]] - https://youtu.be/RnFz9AENyVc
@@ -47,4 +48,3 @@ Fox Sports - https://youtu.be/RnFz9AENyVc
 [[Kinder Surprise]] - https://youtu.be/8EBdwtQf8GU
 [[Jack in the Box]] - https://youtu.be/U9DxdGrkyOw
 [[Playboy Magazine]] (Front Cover, November 2009) - https://www.playboy.com/read/marge-simpson-playboy / https://simpsonswiki.com/wiki/Playboy
-

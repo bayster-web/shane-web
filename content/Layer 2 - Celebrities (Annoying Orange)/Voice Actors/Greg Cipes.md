@@ -1,13 +1,12 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Greg Cipes
-created: 2026-11-19T23:06:22.414Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Greg Cipes.md
+created: 2026-07-07T08:12:34.774Z
 modified: 2026-11-19T23:21:18.367Z
 published: 2026-11-19T23:21:18.367Z
 tags:
   - AnnoyingOrange
 ---
-
 
 [[All Grown Up]]!
 [[Annoying Orange (TV Show or YouTube Series)]]

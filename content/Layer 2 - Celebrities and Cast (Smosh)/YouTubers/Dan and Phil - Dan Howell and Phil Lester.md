@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/YouTubers/Dan and Phil - Dan Howell and Phil Lester
-created: 2026-11-19T23:06:22.435Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/YouTubers/Dan and Phil - Dan Howell and Phil Lester.md
+created: 2026-07-07T08:12:38.052Z
 modified: 2026-12-06T16:36:46.290Z
 published: 2026-12-06T16:36:46.290Z
 tags:
@@ -15,9 +15,8 @@ Summer in the City/Social in the City
 [[Shorty Awards]]
 British Podcast Awards
 
-
-
 # Dan Howell
+
 [[Big Hero 6 (2015)]]
 Oscar's Hotel for Fantastical Creatures
 [[The Lion Guard]]
@@ -27,8 +26,8 @@ Friday Download
 [[Gaydar]]
 [[Last Meals (Mythical Kitchen)]]
 
-
 # Phil Lester
+
 [[Big Hero 6 (2015)]]
 Oscar's Hotel for Fantastical Creatures
 [[The Lion Guard]]

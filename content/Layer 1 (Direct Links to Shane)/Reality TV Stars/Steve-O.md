@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Steve-O
-created: 2026-11-19T23:06:22.381Z
-modified: 2026-11-19T23:16:09.436Z
-published: 2026-11-19T23:16:09.436Z
+permalink: /Layer 1 (Direct Links to Shane)/Reality TV Stars/Steve-O.md
+created: 2026-07-07T08:12:38.420Z
+modified: 2026-12-29T01:25:58.541Z
+published: 2026-12-29T01:25:58.541Z
 ---
 
 Barely Lethal
@@ -69,7 +69,7 @@ Tom Green Live
 [[The Jump]]
 Steve-O: Guilty as Charged
 [[Comedy Bang! Bang!]]
-Mr. Pickles
+[[Mr. Pickles]]
 Billy Dilley's Super-Duper Subterranean Summer
 Sky1's Revolution
 [[Happy Together]]
@@ -80,7 +80,7 @@ AEW Dynamite
 Straight Up Steve Austin
 Jackass Shark Week
 Josh Gates Tonight
-Ridiculousness
+[[Ridiculousness]]
 Dish Nation
 [[Entertainment Tonight]]
 2022 [[MTV Movie Awards]]
@@ -88,7 +88,7 @@ UFC on ESPN: Vera vs. Cruz
 CBS Saturday Morning
 [[Good Morning America]]
 Tamron Hall
-Late Night with Seth Meyers
+[[Late Night with Seth Meyers]]
 GMA3: What You Need to Know
 [[Big Mouth]]
 Today

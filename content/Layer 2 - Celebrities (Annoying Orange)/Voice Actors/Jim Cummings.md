@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Jim Cummings
-created: 2026-11-19T23:06:22.416Z
-modified: 2026-12-23T02:31:12.132Z
-published: 2026-12-23T02:31:12.132Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Jim Cummings.md
+created: 2026-07-07T08:12:34.777Z
+modified: 2026-12-29T01:21:13.581Z
+published: 2026-12-29T01:21:13.581Z
 tags:
   - AnnoyingOrange
 ---
@@ -108,7 +108,7 @@ Fisher Price: Castle  
 Fisher Price: Pirate Ship
 [[Fish Hooks]]
 Freakazoid!
-[[Friends]]
+[[Friends (Sitcom)]]
 [[Gargoyles]]
 [[Generator Rex]]
 [[Gnomeo and Juliet]]
@@ -254,7 +254,7 @@ The Hot Rod Dogs and Cool Car Cats
 [[The Hunchback of Notre Dame]]
 [[The Hunchback of Notre Dame II]]
 The Incredible Hulk
-[[The Incredibles (2004)]] 
+[[The Incredibles (2004)]]
 [[The Jungle Book 2]]
 The King of Kings
 The Land Before Time VII: The Stone of Cold Fire
@@ -333,5 +333,5 @@ Wild West C.O.W.-Boys of Moo Mesa
 Wonder Showzen
 [[World of Warcraft]]: Battle for Azeroth, Legion, Mists of Pandaria, Shadowlands  
 [[Wreck-It Ralph]]
-[[Ys Franchise]] - Ys: Book I&II
+[[Ys Franchise]] - Ys: Book I\&II
 Zambezia

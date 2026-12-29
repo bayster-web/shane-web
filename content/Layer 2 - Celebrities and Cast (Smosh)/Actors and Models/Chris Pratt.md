@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Chris Pratt
-created: 2026-11-19T23:06:22.446Z
-modified: 2026-11-19T23:16:09.448Z
-published: 2026-11-19T23:16:09.448Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Chris Pratt.md
+created: 2026-07-07T08:12:34.798Z
+modified: 2026-12-29T01:21:01.703Z
+published: 2026-12-29T01:21:01.703Z
 tags:
   - Smosh
 ---
@@ -48,11 +48,11 @@ The Tomorrow War
 Helen Believe
 [[The Super Mario Bros. Movie]], [[The Super Mario Galaxy Movie]]
 [[Guardians of the Galaxy Vol. 3 (2023 - MCU)]]
-[[Garfield Franchise]] - The Garfield Movie, The Garfield Movie 2 
+[[Garfield Franchise]] - The Garfield Movie, The Garfield Movie 2
 Fighting Spirit: A Combat Chaplain's Journey
 The Electric State
 Mercy
-Way of the Warrior Kid 
+Way of the Warrior Kid
 The Huntress
 [[Everwood]]
 I Love the '90s
@@ -63,7 +63,7 @@ Path of Destruction
 Ben 10: Ultimate Alien
 [[Top Chef - Seattle]]
 [[Saturday Night Live]]
-[[Mom]]
+[[Mom (Sitcom)]]
 The Terminal List
 The Guardians of the Galaxy Holiday Special
 Marvel Studios: Assembled
@@ -72,11 +72,12 @@ The Terminal List: Dark Wolf
 [[Dropout (streaming service)]] (CollegeHumor Sketch - https://www.youtube.com/watch?v=N7HFXgyTya0)
 
 # Commercials
+
 [[Monopoly Go]] - https://www.youtube.com/watch?v=O0eL4Q5QpKE
 [[Sam's Club]] - [https://www.ispot.tv/ad/B3Th/sams-club-the-season-of-yes-and-holiday-feast-featuring-chris-pratt](https://www.youtube.com/watch?v=NgxuAvg5kzk)
 [[Michelob Ultra]] - https://www.ispot.tv/ad/waot/michelob-ultra-super-bowl-2018-the-perfect-fit-feat-chris-pratt
 [[Pringles]] - https://www.youtube.com/watch?v=y21gJsdkAd8
-[[Ray-Ban]] [[Meta (Facebook)]] Glasses - https://www.youtube.com/watch?v=2fyqvZ_nmO8
+[[Ray-Ban]] [[Meta (Facebook)]] Glasses - https://www.youtube.com/watch?v=2fyqvZ\_nmO8
 [[Hallow (App)]] - https://www.ispot.tv/ad/g1Wj/hallow-meditate-on-scripture-featuring-chris-pratt
 [[Chevy (Chevrolet)]] Silverado - https://www.youtube.com/watch?v=7wtFYdz9QNU
 [[TUMI (Luggage)]] - https://www.youtube.com/watch?v=oEh1bTypxW8

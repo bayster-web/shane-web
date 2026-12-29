@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Directors and Artists/David Skelly
-created: 2026-11-19T23:06:22.417Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Directors and Artists/David Skelly.md
+created: 2026-07-07T08:12:34.740Z
 modified: 2026-11-19T23:15:20.997Z
 published: 2026-11-19T23:15:20.997Z
 tags:
@@ -21,7 +21,7 @@ Puss in Boots Shorts
 Woody Woodpecker (Reboot)
 The Magic School Bus Rides Again
 Hello Ninja
-Llama Llama 
+Llama Llama
 Treehouse Detectives
 Walking with Dinosaurs 3D
 Zevo-3

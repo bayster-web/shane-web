@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - Celebrities
-created: 2026-11-19T23:06:22.402Z
+permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - Celebrities.md
+created: 2026-07-07T08:12:34.668Z
 modified: 2026-11-26T02:27:18.208Z
 published: 2026-11-26T02:27:18.208Z
 tags:
@@ -58,7 +58,7 @@ Lindsey Shaw (Ned's Declassified)
 [[Shannon Chan-Kent]]
 [[Shelby Young]] (Voice Actress)
 [[Shigeru Miyamoto]]
-[[Stan Lee]] 
+[[Stan Lee]]
 Stavros Halkias
 [[Tara Sands]]
 [[Thomas Lennon]]

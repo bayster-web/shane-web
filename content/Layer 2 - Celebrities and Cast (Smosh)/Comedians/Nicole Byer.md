@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer
-created: 2026-11-19T23:06:22.438Z
-modified: 2026-12-26T02:37:49.317Z
-published: 2026-12-26T02:37:49.317Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Nicole Byer.md
+created: 2026-07-07T08:12:34.834Z
+modified: 2026-12-29T01:30:45.810Z
+published: 2026-12-29T01:30:45.810Z
 tags:
   - Smosh
 ---
@@ -59,7 +59,7 @@ Little Big Awesome
 [[Big City Greens]]
 [[The Good Place]]
 [[The Simpsons]]
-Bajillion Dollar Propertie$
+Bajillion Dollar Propertie\$
 [[A Black Lady Sketch Show]]
 Snoopy in Space
 [[Tuca & Bertie]]
@@ -105,6 +105,7 @@ Dinner Time Live with David Chang
 [[Chibiverse]]
 
 # Podcasts
+
 Before You Were Funny
 Doodie Calls with Doug Mand
 Baby Geniuses
@@ -150,7 +151,7 @@ Unhappy Hour with Matt Bellassai
 Unladylike
 Womp It Up!
 You're Making It Worse
-Not Too Deep with [[Grace Helbig]]
+[[Not Too Deep with Grace Helbig]]
 Good One: A Podcast About Jokes
 Who's Your God?
 The Good Place: The Podcast
@@ -199,14 +200,11 @@ My Favorite Murder
 [[Call Her Daddy]]
 Brooke Candy: Unwrapped
 
-
-
-
 # Commercials
+
 [[Smirnoff]] - https://www.youtube.com/watch?v=Ag7JVc0S4yA
 [[Wayfair]] - https://www.ispot.tv/ad/T56Z/wayfair-welcome-to-the-wayborhood-patio-featuring-kelly-clarkson
 [[Uber]] - https://www.ispot.tv/ad/OiTS/uber-rent
-[[AT&T]] - https://www.ispot.tv/ad/bn_d/at-and-t-5g-replacement-feat-kumail-nanjiani-zooey-deschanel-lamelo-ball-rosario-dawson
+[[AT&T]] - https://www.ispot.tv/ad/bn\_d/at-and-t-5g-replacement-feat-kumail-nanjiani-zooey-deschanel-lamelo-ball-rosario-dawson
 [[MTV]] (Get Tested for STDs bumper) - https://www.ispot.tv/ad/76n4/mtv-network-get-yourself-tested-recycle-bin
 [[Nestle]] - https://www.youtube.com/watch?v=GfBcRwiOfk4
-

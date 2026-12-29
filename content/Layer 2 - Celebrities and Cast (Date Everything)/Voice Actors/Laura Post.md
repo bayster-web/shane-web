@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Laura Post
-created: 2026-11-19T23:06:22.430Z
-modified: 2026-12-14T04:05:40.692Z
-published: 2026-12-14T04:05:40.692Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Laura Post.md
+created: 2026-07-19T00:18:48.990Z
+modified: 2026-11-24T18:10:42.298Z
+published: 2026-11-24T18:10:42.298Z
 tags:
   - DateEverything
 ---
@@ -34,7 +34,7 @@ Freedom Fighters: The Ray
 Gantz: O
 Gargantia on the Verdurous Planet
 [[Genshin Impact]]
-[[Ghost in the Shell]]: SAC_2045
+[[Ghost in the Shell]]: SAC\_2045
 Giovanni's Island
 [[Godzilla (Franchise)]] - Godzilla: The Planet Eater
 [[Granblue Fantasy (Series)]] - Granblue Fantasy: Relink, Granblue Fantasy Versus, Granblue Fantasy Versus: Rising
@@ -112,7 +112,7 @@ Trinity Trigger
 [[Violet Evergarden]]: Eternity and the Auto Memory Doll
 Vitamin Connection
 Vivy: Fluorite Eye's Song
-[[Voltron - Legendary Defender]] 
+[[Voltron - Legendary Defender]]
 [[World of Warcraft]]: Battle For Azeroth, World of Warcraft: Cataclysm, World of Warcraft: Legion, World of Warcraft: Mists of Pandaria
 Yashahime: Princess Half-Demon
 [[Yo-Kai Watch (Franchise)]] - Yo-kai Watch

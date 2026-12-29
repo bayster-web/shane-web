@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Cole Sprouse
-created: 2026-11-19T23:06:22.470Z
-modified: 2026-09-19T14:27:17.021Z
-published: 2026-09-19T14:27:17.021Z
+permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Cole Sprouse.md
+created: 2026-07-07T08:12:38.151Z
+modified: 2026-12-29T01:21:13.613Z
+published: 2026-12-29T01:21:13.613Z
 tags:
   - RoyalCourt
 ---
@@ -28,12 +28,12 @@ I Wish You All the Best
 The Rivals of Amziah King
 The Long Haul
 Vintage Violence
-Goodbye Girl 
-Elastic Hearts 
-Wake 
+Goodbye Girl
+Elastic Hearts
+Wake
 [[Grace Under Fire]]
 [[Mad TV]]
-[[Friends]]
+[[Friends (Sitcom)]]
 The Nightmare Room
 [[That '70s Show]]
 [[The Suite Life]] of Zack & Cody

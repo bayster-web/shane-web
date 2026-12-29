@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Smosh)/The Internet/Gaydar
-created: 2026-11-19T23:06:23.047Z
+permalink: /Layer 3 - Projects (Connections from Smosh)/The Internet/Gaydar.md
+created: 2026-11-15T13:43:31.045Z
 modified: 2026-12-10T06:12:54.751Z
 published: 2026-12-10T06:12:54.751Z
 ---
@@ -45,7 +45,7 @@ Lisa Barlow - [[Real Housewives Franchise]] (Real Housewives of Salt Lake City)
 [[Lucy Dacus]]
 Max Isaacs ([[Marty Supreme]])
 MattXIV (Matt Bernstein)
-Melissa King ([[Top Chef]]) 
+Melissa King ([[Top Chef]])
 MUNA (Band)
 Nimay Ndolo
 Noah Miller

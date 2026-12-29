@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Tyler Oakley
-created: 2026-11-19T23:06:22.387Z
-modified: 2026-09-05T07:06:12.399Z
-published: 2026-09-05T07:06:12.399Z
+permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Tyler Oakley.md
+created: 2026-07-03T23:40:01.246Z
+modified: 2026-12-29T01:30:43.139Z
+published: 2026-12-29T01:30:43.139Z
 tags:
   - DirectShane
 ---
@@ -14,7 +14,7 @@ tags:
 [[Escape the Night]]
 [[Larry King]] Now
 [[Late Late Show with James Corden]]
-Not Too Deep with [[Grace Helbig]]
+[[Not Too Deep with Grace Helbig]]
 [[Pokémon]]: Detective Pikachu (Movie)
 Psychobabble (Podcast)
 [[RuPaul's Drag Race]]

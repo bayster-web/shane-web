@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Robbie Daymond
-created: 2026-11-19T23:06:22.431Z
-modified: 2026-12-14T04:05:40.704Z
-published: 2026-12-14T04:05:40.704Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Robbie Daymond.md
+created: 2026-07-19T00:18:18.042Z
+modified: 2026-12-12T04:11:21.535Z
+published: 2026-12-12T04:11:21.535Z
 tags:
   - DateEverything
 ---
@@ -65,7 +65,7 @@ Fist of the North Star: Lost Paradise
 FLCL Progressive
 [[Friday the 13th (Franchise)]]: The Game
 Get Blake!
-[[Ghost in the Shell]]: SAC_2045
+[[Ghost in the Shell]]: SAC\_2045
 [[Ghost of Tsushima]]
 [[Ghost of Yōtei]]
 Glitter Force

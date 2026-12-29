@@ -1,9 +1,8 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Punk'd
-created: 2026-11-19T23:06:22.528Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Punk'd.md
+created: 2026-07-07T08:12:35.639Z
 modified: 2026-09-05T07:06:16.745Z
 published: 2026-09-05T07:06:16.745Z
 tags: []
 ---
-

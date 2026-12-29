@@ -1,14 +1,13 @@
 ---
 publish: true
-permalink: /Unfinished Links/Other/Teppen
-created: 2026-11-19T23:06:23.214Z
+permalink: /Unfinished Links/Other/Teppen.md
+created: 2026-09-01T09:14:15.093Z
 modified: 2026-12-11T18:44:55.103Z
 published: 2026-12-11T18:44:55.103Z
 ---
 
-
-
 # Franchises
+
 [[Ace Attorney (Franchise)]] / The Great Ace Attorney
 [[Asura's Wrath]]
 [[Bionic Commando (Franchise)]]

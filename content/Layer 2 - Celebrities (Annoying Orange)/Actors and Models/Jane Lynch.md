@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Jane Lynch
-created: 2026-11-19T23:06:22.426Z
-modified: 2026-11-19T23:18:22.710Z
-published: 2026-11-19T23:18:22.710Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Jane Lynch.md
+created: 2026-07-07T08:12:34.694Z
+modified: 2026-12-29T01:21:13.553Z
+published: 2026-12-29T01:21:13.553Z
 tags:
   - AnnoyingOrange
 ---
@@ -36,7 +36,7 @@ Bakersfield P.D.
 Bam Bam and Celeste
 Best in Show
 Big Breaks
-[[Big Hero 6 - The Series]] 
+[[Big Hero 6 - The Series]]
 Birds of Paradise
 [[Blind Justice]]
 [[Bob's Burgers]]
@@ -78,7 +78,7 @@ Fifty Pills
 [[Final Space]]
 For Your Consideration
 [[Frasier]]
-[[Friends]]
+[[Friends (Sitcom)]]
 [[Gilmore Girls]]
 [[Girl Meets World]]
 [[Glee]]
@@ -134,7 +134,7 @@ Nick and Snip
 Night Stalker
 [[NYPD Blue]]
 [[Oddballs]]
-Only Murders in the Building
+[[Only Murders in the Building]]
 Out & Proud in Chicago
 [[Party Down]]
 [[Party of Five]]
@@ -167,7 +167,7 @@ Smiley Face
 [[Space Chimps]]
 Space Chimps 2: Zartog Strikes Back
 Space Force
-[[Spider-Man Franchise]] - [[Spider-Man - The New Animated Series]] 
+[[Spider-Man Franchise]] - [[Spider-Man - The New Animated Series]]
 Spirit Riding Free: Riding Academy
 Spring Breakdown
 Straight Talk
@@ -225,7 +225,7 @@ Tru Loved
 Tween Fest
 [[Two and a Half Men]]
 [[UglyDolls]]
-Unscripted	
+Unscripted
 [[Veronica Mars]]
 VH1 Do Something Awards
 Vice Versa
@@ -242,10 +242,11 @@ What Planet Are You From?
 Writer's Block
 
 # Commercials
+
 [[Xbox]] 360 - https://www.dailymotion.com/video/xb47z1
 [[Apple]] - https://www.youtube.com/watch?v=uJ-PDXHUl5E
 [[Mastercard]] - https://youtu.be/jBPWdsenkeA
-[[Comcast (Xfinity)]] - 
+[[Comcast (Xfinity)]] -
 [[Frosted Flakes]] - https://youtu.be/qmcj53NmpUs
 Illinois Tourism
 Tilex ([[Clorox]]) - https://www.youtube.com/watch?v=ePEeQzsmY9k

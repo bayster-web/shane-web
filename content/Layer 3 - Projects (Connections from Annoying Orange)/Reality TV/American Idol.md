@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Reality TV/American Idol
-created: 2026-11-19T23:06:22.711Z
+permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Reality TV/American Idol.md
+created: 2026-07-18T23:52:15.151Z
 modified: 2026-12-26T02:28:08.169Z
 published: 2026-12-26T02:28:08.169Z
 tags:

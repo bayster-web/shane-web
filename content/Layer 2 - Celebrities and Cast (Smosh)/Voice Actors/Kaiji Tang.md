@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Kaiji Tang
-created: 2026-11-19T23:06:22.441Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Kaiji Tang.md
+created: 2026-07-07T08:12:38.005Z
 modified: 2026-11-23T18:52:34.242Z
 published: 2026-11-23T18:52:34.242Z
 tags:
@@ -88,7 +88,7 @@ Mary Skelter Finale
 Mashle
 Master Detective Archives: Rain Code
 Medalist
-Megalobox 
+Megalobox
 [[Mortal Kombat Franchise]] - Mortal Kombat 1
 [[My Happy Marriage]] Season 2
 [[Naruto]]: Shippuden
@@ -100,7 +100,7 @@ Nura: Rise of the Yokai Clan
 Orient
 [[Persona (Franchise)]] - Persona 5, Persona 5 Royal
 Pluto
-[[Pokémon]] - Detective Pikachu, Detective Pikachu Returns, Pokémon, Pokémon Evolutions, Pokémon Masters, 
+[[Pokémon]] - Detective Pikachu, Detective Pikachu Returns, Pokémon, Pokémon Evolutions, Pokémon Masters,
 [[Ranma ½]]
 Reality Fighters
 Record of Ragnarok

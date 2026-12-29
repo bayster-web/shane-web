@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Cartoons/Kids Cartoons/Blue's Clues & You!
-created: 2026-11-19T23:06:22.858Z
+permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Cartoons/Kids Cartoons/Blue's Clues & You!.md
+created: 2026-07-07T08:12:36.101Z
 modified: 2026-09-05T07:06:18.652Z
 published: 2026-09-05T07:06:18.652Z
 tags:
   - AnnoyingOrange
 ---
-

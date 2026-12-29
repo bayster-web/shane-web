@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Stan Lee
-created: 2026-11-19T23:06:23.210Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Stan Lee.md
+created: 2026-08-18T19:05:28.014Z
 modified: 2026-12-14T14:05:50.910Z
 published: 2026-12-14T14:05:50.910Z
 ---
@@ -11,20 +11,19 @@ published: 2026-12-14T14:05:50.910Z
 [[Who Wants To Be A Superhero]]?
 
 # Comics
- Spider-Man,
- X-Men, 
- Iron Man, 
- Thor, 
- The Hulk, 
- Ant-Man, and The Wasp,
-The Fantastic Four, 
-Black Panther, 
-Daredevil, 
-Doctor Strange, 
-Scarlet Witch, 
+
+Spider-Man,
+X-Men,
+Iron Man,
+Thor,
+The Hulk,
+Ant-Man, and The Wasp,
+The Fantastic Four,
+Black Panther,
+Daredevil,
+Doctor Strange,
+Scarlet Witch,
 Black Widow
-
-
 
 # Cameos
 
@@ -99,4 +98,5 @@ The Gifted (TV Show)
 [[Marvel Future Avengers]]
 
 # CONTINUE FROM BOOK APPEARANCES
-https://en.wikipedia.org/wiki/List_of_cameo_appearances_by_Stan_Lee#Book_appearances
+
+https://en.wikipedia.org/wiki/List\_of\_cameo\_appearances\_by\_Stan\_Lee#Book\_appearances

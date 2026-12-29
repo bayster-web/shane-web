@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Cartoons/Family Cartoons/Bob's Burgers
-created: 2026-11-19T23:06:22.592Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Cartoons/Family Cartoons/Bob's Burgers.md
+created: 2026-07-07T08:12:35.056Z
 modified: 2026-09-05T07:06:14.793Z
 published: 2026-09-05T07:06:14.793Z
 tags:
   - ShaneLinks
 ---
-

@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Smosh)/Other (Companies and Software)/Video Game Developers & Publishers/Ubisoft
-created: 2026-11-19T23:06:23.142Z
+permalink: /Layer 3 - Projects (Connections from Smosh)/Other (Companies and Software)/Video Game Developers & Publishers/Ubisoft.md
+created: 2026-07-07T08:12:37.773Z
 modified: 2026-09-05T07:06:25.666Z
 published: 2026-09-05T07:06:25.666Z
 tags:
   - Smosh
 ---
-

@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Smosh)/Video Games/Franchises/Rock Band
-created: 2026-11-19T23:06:23.108Z
+permalink: /Layer 3 - Projects (Connections from Smosh)/Video Games/Franchises/Rock Band.md
+created: 2026-07-07T08:12:37.878Z
 modified: 2026-09-05T07:06:26.018Z
 published: 2026-09-05T07:06:26.018Z
 tags:
   - Smosh
 ---
-

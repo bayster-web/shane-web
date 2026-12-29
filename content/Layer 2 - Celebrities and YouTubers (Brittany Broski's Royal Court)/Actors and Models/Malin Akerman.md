@@ -1,10 +1,3 @@
----
-publish: true
-permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Malin Akerman
-created: 2026-12-10T04:32:08.205Z
-modified: 2026-12-10T04:50:58.925Z
-published: 2026-12-10T04:50:58.925Z
----
 The Skulls
 The Fraternity
 The Utopian Society

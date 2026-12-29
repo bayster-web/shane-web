@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Brina Palencia
-created: 2026-11-19T23:06:22.414Z
-modified: 2026-09-05T07:06:13.140Z
-published: 2026-09-05T07:06:13.140Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Brina Palencia.md
+created: 2026-07-07T08:12:34.767Z
+modified: 2026-12-29T01:22:28.751Z
+published: 2026-12-29T01:22:28.751Z
 tags:
   - AnnoyingOrange
 ---
@@ -16,10 +16,10 @@ Aria the Scarlet Ammo AA
 Beck: Mongolian Chop Squad
 Black Blood Brothers
 [[Black Butler]]
-Black Butler: Book of the Atlantic 
+Black Butler: Book of the Atlantic
 Black Cat
 [[Borderlands]]
-[[Castle]]
+[[Castle (TV Show)]]
 C – Control – The Money and Soul of Possibility
 [[Chase]]
 Chrome Shelled Regios

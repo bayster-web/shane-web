@@ -1,11 +1,3 @@
----
-publish: true
-permalink: /Unfinished Links/Songwriters and Producers (Unrelated)/Cathy Dennis
-created: 2026-12-26T23:38:39.745Z
-modified: 2026-12-26T02:28:34.883Z
-published: 2026-12-26T02:28:34.883Z
----
-
 # Songs & Artists she's written with
 
 Liu Xiaohui

@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Matt Lanter
-created: 2026-11-19T23:06:22.420Z
-modified: 2026-11-24T18:10:42.122Z
-published: 2026-11-24T18:10:42.122Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Matt Lanter.md
+created: 2026-07-07T08:12:34.708Z
+modified: 2026-12-29T01:23:19.274Z
+published: 2026-12-29T01:23:19.274Z
 tags:
   - AnnoyingOrange
 ---
@@ -20,7 +20,7 @@ Commander in Chief
 DC Showcase: Blue Beetle
 [[Disaster Movie]]
 [[Grey's Anatomy]]
-[[Heroes]]
+[[Heroes (Drama TV Show)]]
 Judy's Got a Gun
 Jupiter's Legacy
 Justice League: Crisis on Infinite Earths

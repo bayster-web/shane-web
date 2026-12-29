@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Drama Shows/7th Heaven
-created: 2026-11-19T23:06:22.534Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Drama Shows/7th Heaven.md
+created: 2026-07-07T08:12:35.219Z
 modified: 2026-09-05T07:06:15.098Z
 published: 2026-09-05T07:06:15.098Z
 tags:
   - ShaneLinks
 ---
-

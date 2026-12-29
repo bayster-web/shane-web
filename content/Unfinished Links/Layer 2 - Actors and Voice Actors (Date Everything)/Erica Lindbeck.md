@@ -1,13 +1,12 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Actors and Voice Actors (Date Everything)/Erica Lindbeck
-created: 2026-11-19T23:06:23.243Z
+permalink: /Unfinished Links/Layer 2 - Actors and Voice Actors (Date Everything)/Erica Lindbeck.md
+created: 2026-07-19T00:19:16.934Z
 modified: 2026-11-21T18:30:13.907Z
 published: 2026-11-21T18:30:13.907Z
 tags:
   - DateEverything
 ---
-
 
 [[Ace Attorney (Franchise)]] - Phoenix Wright: Ace Attorney − Spirit of Justice (Ema Skye, Bonny de Famme)
 Akiba's Trip: Hellbound & Debriefed
@@ -97,7 +96,7 @@ Like a Dragon: Pirate Yakuza in Hawaii
 Lost Judgment
 Love Live! School Idol Project
 Love Live! The School Idol Movie
-Lupin the Third: Jigen's Gravestone 
+Lupin the Third: Jigen's Gravestone
 Magia Record
 Magi: The Kingdom of Magic
 Marathon

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Troy Baker
-created: 2026-11-19T23:06:22.431Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Troy Baker.md
+created: 2026-07-19T00:14:22.320Z
 modified: 2026-12-14T21:03:54.590Z
 published: 2026-12-14T21:03:54.590Z
 tags:
@@ -110,7 +110,7 @@ Justice League: Battle for Metropolis 4D
 Justice League: Crisis on Infinite Earth - Part Two
 Justice League: Crisis on Infinite Earths – Part Three
 Justice League: Warworld
-Justice League x RWBY: Super Heroes & Huntsmen, Part Two 
+Justice League x RWBY: Super Heroes & Huntsmen, Part Two
 Kekkaishi
 [[Kid Icarus Franchise]] - Kid Icarus: Uprising
 [[Kinect (Game Series)]] Disneyland Adventures

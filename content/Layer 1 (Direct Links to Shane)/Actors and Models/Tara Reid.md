@@ -1,16 +1,16 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Tara Reid
-created: 2026-11-19T23:06:22.395Z
-modified: 2026-09-21T17:49:26.188Z
-published: 2026-09-21T17:49:26.188Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Tara Reid.md
+created: 2026-07-07T08:12:34.511Z
+modified: 2026-12-29T01:24:55.337Z
+published: 2026-12-29T01:24:55.337Z
 tags:
   - DirectShane
 ---
 
 [[Alone in the Dark (Franchise)]] - Alone in the Dark
 [[American Pie]]
-American Pie 2
+[[American Pie]] 2
 American Reunion
 Cruel Intentions
 [[Days of Our Lives]]

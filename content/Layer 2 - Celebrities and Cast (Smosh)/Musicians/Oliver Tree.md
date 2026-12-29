@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Musicians/Oliver Tree
-created: 2026-11-19T23:06:22.436Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Musicians/Oliver Tree.md
+created: 2026-07-07T08:12:37.940Z
 modified: 2026-09-05T07:06:13.786Z
 published: 2026-09-05T07:06:13.786Z
 tags:
@@ -12,17 +12,16 @@ tags:
 [[Late Show with Stephen Colbert]]
 [[Jimmy Kimmel Live]]
 Paradise Records
-Dated [[Melanie Martinez]] 
-
-
+Dated [[Melanie Martinez]]
 
 # Music Collabs
+
 [[Blink-182]] (Let Me Down)
 Little Big, Tommy Cash
 Robin Schulz
 Whethan
 [[David Guetta]]
-[[Diplo]] 
+[[Diplo]]
 [[KSI]] (Voices)
 [[BoyWithUke]] (Sick of U)
 Nghtmre

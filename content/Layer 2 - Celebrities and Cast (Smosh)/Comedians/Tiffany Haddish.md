@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Tiffany Haddish
-created: 2026-11-19T23:06:22.439Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Tiffany Haddish.md
+created: 2026-07-07T08:12:34.837Z
 modified: 2026-11-24T19:36:43.356Z
 published: 2026-11-24T19:36:43.356Z
 tags:
@@ -67,7 +67,7 @@ The McCaingels
 Def Comedy Jam
 Baisden After Dark
 Reality Bites Back
-[[Comics Unleashed]] 
+[[Comics Unleashed]]
 In the Motherhood
 Secret Girlfriend
 Black to the Future
@@ -131,6 +131,7 @@ It's Florida, Man
 [[Terminator - Franchise]] - Terminator Salvation (Video Game)
 
 # Music Videos
+
 [[Jay-Z]] (Moonlight)
 [[Maroon 5]] (Girls Like You)
 [[Todrick Hall]] (What's Going On/Ring-a-Ling/Pettiness/Apple Pie)
@@ -140,6 +141,7 @@ Johnny Gill (Soul of a Woman)
 [[Jason Mraz]] (You Do You)
 
 # Commercials
+
 [[Groupon]] - https://www.ispot.tv/ad/wxtL/groupon-save-on-groupon-like-tiffany-haddish
 [[Sleeper (Fantasy Football)]] - https://www.youtube.com/watch?v=43cfpnPp2p0
 [[Discovery+]] - https://www.ispot.tv/ad/OFpG/discovery-tiffany-haddish-does-shark-week

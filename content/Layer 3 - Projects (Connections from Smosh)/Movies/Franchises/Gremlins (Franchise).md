@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Smosh)/Movies/Franchises/Gremlins (Franchise)
-created: 2026-11-19T23:06:23.057Z
+permalink: /Layer 3 - Projects (Connections from Smosh)/Movies/Franchises/Gremlins (Franchise).md
+created: 2026-07-07T08:12:37.475Z
 modified: 2026-09-05T07:06:24.551Z
 published: 2026-09-05T07:06:24.551Z
 tags:
   - Smosh
 ---
-

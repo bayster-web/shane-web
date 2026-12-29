@@ -1,14 +1,14 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Drake Bell
-created: 2026-11-19T23:06:22.394Z
-modified: 2026-11-19T23:20:01.936Z
-published: 2026-11-19T23:20:01.936Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Drake Bell.md
+created: 2026-07-16T14:11:45.743Z
+modified: 2026-12-29T01:22:49.315Z
+published: 2026-12-29T01:22:49.315Z
 tags:
   - DirectShane
 ---
 
-7 Secrets with Miranda Cosgrove
+7 Secrets with [[Miranda Cosgrove]]
 20 Moves
 ABC Afterschool Special
 Abominable Christmas
@@ -39,7 +39,7 @@ Do or Dare
 [[Double Dare 2000]]
 Dragonworld: The Legend Continues
 [[Drake & Josh]]
-Drake & Josh Go Hollywood
+[[Drake & Josh]] Go Hollywood
 Drifting School
 Figure It Out
 Frozen in Time
@@ -60,10 +60,10 @@ Keenan Cahill's Story
 L.A. Slasher
 [[Marvel Heroes]]
 Men Behaving Badly
-Merry Christmas, Drake & Josh
+Merry Christmas, [[Drake & Josh]]
 Minor Adjustments
 Monsterous Holiday
-Over the Top
+[[Over the Top]]
 Perfect Game
 [[Phineas and Ferb]]
 Pure Country 2: The Gift
@@ -78,7 +78,7 @@ Safeword
 So Little Time
 Space Warriors
 [[Splash! (US)]]
-Superhero Movie
+[[Superhero Movie]]
 Suspense
 [[The Adventures of Kid Danger]]
 [[The Amanda Show]]
@@ -100,7 +100,7 @@ The Nutcracker Sweet
 The Nutty Professor (2008, Animated)
 The Pretender
 The Reef 2: High Tide
-Ultimate Spider-Man
+[[Ultimate Spider-Man]]
 Under Wraps
 Unstable Fables: Tortoise vs. Hare
 [[Victorious]]

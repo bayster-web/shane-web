@@ -1,14 +1,14 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Missi Pyle
-created: 2026-11-19T23:06:22.395Z
-modified: 2026-09-19T14:36:41.138Z
-published: 2026-09-19T14:36:41.138Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Missi Pyle.md
+created: 2026-07-07T08:12:34.503Z
+modified: 2026-12-29T01:23:19.227Z
+published: 2026-12-29T01:23:19.227Z
 tags:
   - DirectShane
 ---
 
-$#! My Dad Says
+\$#! My Dad Says
 [[2 Broke Girls]]
 [[9-1-1 Franchise]] - 9-1-1: Nashville
 50 First Days
@@ -57,7 +57,7 @@ Grace
 [[Grey's Anatomy]]
 Harlan Coben's Shelter
 [[Harold & Kumar]] Escape from Guantanamo Bay
-[[Heroes]]
+[[Heroes (Drama TV Show)]]
 Home Alone 4: Taking Back the house
 [[Hot in Cleveland]]
 I Believe In Santa
@@ -79,7 +79,7 @@ Major Crimes
 Meet Market
 Miles
 Miss Nobody
-[[Mom]]
+[[Mom (Sitcom)]]
 Mr. Mayor
 [[My Name is Earl]]
 Newsreaders

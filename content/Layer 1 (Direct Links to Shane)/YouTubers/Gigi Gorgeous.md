@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Gigi Gorgeous
-created: 2026-11-19T23:06:22.387Z
-modified: 2026-09-05T07:06:12.291Z
-published: 2026-09-05T07:06:12.291Z
+permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Gigi Gorgeous.md
+created: 2026-07-04T11:08:38.283Z
+modified: 2026-12-29T01:30:46.259Z
+published: 2026-12-29T01:30:46.259Z
 tags:
   - DirectShane
 ---
@@ -18,7 +18,7 @@ Heidi Klum's Halloween Party
 [[Madonna]] - Music Video (God Control)
 Me and My Grandma
 Nightcap
-Not Too Deep with [[Grace Helbig]] (Podcast)
+[[Not Too Deep with Grace Helbig]] (Podcast)
 [[Paris in Love]]
 [[Project Runway]] All Stars
 [[RuPaul's Drag Race]] All Stars: Untucked!

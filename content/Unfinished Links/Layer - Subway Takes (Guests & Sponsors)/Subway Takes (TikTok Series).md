@@ -1,19 +1,12 @@
----
-publish: true
-permalink: /Unfinished Links/Layer - Subway Takes (Guests & Sponsors)/Subway Takes (TikTok Series)
-created: 2026-12-14T18:00:41.879Z
-modified: 2026-12-14T17:04:43.512Z
-published: 2026-12-14T17:04:43.512Z
----
-
 # Guests
+
 [[Zohran Mamdani]]
 [[Cate Blanchett]]
 [[Brittany Broski]]
 [[Owen Wilson]]
 [[Gianmarco Soresi]]
 [[John Malkovich]]
-Taylor Tomlinson ([[After Midnight]] host)
+[[Taylor Tomlinson]] ([[After Midnight]] host)
 [[Cara Delevingne]]
 [[Michelle Yeoh]]
 [[Tom Hiddleston]]
@@ -29,7 +22,7 @@ Taylor Tomlinson ([[After Midnight]] host)
 [[Lucy Dacus]]
 [[Ayoade Bamgboye]] - [[Saturday Night Live (UK)]]
 [[Jennifer Lopez]]
-[[Matt Damon]] 
+[[Matt Damon]]
 [[Hannah Einbinder]]
 [[Chiwetel Ejiofor]]
 [[Sam Campbell]]
@@ -66,9 +59,6 @@ Zack Polanski (Leader of the Green Party of England and Wales)
 [[Halsey]]
 [[Jane Goodall]]
 [[John C. Reilly]]
-
-
-
 
 # Lesser Known Guests
 
@@ -119,41 +109,34 @@ Baron Ryan / @americanbaron
 Sophie Becker and Ronnie Woods
 Marito Lopez
 Onika McLean
-[[Robby Hoffman]] 
+[[Robby Hoffman]]
 Ola Labib
 Asim Chaudhry
 [[Sydnee Washington]]
 Colin and Samir
 
-
-
-
-
-
 # Sponsored Takes
+
 [[PetSmart]]
 [[League of Legends]] with [[Sophie Powers]]
 [[Kate Spade New York]]
 The RealReal
 Kiehl's
 Runna (App) with @CrustByCarson
-[[Twix]] 
+[[Twix]]
 [[NCIS Franchise]] / CBS (with [[LL Cool J]])
 [[Temptations (Cat Treats)]] (with [[Heidi Gardner]])
 Teach For America
 [[Dove (Deodorant)]] with Tiff Baira
 [[Farmers Insurance]] with Tiffani Singleton
 [[Amazon]] with Claire Teichman
-[[Papa Johns]] 
+[[Papa Johns]]
 [[Proton (Company - VPN, Drive, etc.)]]
 [[Sterling K. Brown]] ([[Hulu & Disney+ (Streaming)]] Sponsors)
-[[Yves Saint Laurent]] 
+[[Yves Saint Laurent]]
 [[Audible]] with @Fangirl101Podcast
 [[Uniqlo]]
 
-
-
-
 # Other
-[[Kamala Harris]] once did an interview, but the interview was never released, because her take was weird, and different from what was told to the producers. - https://www.nytimes.com/2024/11/04/arts/kareem-rahma-subway-takes.html / https://nypost.com/2025/07/09/us-news/kamala-harris-interview-on-tiktoks-subway-takes-was-so-bizarre-it-was-deleted/
 
+[[Kamala Harris]] once did an interview, but the interview was never released, because her take was weird, and different from what was told to the producers. - https://www.nytimes.com/2024/11/04/arts/kareem-rahma-subway-takes.html / https://nypost.com/2025/07/09/us-news/kamala-harris-interview-on-tiktoks-subway-takes-was-so-bizarre-it-was-deleted/

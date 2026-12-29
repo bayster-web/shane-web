@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Liza Weil
-created: 2026-11-19T23:06:22.390Z
-modified: 2026-09-05T07:06:12.113Z
-published: 2026-09-05T07:06:12.113Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Liza Weil.md
+created: 2026-07-07T08:12:34.500Z
+modified: 2026-12-29T01:23:43.818Z
+published: 2026-12-29T01:23:43.818Z
 tags:
   - DirectShane
 ---
@@ -14,7 +14,7 @@ As the World Turns
 Dragonfly
 [[ER]]
 [[Gilmore Girls]]
-Gilmore Girls: A Year in the Life
+[[Gilmore Girls]]: A Year in the Life
 [[Grey's Anatomy]]
 [[How to Get Away with Murder]]
 In Plain Sight

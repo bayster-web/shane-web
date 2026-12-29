@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Rhett and Link - Good Mythical Morning)/Rhett & Link
-created: 2026-11-19T23:06:23.293Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Rhett and Link - Good Mythical Morning)/Rhett & Link.md
+created: 2026-07-07T08:12:38.344Z
 modified: 2026-12-04T09:24:41.767Z
 published: 2026-12-04T09:24:41.767Z
 tags:
@@ -9,6 +9,7 @@ tags:
 ---
 
 # Rhett & Link's Wonderhole
+
 [[Danny Trejo]]
 [[Rainn Wilson]]
 [[Rob Huebel]]
@@ -23,5 +24,6 @@ tags:
 [[Good Mythical Morning]]
 
 # Commercials and Sponsors
+
 [[Wix.com]] - https://youtu.be/u-gzRwDbDSg
-[[Chuck Testa]] - 
+[[Chuck Testa]] -

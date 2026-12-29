@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Maria Menounos
-created: 2026-11-19T23:06:22.420Z
-modified: 2026-09-05T07:06:13.005Z
-published: 2026-09-05T07:06:13.005Z
+permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Maria Menounos.md
+created: 2026-07-07T08:12:37.891Z
+modified: 2026-12-29T01:24:18.754Z
+published: 2026-12-29T01:24:18.754Z
 tags:
   - AnnoyingOrange
 ---
@@ -44,7 +44,7 @@ WWE Hall of Fame
 [[The Eric Andre Show]]
 [[Hell's Kitchen]]
 [[The Mindy Project]]
-[[Nashville]]
+[[Nashville (Musical Drama Show)]]
 Live from E!
 Chasing Maria Menounos
 [[Bar Rescue]]
@@ -67,7 +67,7 @@ Ryan's Mystery Playdate
 The Challenge: All Stars
 The Holiday Fix-Up
 The Pentaverate
-The Holiday Dating Guide 
+The Holiday Dating Guide
 The Challenge: Ride or Dies
 [[Miss Universe]] 2023
 Christmas at Plumhill Manor

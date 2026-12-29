@@ -1,15 +1,16 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning
-created: 2026-11-19T23:06:22.560Z
-modified: 2026-12-10T06:04:07.787Z
-published: 2026-12-10T06:04:07.787Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
+created: 2026-07-07T08:12:35.867Z
+modified: 2026-12-29T01:26:38.115Z
+published: 2026-12-29T01:26:38.115Z
 tags:
   - ShaneLinks
   - GMM
 ---
 
 # Guests - Celebrities
+
 [[Daniel Radcliffe]]
 [[Lady Antebellum (Lady A)]]
 [[Lindsey Stirling]]
@@ -52,7 +53,7 @@ The New Day ([[Kofi Kingston]] / [[Xavier Woods]])
 [[Larry King]]
 [[Kareem Abdul-Jabbar]]
 [[Bella Thorne]]
-[[Dolph Ziggler]] (WWE)
+[[Dolph Ziggler]] ([[WWE]])
 [[Thomas Middleditch]]
 [[Nick Cannon]]
 [[Jodie Sweetin]]
@@ -63,8 +64,8 @@ The New Day ([[Kofi Kingston]] / [[Xavier Woods]])
 [[Jimmy O. Yang]]
 [[Tiya Sircar]]
 [[Sean Evans]] ([[Hot Ones]])
-[[The Miz]] (WWE)
-[[Maryse]] (WWE)
+[[The Miz]] ([[WWE]])
+[[Maryse]] ([[WWE]])
 [[Ben Schwartz]]
 [[Paul Scheer]]
 [[Steve Howey]]
@@ -77,7 +78,7 @@ The New Day ([[Kofi Kingston]] / [[Xavier Woods]])
 [[Nina Dobrev]]
 [[Felicia Day]]
 [[Thomas Lennon]]
-[[Becky Lynch]] (WWE)
+[[Becky Lynch]] ([[WWE]])
 [[Zachary Levi]]
 [[Lake Bell]]
 [[Janel Parrish]]
@@ -91,7 +92,7 @@ The New Day ([[Kofi Kingston]] / [[Xavier Woods]])
 [[Alfonso Ribeiro]]
 [[Kelly Rowland]] (Destiny's Child)
 [[Ian Somerhalder]]
-[[Cameron Monaghan]] 
+[[Cameron Monaghan]]
 [[Rainn Wilson]]
 [[Joe Manganiello]]
 [[Terry Crews]]
@@ -109,7 +110,7 @@ Science Mike - Mike McHargue
 [[Lakeith Stanfield]]
 [[Post Malone]]
 [[Agnez Mo]]
-[[Sasha Banks]] (WWE)
+[[Sasha Banks]] ([[WWE]])
 [[Brittany Broski]]
 [[Alton Brown]]
 [[Jenny Slate]]
@@ -142,9 +143,8 @@ Cookie Monster ([[Sesame Street]]) - yes, really.
 [[Stephanie Beatriz]]
 [[Mckenna Grace]]
 
-
-
 # Guests - YouTubers / Streamers
+
 Alex Wasabi
 [[Angela Giarratana]]
 Anna Akana
@@ -152,17 +152,17 @@ AsapSCIENCE
 [[Basement Yard]]
 [[Binging With Babish]]
 [[Colleen Ballinger]] - Miranda Sings
-Collins Key
-[[Courtney Miller]] 
+[[Collins Key]]
+[[Courtney Miller]]
 Coyote Peterson
 Dead Meat
 De'arra
-Dude Perfect
+[[Dude Perfect]]
 Elle Mills
 [[Emma Chamberlain]]
 EpicMealTime (Harley Morenstein)
 Everything's A Competition
-Gabbie Hanna
+[[Gabbie Hanna]]
 [[Game Grumps]]
 [[Gigi Gorgeous]]
 Glenn Rottmann
@@ -183,12 +183,12 @@ Jimmy Tatro
 [[Joey Graceffa]]
 Kandee Johnson
 Ken 4 Life
-King Bach
+[[King Bach]]
 LaurDIY
 [[Lilly Singh]]
 Mamrie Hart
 [[Markiplier]]
-Marques Brownlee (MKBHD)
+[[Marques Brownlee (MKBHD)]]
 [[MatPat (Game Theory)]]
 [[MyLifeAsEva - Eva Gutowski]]
 Myth (Ali Kabbani)
@@ -216,6 +216,7 @@ Zach King
 Zay Dupree
 
 # Company Sponsors
+
 [[Coca-Cola]] Freestyle - https://youtu.be/hpAPHvCWmks
 [[BetterHelp]] - https://www.youtube.com/watch?v=tWzzi8URNso
 National Pork Board - https://youtu.be/ReJzgKpKxDU

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Dead Poets Society
-created: 2026-11-19T23:06:22.485Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Dead Poets Society.md
+created: 2026-07-07T08:12:35.378Z
 modified: 2026-10-25T17:11:27.052Z
 published: 2026-10-25T17:11:27.052Z
 tags: []
@@ -15,10 +15,10 @@ tags: []
 [[Robert Sean Leonard]]
 [[Ethan Hawke]]
 [[Josh Charles]]
-Gale Hansen 
-Dylan Kussman 
+Gale Hansen
+Dylan Kussman
 Allelon Ruggiero
-James Waterston 
+James Waterston
 Alexandra Powers
 [[Norman Lloyd]]
 [[Kurtwood Smith]]

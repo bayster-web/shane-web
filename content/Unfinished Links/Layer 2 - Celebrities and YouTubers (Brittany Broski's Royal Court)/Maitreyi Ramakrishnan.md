@@ -1,10 +1,3 @@
----
-publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Maitreyi Ramakrishnan
-created: 2026-12-16T09:22:15.918Z
-modified: 2026-12-16T17:36:37.482Z
-published: 2026-12-16T17:36:37.482Z
----
 [[Turning Red (2022)]]
 Slanted
 Lost in Starlight

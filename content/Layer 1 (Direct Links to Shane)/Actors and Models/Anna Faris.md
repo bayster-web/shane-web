@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Anna Faris
-created: 2026-11-19T23:06:22.392Z
-modified: 2026-09-05T07:06:11.932Z
-published: 2026-09-05T07:06:11.932Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Anna Faris.md
+created: 2026-07-07T08:12:34.470Z
+modified: 2026-12-29T01:21:13.522Z
+published: 2026-12-29T01:21:13.522Z
 tags:
   - DirectShane
 ---
@@ -15,7 +15,7 @@ tags:
 Eden
 [[Entourage]]
 Frequently Asked Questions About Time Travel
-[[Friends]]
+[[Friends (Sitcom)]]
 Guilty Hearts
 [[HouseBroken]]
 I Give It A Year
@@ -28,7 +28,7 @@ Keanu
 Lovers Lane
 Mama's Boy
 May
-[[Mom]]
+[[Mom (Sitcom)]]
 [[Movie 43]]
 My Spy: The Eternal City
 My Super Ex-Girlfriend
@@ -55,6 +55,7 @@ Winter Break
 Yogi Bear
 
 # Commercials
+
 Avocados (From Mexico) - https://youtu.be/wC-bOP2hl1g
 [[Walmart]] (Pharmacy) - https://www.youtube.com/watch?v=7RKrbKboAOk
 [[PetSmart]] - https://youtu.be/-C0baZr5t60

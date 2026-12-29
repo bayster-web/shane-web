@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Scott Chernoff
-created: 2026-11-19T23:06:22.389Z
-modified: 2026-09-05T07:06:12.170Z
-published: 2026-09-05T07:06:12.170Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Scott Chernoff.md
+created: 2026-07-07T08:12:34.510Z
+modified: 2026-12-29T01:24:52.936Z
+published: 2026-12-29T01:24:52.936Z
 tags:
   - DirectShane
 ---
@@ -13,7 +13,7 @@ Bigfoot Family
 [[BoJack Horseman]]
 Channel 101
 [[Conan]] (as a writer)
-High on Life
+[[High on Life]]
 Hot Streets
 House of Cosbys
 [[Jimmy Kimmel Live]]
@@ -25,6 +25,5 @@ Playing House
 The Wright Stuff
 Tom Goes to the Mayor
 Yacht Rock
-High on Life
 [[The Paloni Show! Halloween Special!]]
 Emo Dad

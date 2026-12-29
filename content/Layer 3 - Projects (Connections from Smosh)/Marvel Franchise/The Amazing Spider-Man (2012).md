@@ -1,8 +1,7 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Smosh)/Marvel Franchise/The Amazing Spider-Man (2012)
-created: 2026-11-19T23:06:23.051Z
+permalink: /Layer 3 - Projects (Connections from Smosh)/Marvel Franchise/The Amazing Spider-Man (2012).md
+created: 2026-08-19T11:55:49.834Z
 modified: 2026-09-05T07:06:24.441Z
 published: 2026-09-05T07:06:24.441Z
 ---
-

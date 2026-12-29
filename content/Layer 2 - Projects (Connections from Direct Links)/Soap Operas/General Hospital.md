@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Soap Operas/General Hospital
-created: 2026-11-19T23:06:22.534Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Soap Operas/General Hospital.md
+created: 2026-07-07T08:12:35.848Z
 modified: 2026-09-05T07:06:16.921Z
 published: 2026-09-05T07:06:16.921Z
 tags:
   - ShaneLinks
 ---
-

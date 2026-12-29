@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Musicians/T-Pain
-created: 2026-11-19T23:06:23.222Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Musicians/T-Pain.md
+created: 2026-07-07T08:12:37.943Z
 modified: 2026-12-11T18:49:13.545Z
 published: 2026-12-11T18:49:13.545Z
 tags:
@@ -33,8 +33,8 @@ Wild 'n Out
 This Is Pop
 Go-Big Show
 
-
 # Music Collabs
+
 Mike Jones
 Yung Joe
 Akon
@@ -42,7 +42,7 @@ Lil Wayne
 Ludacris
 Chris Brown
 Rick Ross
-Wiz Khalifa 
+Wiz Khalifa
 Lily Allen
 Ne-Yo
 B.o.B.
@@ -143,4 +143,4 @@ Kesha
 Flo Milla
 Tayler Holder
 
-(Finish from Promotional Singles - https://en.wikipedia.org/wiki/T-Pain_discography)
+(Finish from Promotional Singles - https://en.wikipedia.org/wiki/T-Pain\_discography)

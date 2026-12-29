@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - Sponsors
-created: 2026-11-19T23:06:22.402Z
+permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - Sponsors.md
+created: 2026-07-07T08:12:34.670Z
 modified: 2026-12-14T23:32:27.463Z
 published: 2026-12-14T23:32:27.463Z
 tags:
@@ -10,7 +10,8 @@ tags:
 
 [[Smosh]]
 
-# Sponsors/Ad Reads 
+# Sponsors/Ad Reads
+
 [[Airbnb]]  (Original Smoshcast)
 [[Amazon Prime Video]] - (Scouts Guide to the Zombie Apocalypse/Utopia (season 1)) - (Games Channel)
 Anchor FM (Merged into Spotify for Creators) - (Smoshcast)
@@ -111,7 +112,7 @@ National Highway Traffic Safety Administration (Smosh Pit and Games Channel)
 [[ZipRecruiter]] (SmoshCast)
 [[Zocdoc]] (Smosh Pit, Smoshcast, Smoshalike)
 [[Zenni]] (SmoshCast)
-[[Ka'Chava]] (SmoshCast) 
+[[Ka'Chava]] (SmoshCast)
 [[Ladder (Fitness App)]] (SmoshCast)
 [[Fabletics]] (SmoshCast)
 [[Grow Therapy]] (SmoshCast)

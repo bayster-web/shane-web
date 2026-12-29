@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Crime, Legal & Police Shows/The Rookie
-created: 2026-11-19T23:06:22.583Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Crime, Legal & Police Shows/The Rookie.md
+created: 2026-07-07T08:12:35.183Z
 modified: 2026-09-05T07:06:15.492Z
 published: 2026-09-05T07:06:15.492Z
 tags:
   - ShaneLinks
 ---
-

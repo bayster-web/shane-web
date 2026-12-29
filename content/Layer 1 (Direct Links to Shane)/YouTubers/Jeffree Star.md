@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Jeffree Star
-created: 2026-11-19T23:06:22.384Z
+permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Jeffree Star.md
+created: 2026-07-29T04:31:03.639Z
 modified: 2026-09-05T07:06:12.333Z
 published: 2026-09-05T07:06:12.333Z
 ---
@@ -18,6 +18,5 @@ What Now
 Dumb Blonde Podcast
 [[Tana Mongeau]] Podcast
 [[Mom's Basement]] Podcast
-
 
 # YouTube Collabs

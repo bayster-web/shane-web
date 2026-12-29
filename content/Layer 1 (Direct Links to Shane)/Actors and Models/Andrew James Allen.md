@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Andrew James Allen
-created: 2026-11-19T23:06:22.388Z
-modified: 2026-11-19T23:20:46.680Z
-published: 2026-11-19T23:20:46.680Z
+permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Andrew James Allen.md
+created: 2026-07-07T08:12:34.466Z
+modified: 2026-12-29T01:21:01.667Z
+published: 2026-12-29T01:21:01.667Z
 tags:
   - DirectShane
 ---
@@ -28,7 +28,7 @@ Make It or Break It
 [[Malcolm In The Middle]]
 Max Keeble's Big Move
 [[Medium]]
-[[Mom]]
+[[Mom (Sitcom)]]
 [[Monk]]
 Reba
 Recipe for Disaster

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/YouTubers and Streamers/Brittany Broski
-created: 2026-11-19T23:06:23.384Z
+permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/YouTubers and Streamers/Brittany Broski.md
+created: 2026-07-07T08:12:38.041Z
 modified: 2026-12-16T09:30:59.913Z
 published: 2026-12-16T09:30:59.913Z
 tags:
@@ -19,10 +19,8 @@ tags:
 [[Is It Cake]]
 Cartoonified with [[Phineas and Ferb]]
 
-
 # Other
 
 [[Smirnoff]] Ice - https://www.prnewswire.com/news-releases/every-party-needs-an-original-brittany-broski-and-smirnoff-ice-drop-the-holiday-gift-thats-definitely-not-a-ukulele-302936737.html
 
 Cohosted [[TikTok]] New Years Eve 2020 with [[Lil Yachty]] - https://variety.com/2020/music/news/new-years-eve-concerts-virtual-1234876842/
-

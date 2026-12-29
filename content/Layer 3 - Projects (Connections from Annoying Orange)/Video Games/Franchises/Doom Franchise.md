@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Video Games/Franchises/Doom Franchise
-created: 2026-11-19T23:06:22.919Z
+permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Video Games/Franchises/Doom Franchise.md
+created: 2026-07-07T08:12:37.286Z
 modified: 2026-09-05T07:06:22.881Z
 published: 2026-09-05T07:06:22.881Z
 tags:
   - AnnoyingOrange
 ---
-

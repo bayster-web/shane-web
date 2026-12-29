@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Other (Companies and Software)/Sports/NFL Teams/St. Louis Rams
-created: 2026-11-19T23:06:22.949Z
+permalink: /Layer 3 - Projects (Connections from Annoying Orange)/Other (Companies and Software)/Sports/NFL Teams/St. Louis Rams.md
+created: 2026-07-07T08:12:36.944Z
 modified: 2026-09-05T07:06:21.789Z
 published: 2026-09-05T07:06:21.789Z
 tags:
   - AnnoyingOrange
 ---
-

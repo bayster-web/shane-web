@@ -1,16 +1,10 @@
----
-publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Ryland Adams
-created: 2026-12-03T06:18:20.906Z
-modified: 2026-12-03T09:06:51.376Z
-published: 2026-12-03T09:06:51.376Z
----
 [[CSI Franchise]] - CSI (Body Double for [[Justin Bieber]])
 Clevver News
 
 Podcast - The Sip
 
 # Collabs
+
 [[Madelaine Petsch]] - https://www.youtube.com/watch?v=ttAi3PUpPo4&
 
 # Sponsors
@@ -35,7 +29,7 @@ Podcast - The Sip
 [[SeatGeek]] - https://www.youtube.com/watch?v=nDOOyycaRMM
 [[SimpliSafe (Home Security)]] - https://www.youtube.com/watch?v=xQJMyXsFkEU
 [[Skillshare]] - https://www.youtube.com/watch?v=YaY7qRG66J0
-[[Sundays For Dogs (Pet Food)]] - https://www.youtube.com/watch?v=UlxKrRuoIzo 
+[[Sundays For Dogs (Pet Food)]] - https://www.youtube.com/watch?v=UlxKrRuoIzo
 [[Temu]] - https://www.youtube.com/watch?v=5kYVD8fg0Kg
 [[WhatNot (Auction App)]] - https://www.youtube.com/watch?v=pAT-YvcScXw
-[[Whisker (Litter-Robot)]] - https://www.youtube.com/watch?v=e-nZYxF63ug 
+[[Whisker (Litter-Robot)]] - https://www.youtube.com/watch?v=e-nZYxF63ug

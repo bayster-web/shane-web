@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Developers and Other Known People/Shigeru Miyamoto
-created: 2026-11-19T23:06:22.443Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Developers and Other Known People/Shigeru Miyamoto.md
+created: 2026-07-07T08:12:37.903Z
 modified: 2026-11-14T14:10:33.183Z
 published: 2026-11-14T14:10:33.183Z
 tags:
@@ -9,6 +9,7 @@ tags:
 ---
 
 # Game Credits
+
 1080° Snowboarding
 [[Animal Crossing (Franchise)]] - Animal Crossing
 Baseball
@@ -85,6 +86,6 @@ Yoshi's Safari
 Yoshi's Story
 Yume Kōjō: Doki Doki Panic
 
-
 # Other
+
 [[The Tonight Show Starring Jimmy Fallon]]

@@ -1,10 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Projects (Connections from Direct Links)/Music Videos & Artists Worked With/Aly & AJ
-created: 2026-11-19T23:06:22.586Z
+permalink: /Layer 2 - Projects (Connections from Direct Links)/Music Videos & Artists Worked With/Aly & AJ.md
+created: 2026-07-07T08:12:35.489Z
 modified: 2026-09-05T07:06:16.301Z
 published: 2026-09-05T07:06:16.301Z
 tags:
   - ShaneLinks
 ---
-

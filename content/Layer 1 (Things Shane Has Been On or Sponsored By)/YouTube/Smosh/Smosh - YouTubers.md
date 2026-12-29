@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - YouTubers
-created: 2026-11-19T23:06:22.403Z
+permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/YouTube/Smosh/Smosh - YouTubers.md
+created: 2026-07-07T08:12:34.671Z
 modified: 2026-12-27T04:37:27.522Z
 published: 2026-12-27T04:37:27.522Z
 tags:
@@ -59,9 +59,9 @@ Ice Cream Sandwich (Animator)
 James Willems & Elyse Willems (Funhaus)
 [[Jarvis Johnson]] & Jordan Adika
 j aubrey
-[[Jenna Marbles]] 
+[[Jenna Marbles]]
 [[jschlatt]]
-Jujimufu 
+Jujimufu
 [[KallMeKris]]
 [[Katie Marovitch]] ([[Dropout (streaming service)]])
 [[Laina (Overly Attached Girlfriend Meme)]]
@@ -77,7 +77,7 @@ Miles Bonsignore (2nd Try)
 Mina Le (@gremlita)
 [[Mini Ladd]]
 Mythical Kitchen ([[Rhett and Link]])
-Nicole Rafiee 
+Nicole Rafiee
 [[Nihachu]]
 [[Nux Taku]]
 [[PewDiePie]]
@@ -98,9 +98,9 @@ Sabrina Brier
 [[SmallAnt]]
 [[Smosh]]
 Spill Sesh
-[[StarKid Productions (Team StarKid)]] 
+[[StarKid Productions (Team StarKid)]]
 [[SwaggerSouls]]
-[[Sweet Anita]] 
+[[Sweet Anita]]
 Swell Entertainment
 Syd & Olivia (Ex-Writers and Podcasters)
 [[Sykkuno]]
@@ -128,4 +128,5 @@ Yasmine Sahid
 [[Amber Singletary]]
 
 # YouTubers who have been on Smosh / Smoshalike
+
 [[Zac Oyama]] ([[Dropout (streaming service)]])

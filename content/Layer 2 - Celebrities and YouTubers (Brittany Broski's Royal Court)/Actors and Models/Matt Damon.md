@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Matt Damon
-created: 2026-11-19T23:06:22.475Z
+permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Matt Damon.md
+created: 2026-07-19T06:28:41.084Z
 modified: 2026-11-24T18:05:34.038Z
 published: 2026-11-24T18:05:34.038Z
 tags:
@@ -11,6 +11,7 @@ tags:
 The phrase "...which could mean nothing." is about [[Ben Affleck]] and him.
 
 ---
+
 Mystic Pizza
 The Good Mother
 Field of Dreams
@@ -101,7 +102,7 @@ The Accountant 2
 Influenced
 The Rip
 [[The Odyssey (2026)]]
-Animals 
+Animals
 Push, Nevada
 The Leisure Class
 The Runner

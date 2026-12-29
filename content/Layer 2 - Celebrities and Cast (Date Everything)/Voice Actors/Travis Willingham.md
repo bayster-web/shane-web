@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Travis Willingham
-created: 2026-11-19T23:06:22.435Z
+permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Travis Willingham.md
+created: 2026-07-19T00:18:10.910Z
 modified: 2026-11-24T17:52:21.177Z
 published: 2026-11-24T17:52:21.177Z
 tags:
@@ -72,7 +72,7 @@ Ghost Hunt
 Glass Fleet
 [[Grand Theft Auto Franchise]] - Grand Theft Auto V
 [[Guardians of the Galaxy (Cartoon)]]
-Gun Sword 
+Gun Sword
 [[Halo (Franchise)]] - Halo 4, Halo 5: Guardians, Halo Wars
 Hellsing Ultimate
 [[Heroes of the Storm]]
@@ -130,7 +130,7 @@ Mushishi
 [[Naruto]]: Shippuden
 Naruto Shippûden: Dragon Blade Chronicles
 Naruto Shippûden: Kazuna Drive
-Naruto Shippûden: Ultimate Ninja Heroes 3 
+Naruto Shippûden: Ultimate Ninja Heroes 3
 Naruto Shippûden: Ultimate Ninja Impact
 Naruto Shippûden: Ultimate Ninja Storm 2
 Naruto Shippûden: Ultimate Ninja Storm 3

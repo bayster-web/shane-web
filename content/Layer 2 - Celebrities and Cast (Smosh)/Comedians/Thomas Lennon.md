@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Thomas Lennon
-created: 2026-11-19T23:06:22.437Z
-modified: 2026-09-05T07:06:13.753Z
-published: 2026-09-05T07:06:13.753Z
+permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Thomas Lennon.md
+created: 2026-07-07T08:12:34.835Z
+modified: 2026-12-29T01:21:13.599Z
+published: 2026-12-29T01:21:13.599Z
 tags:
   - Smosh
 ---
@@ -88,7 +88,7 @@ Gail Daughtry and the Celebrity Sex Pass
 The State's 43rd Annual All-Star Halloween Special
 Viva Variety
 Hercules (Cartoon)
-[[Friends]]
+[[Friends (Sitcom)]]
 Strangers with Candy
 Jesse
 The Legend of Tarzan
@@ -137,7 +137,7 @@ Dawn of the Croods
 Animals.
 [[Goldie & Bear]]
 [[LEGO]] Star Wars: The Freemaker Adventures
-Bajillion Dollar Propertie$
+Bajillion Dollar Propertie\$
 [[American Dad]]!
 [[Santa Clarita Diet]]
 Lethal Weapon (2016 Show)

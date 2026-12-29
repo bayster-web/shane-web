@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Shanna Malcolm
-created: 2026-11-19T23:06:22.383Z
+permalink: /Layer 1 (Direct Links to Shane)/YouTubers/Shanna Malcolm.md
+created: 2026-07-07T08:12:34.568Z
 modified: 2026-09-05T07:06:12.404Z
 published: 2026-09-05T07:06:12.404Z
 tags:
@@ -10,7 +10,7 @@ tags:
 
 Aussie Girl
 [[Bob Thunder - Internet Assassin]]
-Filthy Preppy Teen$
+Filthy Preppy Teen\$
 [[Glee]]
 Insecure
 Last Call at Murray's
