@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Missi Pyle.md
 created: 2026-07-07T08:12:34.503Z
-modified: 2026-12-29T01:23:19.227Z
-published: 2026-12-29T01:23:19.227Z
+modified: 2026-12-30T11:10:04.106Z
+published: 2026-12-30T11:10:04.106Z
 tags:
   - DirectShane
 ---
@@ -40,7 +40,7 @@ Deported
 Dirty John
 Disjointed
 [[Dodgeball - A True Underdog Story]]
-[[Don't Trust the B in Apartment 23]] --- (Bay Note: you can also connect Mamrie Hart through this show.)
+[[Don't Trust the B in Apartment 23]]
 Doogie Kamealoha, M.D.
 Dragula (2014)
 [[Drunk History]] (US)

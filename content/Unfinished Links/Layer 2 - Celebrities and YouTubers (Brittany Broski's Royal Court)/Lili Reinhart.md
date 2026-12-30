@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Lili Reinhart.md
+created: 2026-12-16T09:22:13.045Z
+modified: 2026-12-30T11:00:26.068Z
+published: 2026-12-30T11:00:26.068Z
+tags:
+  - RoyalCourt
+---
+
 Lilith
 Not Waving but Drowning
 The Kings of Summer
@@ -9,7 +19,7 @@ Galveston
 Hustlers
 [[Charlie's Angels]] (2019)
 Chemical Hearts
-Jennifer Lopez: Halftime
+[[Jennifer Lopez]]: Halftime
 Look Both Ways
 American Sweatshop
 Forbidden Fruits

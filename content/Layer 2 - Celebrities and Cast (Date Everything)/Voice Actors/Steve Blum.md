@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Steve Blum.md
 created: 2026-07-19T00:14:24.401Z
-modified: 2026-11-26T02:49:35.169Z
-published: 2026-11-26T02:49:35.169Z
+modified: 2026-12-30T10:58:06.556Z
+published: 2026-12-30T10:58:06.556Z
 tags:
   - DateEverything
 ---
@@ -190,7 +190,7 @@ Lego Monkie Kid
 Lego The Lord of the Rings
 Lightning Returns: [[Final Fantasy]] XIII
 [[Yakuza & Like A Dragon Franchise]] - Like a Dragon Gaiden: The Man Who Erased His Name, Like a Dragon: Pirate Yakuza in Hawaii
-[[Logic]] (featured in several of his songs)
+[[Logic (Artist)]] (featured in several of his songs)
 Loonatics Unleashed
 [[Looney Tunes]] Cartoons
 [[Lost Judgment]]

@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Layer 3 - Celebrities and YouTubers (Mythical - Last Meals)/Last Meals (Mythical Kitchen).md
+created: 2026-12-06T15:55:04.904Z
+modified: 2026-12-30T10:40:21.132Z
+published: 2026-12-30T10:40:21.132Z
+tags:
+  - LastMeals
+---
+
 [[Good Mythical Morning]] - Mythical Brand/Company
 Host - [[Josh Scherer]]
 

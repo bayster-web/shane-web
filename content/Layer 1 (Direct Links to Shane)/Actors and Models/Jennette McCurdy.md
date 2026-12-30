@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Jennette McCurdy.md
 created: 2026-07-07T08:12:34.492Z
-modified: 2026-09-05T07:06:12.070Z
-published: 2026-09-05T07:06:12.070Z
+modified: 2026-12-30T11:03:28.962Z
+published: 2026-12-30T11:03:28.962Z
 tags:
   - DirectShane
 ---
@@ -27,7 +27,7 @@ Lincoln Heights
 [[Lucas Cruikshank (FRED)]] - FRED: The Movie
 [[Mad TV]]
 [[Malcolm In The Middle]]
-[[Medium]]
+[[Medium (NBC)]]
 Over There
 Pet
 [[Robot Chicken]]

@@ -155,7 +155,7 @@ Nikki Glaser
 Lane Moore
 Jane Marie
 Chris Geere
-Mitchell Davis & Jack Ferry
+[[Mitchell Davis]] & Jack Ferry
 [[Joey Graceffa]] & Daniel Prada
 Lily Marston (Defy Media)
 Barbara Dunkelman ([[Rooster Teeth]])
@@ -262,7 +262,7 @@ D-Trix
 Frankie Grande
 [[Nikki Limo]]
 [[Drew Monson]]
-Connor Franta
+[[Connor Franta]]
 Meg DeAngelis
 FunForLouis (Louis Cole)
 Meghan Tonjes
@@ -271,7 +271,7 @@ Megan Batoon
 Chester See
 Harley Morenstein ([[Epic Meal Time]])
 [[Jenna Marbles]]
-PJ Liguori, Mamrie Hart & Mitchell Davis
+PJ Liguori, [[Mamrie Hart]] & [[Mitchell Davis]]
 [[Troye Sivan]]
 Cody Johns
 Ingrid Nilsen

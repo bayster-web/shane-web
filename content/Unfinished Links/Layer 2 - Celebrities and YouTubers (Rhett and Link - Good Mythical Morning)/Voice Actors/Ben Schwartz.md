@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Rhett and Link - Good Mythical Morning)/Voice Actors/Ben Schwartz.md
 created: 2026-07-07T08:12:38.237Z
-modified: 2026-10-08T03:53:28.530Z
-published: 2026-10-08T03:53:28.530Z
+modified: 2026-12-30T11:04:58.499Z
+published: 2026-12-30T11:04:58.499Z
 tags:
   - GMM
 ---
@@ -37,8 +37,8 @@ Monster Challenge
 Night School
 [[LEGO]] - [[The Lego Movie]] 2: The Second Part
 Standing Up, Falling Down
-Sonic the Hedgehog, Sonic the Hedgehog 2, A Very Sonic Christmas, Sonic the Hedgehog 3, Sonic the Hedgehog 4
-Music (Sia Autism Movie)
+[[Sonic the Hedgehog]], [[Sonic the Hedgehog]] 2, A Very Sonic Christmas, [[Sonic the Hedgehog]] 3, [[Sonic the Hedgehog]] 4
+Music ([[Sia]] Autism Movie)
 Flora & Ulysses
 Rumble
 Sonic Drone Home
@@ -58,7 +58,7 @@ Accidentally on Purpose
 Happiness Isn't Everything
 [[The Sarah Silverman Program]]
 Undercovers
-Parks and Recreation
+[[Parks and Recreation]]
 [[Funny or Die]] Presents
 Mad
 [[Tron Franchise]] - Tron: Uprising
@@ -98,12 +98,12 @@ M.O.D.O.K.
 Staged
 Fairfax
 The Afterparty
-The Boys Presents: Diabolical
+[[The Boys]] Presents: Diabolical
 [[Central Park]]
 [[Star Wars Franchise]] - Star Wars: The Bad Batch
 Die Hart
 [[The Muppets]] Mayhem
-Invincible
+[[Invincible]]
 Knuckles
 [[Baby Shark's Big Show]]!
 [[Chibiverse]]

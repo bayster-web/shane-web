@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Michael Clarke Duncan.md
 created: 2026-07-07T08:12:34.710Z
-modified: 2026-11-19T23:13:33.921Z
-published: 2026-11-19T23:13:33.921Z
+modified: 2026-12-30T11:01:59.984Z
+published: 2026-12-30T11:01:59.984Z
 tags:
   - AnnoyingOrange
 ---
@@ -17,7 +17,7 @@ A Resurrection
 Arliss
 Armageddon
 Back in Business
-[[Bones]]
+[[Bones (FOX Show)]]
 Breakfast of Champions
 Brother Bear
 Brother Bear

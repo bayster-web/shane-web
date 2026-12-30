@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Bruno Amato.md
 created: 2026-07-07T08:12:34.472Z
-modified: 2026-12-29T01:22:28.710Z
-published: 2026-12-29T01:22:28.710Z
+modified: 2026-12-30T11:01:59.944Z
+published: 2026-12-30T11:01:59.944Z
 tags:
   - DirectShane
 ---
@@ -22,7 +22,7 @@ Animal Kingdom
 Baby Daddy
 [[Big Time Rush]]
 Blunt Talk
-[[Bones]]
+[[Bones (FOX Show)]]
 Break Even
 [[Brooklyn Nine-Nine]]
 Carol's Second Act
@@ -82,7 +82,7 @@ Pizza with Bullets
 Raising the Bar
 Raisin' Junior
 [[Raven's Home]]
-[[Revenge]]
+[[Revenge (American Drama)]]
 Rodney
 [[Rules of Engagement]]
 [[Sam & Cat]]

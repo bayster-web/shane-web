@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Tony Hale.md
 created: 2026-07-07T08:12:34.726Z
-modified: 2026-10-08T03:56:26.839Z
-published: 2026-10-08T03:56:26.839Z
+modified: 2026-12-30T11:03:29.024Z
+published: 2026-12-30T11:03:29.024Z
 tags:
   - AnnoyingOrange
 ---
@@ -73,7 +73,7 @@ Last Call
 Legacy
 [[LEGO]] Star Wars Terrifying Tales
 [[Love, Simon]]
-[[Medium]]
+[[Medium (NBC)]]
 Megamind Rules!
 Megamind vs. the Doom Syndicate
 Mickey and the Roadster Racers

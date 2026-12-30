@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Wendi McLendon-Covey.md
 created: 2026-07-07T08:12:34.822Z
-modified: 2026-09-05T07:06:13.698Z
-published: 2026-09-05T07:06:13.698Z
+modified: 2026-12-30T11:02:54.437Z
+published: 2026-12-30T11:02:54.437Z
 tags:
   - Smosh
 ---
@@ -56,7 +56,7 @@ Sick Girl
 [[Big City Greens]] the Movie: Spacecation
 [[Reno 911!]]
 Lovespring International
-[[Greek]]
+[[Greek (ABC Family Show)]]
 [[The Office (US)]]
 [[Kath & Kim (US)]]
 10 Things I Hate About You

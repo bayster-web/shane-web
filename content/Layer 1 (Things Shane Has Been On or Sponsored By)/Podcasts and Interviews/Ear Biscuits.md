@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/Ear Biscuits.md
 created: 2026-06-27T21:01:21.064Z
-modified: 2026-12-16T17:51:10.812Z
-published: 2026-12-16T17:51:10.812Z
+modified: 2026-12-30T11:09:59.078Z
+published: 2026-12-30T11:09:59.078Z
 tags:
   - ShaneOn
 ---
@@ -13,9 +13,9 @@ tags:
 Adande Thorne
 Alexis Ohanian
 Anna Akana
-Anthony Padilla & Ian Hecox
+[[Anthony Padilla]] & [[Ian Hecox]]
 Barry Taylor & Ben Ebbrell
-Bart Baker
+[[Bart Baker]]
 Becca Canote & Ellie McElvain
 Brittani Louise Taylor
 Charles Trippy
@@ -27,14 +27,14 @@ Colin J. Morris & Micah Gordon
 Dane Boedigheimer
 Dave DeAndrea
 Derek Muller
-DeStorm Power
+[[DeStorm Power]]
 Devin Graham
 Dodger
 Dr. Emily Lindsey
 Elle and Blair Fowler
-Felicia Day
+[[Felicia Day]]
 [[Flula Borg]]
-Freddie Wong
+[[Freddie Wong]]
 George Watsky
 [[GloZell Green]]
 [[Grace Helbig]]
@@ -45,7 +45,7 @@ Harley Morenstein
 Iman Crosson
 Ingrid Nilsen
 Jason Markk
-Jenna Marbles
+[[Jenna Marbles]]
 Joe Bereta
 Joe Penna
 [[John Green]]
@@ -54,36 +54,36 @@ Josh Sundquist
 Julian Smith
 Kassem G
 Kevin Kostelnik
-King Bach
+[[King Bach]]
 Kingsley
 Laci Green
 Lee Newton
 [[Lilly Singh]]
-Lindsey Stirling
+[[Lindsey Stirling]]
 Lizzie Bassett
 Lizzie Bassett & Ellie McElvain
 Lizzie Bassett & Saagar Shaikh
 Lloyd Ahlquist
 Louis Cole
-Mamrie Hart
-Markiplier
+[[Mamrie Hart]]
+[[Markiplier]]
 Matthew Dwyer
-Matthew Santoro
-Mayim Bialik
+[[Matthew Santoro]]
+[[Mayim Bialik]]
 Michael Gallagher
 Michael Stevens
 Mike Criscimagna & Alex Punch
-Mitchell Davis
+[[Mitchell Davis]]
 Natalie Tran
 Olan Rogers
 Olga Kay
 Peter Shukoff
 [[PewDiePie]]
 [[Philip DeFranco]]
-Pomplamoose
+[[Pomplamoose]]
 [[Rainn Wilson]]
 Roi Fabito & Alex Burriss
-Sam Gorski & Niko Pueringer
+[[Sam Gorski]] & [[Niko Pueringer]]
 [[Shane Dawson]]
 Shay Carl
 Steve Kardynal

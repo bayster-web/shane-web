@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Movies/Movie 43.md
 created: 2026-07-07T08:12:35.392Z
-modified: 2026-10-29T21:34:30.971Z
-published: 2026-10-29T21:34:30.971Z
+modified: 2026-12-30T11:06:54.159Z
+published: 2026-12-30T11:06:54.159Z
 tags: []
 ---
 
@@ -78,7 +78,7 @@ Mandy Kowalski
 Marc Ambrose
 Maria Arcé
 Mark L. Young 
-Matt Walsh
+[[Matt Walsh]]
 Michelle Gunn
 Mike Meldman 
 [[Naomi Watts]]

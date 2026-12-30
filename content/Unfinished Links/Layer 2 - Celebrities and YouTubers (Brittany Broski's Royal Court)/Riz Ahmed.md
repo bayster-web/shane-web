@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Riz Ahmed.md
+created: 2026-12-16T09:22:09.523Z
+modified: 2026-12-30T10:37:07.572Z
+published: 2026-12-30T10:37:07.572Z
+tags:
+  - RoyalCourt
+---
+
 The Road to Guantánamo
 Shifty
 Baghdad Express

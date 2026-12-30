@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Common Sponsors and YouTubers Connected/Sponsors/WhatNot (Auction App).md
+created: 2026-12-03T06:29:26.111Z
+modified: 2026-12-30T10:39:43.959Z
+published: 2026-12-30T10:39:43.959Z
+tags:
+  - YoutubersAndSponsors
+---
+
 # YouTubers Sponsored
 
 [[WillNE]]

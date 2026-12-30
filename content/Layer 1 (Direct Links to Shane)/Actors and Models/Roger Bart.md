@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Roger Bart.md
 created: 2026-07-07T08:12:34.507Z
-modified: 2026-11-19T23:22:46.044Z
-published: 2026-11-19T23:22:46.044Z
+modified: 2026-12-30T11:03:28.975Z
+published: 2026-12-30T11:03:28.975Z
 tags:
   - DirectShane
 ---
@@ -32,12 +32,12 @@ Last Vegan
 Law Abiding Citizen
 [[Law and Order Franchise]] - Law and Order
 [[Law and Order Franchise]] - Law and Order: SVU
-[[Medium]]
+[[Medium (NBC)]]
 [[Modern Family]]
 Out of Practice
 [[Perception]]
 [[Quantico]]
-[[Revenge]]
+[[Revenge (American Drama)]]
 [[Scream Queens]]
 [[The Blacklist]]
 [[The Frogs (Broadway)]]

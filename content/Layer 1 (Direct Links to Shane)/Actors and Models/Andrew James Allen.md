@@ -2,15 +2,15 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Andrew James Allen.md
 created: 2026-07-07T08:12:34.466Z
-modified: 2026-12-29T01:21:01.667Z
-published: 2026-12-29T01:21:01.667Z
+modified: 2026-12-30T11:03:28.946Z
+published: 2026-12-30T11:03:28.946Z
 tags:
   - DirectShane
 ---
 
 [[7th Heaven]]
 Bad Behaviour
-[[Bones]]
+[[Bones (FOX Show)]]
 [[Charmed]]
 Chose to Home
 [[Cold Case]]
@@ -27,7 +27,7 @@ Johnny Kapahala: Back on Bonard
 Make It or Break It
 [[Malcolm In The Middle]]
 Max Keeble's Big Move
-[[Medium]]
+[[Medium (NBC)]]
 [[Mom (Sitcom)]]
 [[Monk]]
 Reba

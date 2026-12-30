@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and Cast (Smosh)/Smosh Cast/Shayne Topp.md
 created: 2026-07-07T08:12:37.990Z
-modified: 2026-12-03T02:00:44.484Z
-published: 2026-12-03T02:00:44.484Z
+modified: 2026-12-30T11:09:29.207Z
+published: 2026-12-30T11:09:29.207Z
 tags:
   - Smosh
 ---
@@ -13,7 +13,7 @@ Howdy, Neighbor!
 [[The Goldbergs]]
 Terrordactyl: Extinction USA
 Schooled
-Sugar Pine 7
+[[Sugar Pine 7]]
 No, That's Okay. I'm Good.
 Ghostmates
 Astrid Clover

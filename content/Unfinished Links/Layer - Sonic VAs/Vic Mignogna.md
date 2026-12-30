@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Sonic VAs/Vic Mignogna.md
+created: 2026-11-19T22:50:59.495Z
+modified: 2026-12-30T10:46:59.866Z
+published: 2026-12-30T10:46:59.866Z
+tags:
+  - SonicVAs
+---
+
 7 Days to Die
 009-1
 Accel World

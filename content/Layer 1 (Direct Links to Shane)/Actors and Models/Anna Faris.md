@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Direct Links to Shane)/Actors and Models/Anna Faris.md
 created: 2026-07-07T08:12:34.470Z
-modified: 2026-12-29T01:21:13.522Z
-published: 2026-12-29T01:21:13.522Z
+modified: 2026-12-30T11:08:36.640Z
+published: 2026-12-30T11:08:36.640Z
 tags:
   - DirectShane
 ---
@@ -45,7 +45,7 @@ The Dictator
 The Estate
 The Hot Chick
 The House Bunny
-The Joel McHale Show
+The [[Joel McHale]] Show
 The Peepkins
 [[The Simpsons]]
 [[Toy Story Franchise]] - Toy Story 5

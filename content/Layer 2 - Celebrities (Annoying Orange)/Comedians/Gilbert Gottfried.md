@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Gilbert Gottfried.md
 created: 2026-07-07T08:12:34.731Z
-modified: 2026-12-11T18:33:20.041Z
-published: 2026-12-11T18:33:20.041Z
+modified: 2026-12-30T11:08:07.510Z
+published: 2026-12-30T11:08:07.510Z
 tags:
   - AnnoyingOrange
 ---
@@ -47,7 +47,7 @@ Celebrity Paranormal Project
 [[Celebrity Wife Swap]]
 Clerks: The Animated Series
 [[Clueless]] (TV Show)
-[[Comedy Central Roast]]: Bob Saget
+[[Comedy Central Roast]]: [[Bob Saget]]
 [[Comedy Central Roast]]: David Hasselhoff
 [[Comedy Central Roast]]: Donald Trump
 [[Comedy Central Roast]]: Joan Rivers

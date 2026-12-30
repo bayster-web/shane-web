@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Nicholas Hoult.md
 created: 2026-07-07T08:12:38.197Z
-modified: 2026-10-24T16:59:17.055Z
-published: 2026-10-24T16:59:17.055Z
+modified: 2026-12-30T10:57:44.650Z
+published: 2026-12-30T10:57:44.650Z
 tags:
   - RoyalCourt
 ---
@@ -20,7 +20,7 @@ Crossing Swords
 Cry to Heaven
 Dark Places
 [[Deadpool]] 2
-[[Doctors (UK Soap) 1]]
+[[Doctors (UK Soap)]]
 Equals
 [[Fable (Series)]] - Fable III
 [[Holby City]]
@@ -48,7 +48,7 @@ Sand Castle
 [[Skins (UK)]]
 [[Superman (Franchise)]] - Superman (2025), Man of Tomorrow (2027)
 The Banker
-[[The Bill]]
+[[The Bill (UK Crime Show)]]
 The Current War
 The Favourite
 [[Garfield Franchise]] - The Garfield Movie

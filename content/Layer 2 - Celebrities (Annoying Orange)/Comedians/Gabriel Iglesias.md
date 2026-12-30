@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Comedians/Gabriel Iglesias.md
 created: 2026-07-07T08:12:34.729Z
-modified: 2026-09-05T07:06:12.828Z
-published: 2026-09-05T07:06:12.828Z
+modified: 2026-12-30T11:04:07.239Z
+published: 2026-12-30T11:04:07.239Z
 tags:
   - AnnoyingOrange
 ---
@@ -22,7 +22,7 @@ Norm of the North
 El Americano: The Movie
 [[Smurfs Franchise]] - Smurfs: The Lost Village
 [[The Nut Job]] 2: Nutty by Nature
-[[Coco]]
+[[Coco (Disney, 2017)]]
 The Star
 Ferdinand
 Show Dogs

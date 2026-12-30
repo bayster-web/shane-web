@@ -2,10 +2,11 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/MrBeast.md
 created: 2026-07-07T08:12:35.873Z
-modified: 2026-12-28T09:28:10.094Z
-published: 2026-12-28T09:28:10.094Z
+modified: 2026-12-30T10:41:50.328Z
+published: 2026-12-30T10:41:50.328Z
 tags:
   - ShaneLinks
+  - MrBeast
 ---
 
 [[Survivor (US)]]

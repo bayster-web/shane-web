@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Drag Queens and Adjacent/Bob the Drag Queen.md
 created: 2026-07-07T08:12:37.912Z
-modified: 2026-12-29T01:30:47.075Z
-published: 2026-12-29T01:30:47.075Z
+modified: 2026-12-30T11:05:11.764Z
+published: 2026-12-30T11:05:11.764Z
 tags:
   - Smosh
 ---
@@ -149,7 +149,7 @@ Celeb vs Superfan
 Gooplah
 Small Doses with Amanda Seales
 Wanna Be On Top? with Shea Couleé
-Queery with Cameron Esposito
+Queery with [[Cameron Esposito]]
 Fake the Nation
 Exposed: Dragged Out
 Hardcore SobrieTEA

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Comedians/Howie Mandel.md
 created: 2026-07-07T08:12:34.829Z
-modified: 2026-12-10T04:48:59.226Z
-published: 2026-12-10T04:48:59.226Z
+modified: 2026-12-30T11:03:29.060Z
+published: 2026-12-30T11:03:29.060Z
 tags:
   - Smosh
 ---
@@ -87,7 +87,7 @@ Hidden Howie: The Private Life of a Public Nuisance
 Studio 60 on the Sunset Strip
 The Great American Christmas
 The Great Polar Bear Adventure
-[[Medium]]
+[[Medium (NBC)]]
 [[WWE]] Raw
 [[Deal or No Deal (Canada)]]
 The Bronx Bunny Show

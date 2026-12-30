@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Rhett and Link - Good Mythical Morning)/Comedians/Rob Riggle.md
 created: 2026-07-07T08:12:38.353Z
-modified: 2026-12-16T17:48:06.508Z
-published: 2026-12-16T17:48:06.508Z
+modified: 2026-12-30T11:02:34.061Z
+published: 2026-12-30T11:02:34.061Z
 tags:
   - GMM
 ---
@@ -27,7 +27,7 @@ High Road
 Larry Crowne
 Prep & Landing: Naughty vs. Nice
 Big Miracle
-The Lorax
+[[The Lorax]]
 21 Jump Street
 [[Hotel Transylvania]]
 Nature Calls
@@ -38,7 +38,7 @@ Let's Be Cops
 [[Dumb and Dumber]] To
 Absolutely Anything
 [[Dead Rising (Franchise)]] - Dead Rising: Watchtower
-Hotel Transylvania 2
+[[Hotel Transylvania]] 2
 Hell and Back
 My Big Fat Greek Wedding 2
 Opening Night
@@ -112,7 +112,7 @@ Teachers
 [[Comedy Central Roast]] of Rob Lowe
 Albert
 [[Lip Sync Battle]]
-Son of Zorn
+[[Son of Zorn]]
 [[The Simpsons]]
 [[Angie Tribeca]]
 [[Bob's Burgers]]
@@ -122,13 +122,13 @@ Fancy Nancy
 Rob Riggle's Ski Master Academy
 Schooled
 [[Brooklyn Nine-Nine]]
-Big Mouth
-Archibald's Next Big Thing
+[[Big Mouth]]
+[[Archibald's Next Big Thing]]
 Rob Riggle: Global Investigator
 [[Holey Moley (US)]]
 Hoops
 [[Bless the Harts]]
-The Unicorn
+[[The Unicorn]]
 [[Holey Moley (Australia)]]
 [[Celebrity Wheel of Fortune]]
 [[Big City Greens]]

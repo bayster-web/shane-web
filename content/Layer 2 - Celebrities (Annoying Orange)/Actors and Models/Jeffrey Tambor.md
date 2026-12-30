@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Jeffrey Tambor.md
 created: 2026-07-07T08:12:34.695Z
-modified: 2026-11-19T23:17:18.044Z
-published: 2026-11-19T23:17:18.044Z
+modified: 2026-12-30T11:03:29.009Z
+published: 2026-12-30T11:03:29.009Z
 tags:
   - AnnoyingOrange
 ---
@@ -89,7 +89,7 @@ Magic Camp
 Malibu's Most Wanted
 MASH (War Doctors Show)
 Max Headroom
-[[Medium]]
+[[Medium (NBC)]]
 Meeting Spencer
 Meet Joe Black
 [[Monsters vs. Aliens]]

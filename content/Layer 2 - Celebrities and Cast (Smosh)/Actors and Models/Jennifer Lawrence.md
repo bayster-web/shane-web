@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Actors and Models/Jennifer Lawrence.md
 created: 2026-07-07T08:12:34.809Z
-modified: 2026-09-05T07:06:13.688Z
-published: 2026-09-05T07:06:13.688Z
+modified: 2026-12-30T11:03:29.053Z
+published: 2026-12-30T11:03:29.053Z
 tags:
   - Smosh
 ---
@@ -36,7 +36,7 @@ Zurawski v Texas
 [[Parachute]] Music Video (The Mess I Made)
 [[Monk]]
 [[Cold Case]]
-[[Medium]]
+[[Medium (NBC)]]
 The Bill Engvall Show
 [[Saturday Night Live]]
 [[Jimmy Kimmel Live]]

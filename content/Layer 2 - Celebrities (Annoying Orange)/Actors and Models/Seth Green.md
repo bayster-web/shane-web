@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Seth Green.md
 created: 2026-07-07T08:12:34.721Z
-modified: 2026-12-29T01:23:19.282Z
-published: 2026-12-29T01:23:19.282Z
+modified: 2026-12-30T10:58:30.004Z
+published: 2026-12-30T10:58:30.004Z
 tags:
   - AnnoyingOrange
 ---
@@ -34,7 +34,7 @@ Boys Life 2
 [[Broad City]]
 Buddy Thunderstruck
 [[Buffy the Vampire Slayer]]
-Buffy the Vampire Slayer (Movie)
+[[Buffy the Vampire Slayer]] (Movie)
 [[Call of Duty Franchise]] - Call of Duty: Infinite Warfare
 Camp WWE
 Can't Buy Me Love
@@ -177,7 +177,7 @@ The Story of Luke
 The Trumpet of the Swan
 The TV Set
 [[The Venture Bros]]
-The Wonder Years
+[[The Wonder Years]]
 [[The X-Files]]
 Ticks
 Titan Maximum
@@ -189,7 +189,7 @@ Warren The Ape
 [[Watch Dogs (Franchise)]] - Watch Dogs
 Weird Science (TV Show)
 Weird: The Al Yankovic Story
-Whatever Happened to Robot Jones
+[[Whatever Happened to Robot Jones]]
 [[What If (Show)]]
 White Man's Burden
 [[Will & Grace]]

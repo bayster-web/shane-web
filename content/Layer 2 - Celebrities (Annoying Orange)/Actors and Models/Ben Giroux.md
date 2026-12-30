@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Ben Giroux.md
 created: 2026-07-07T08:12:34.683Z
-modified: 2026-09-19T14:49:20.142Z
-published: 2026-09-19T14:49:20.142Z
+modified: 2026-12-30T11:01:59.966Z
+published: 2026-12-30T11:01:59.966Z
 tags:
   - AnnoyingOrange
 ---
@@ -17,7 +17,7 @@ Bromates
 [[Psych]]
 Toradora!
 [[House MD]]
-[[Bones]]
+[[Bones (FOX Show)]]
 Pair of Kings
 The Fresh Beat Band
 [[Annoying Orange (TV Show or YouTube Series)]]

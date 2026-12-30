@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Brittany Broski's Royal Court.md
 created: 2026-07-03T22:31:13.012Z
-modified: 2026-12-29T01:15:29.325Z
-published: 2026-12-29T01:15:29.325Z
+modified: 2026-12-30T11:01:25.056Z
+published: 2026-12-30T11:01:25.056Z
 tags:
   - ShaneLinks
   - RoyalCourt
@@ -62,7 +62,7 @@ Hosted by [[Brittany Broski]]
 [[Paul Mescal]]
 [[Da'Vine Joy Randolph]]
 [[Jessie Buckley]]
-\[\[Rachel Sennott
+[[Rachel Sennott]]
 [[Myha'la]]
 [[Marcello Hernández]]
 [[Dylan O'Brien]]

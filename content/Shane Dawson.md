@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-07-07T08:12:38.423Z
-modified: 2026-12-29T01:30:44.610Z
-published: 2026-12-29T01:30:44.610Z
+modified: 2026-12-30T11:14:24.890Z
+published: 2026-12-30T11:14:24.890Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
@@ -13,7 +13,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Alaska (Alaska Thunderfuck)]] (via Shane and Friends podcast)
 - [[Andrew James Allen]] (via [[Smiley]])
 - [[Andy Milonakis]] (via Shane and Friends podcast)
-- [[Anna Faris]] (via her podcast, Anna Faris is Unqualified)
+- [[Anna Faris]] (via her podcast, [[Anna Faris]] is Unqualified)
 - [[Blaire White]] (via Shane and Friends podcast, and youtube collabs - https://www.youtube.com/watch?v=sAv0DSfmEUA)
 - [[Bobby Lee]] (via Shane and Friends podcast)
 - [[Bo Burnham]] (via Shane and Friends podcast)
@@ -74,7 +74,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Ross Matthews]] (via Shane and Friends podcast)
 - [[Ryan Radis]] (via Not Cool, and short film I Hate Myselfie 2)
 - [[Scott Chernoff]] (via Shane Dawson TV videos, "Santa's Dead: A Love Story", and "HOT TEENS GONE WILD ON DEGRASSI!")
-- [[Shanna Malcolm]] (via so many of his videos, Smiley, and being ex-friends with him)
+- [[Shanna Malcolm]] (via so many of his videos, [[Smiley]], and being ex-friends with him)
 - [[Steve-O]] (via Shane and Friends podcast, as well as Shane being on the [[Steve-O's Wild Ride!]] Podcast)
 - [[Tana Mongeau]] (via collabs and Shane and Friends podcast.) _**(And also the fact he made her piss on him on camera.)**_
 - [[Tara Reid]] (via Shane and Friends podcast)
@@ -87,7 +87,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Wendy McColm]] (via [[internet Famous]])
 - [[Willam Belli]] (via Shane and Friends podcast and collabs.)
 - [[Wilmer Valderrama]] (Interviewed by Shanaynay on Shane's channel)
-- [[Zachary Quinto]] (via The Chair (documentary series, that filmed the making of his movie Not Cool, _which Zachary Quinto had his name removed off of._))
+- [[Zachary Quinto]] (via The Chair (documentary series, that filmed the making of his movie Not Cool, _which [[Zachary Quinto]] had his name removed off of._))
 - [[Sandra Lee (Dr. Pimple Popper)]] (via Shane and Friends Podcast)
 - [[The Fine Brothers]] (via several sketches together, HeyItsMillie and YouTubers React)
 - [[Madelaine Petsch]] -  (via this video with Shane and Ryland, on Ryland's channel) - https://www.youtube.com/watch?v=ttAi3PUpPo4&
@@ -96,7 +96,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 
 - Alison Rosen is Your New Best Friend (Podcast, by ex-host of [[The Adam Carolla Show (now Podcast)]] podcast)
 - Animeme Rap Battles
-- **Anna Faris is Unqualified (podcast)**
+- **[[Anna Faris]] is Unqualified (podcast)**
 - **[[Annoying Orange (TV Show or YouTube Series)]]**
 - [[Bob Thunder - Internet Assassin]]
 - [[Ear Biscuits]] ([[Rhett and Link]] podcast)
@@ -105,7 +105,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - **[[H3H3 Podcast]]**
 - [[Hey Qween!]] - https://www.dailymotion.com/video/x6s4t8m / https://www.youtube.com/watch?v=XXOV40xg9eY
 - Jenna and Julien (podcast)
-- [[Larry King]] (via Larry King interviewing Shane Dawson)
+- [[Larry King]] (via [[Larry King]] interviewing Shane Dawson)
 - [[LEGO]] Batman & Spider-Man Movie 2 (forrestfire101)
 - Mom's Basement (Faze Banks & Keemstar podcast)
 - My Drunk Kitchen ([[Hannah Hart]] webseries)
@@ -115,8 +115,8 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Rob Has A Podcast]] (twice)
 - **[[Smiley]]**
 - [[The Grace Helbig Show]] (E! TV Show)
-- You Deserve A Drink (Mamrie Hart webseries)
-- Your Grammar Sucks (Jacksfilms webseries)
+- You Deserve A Drink ([[Mamrie Hart]] webseries)
+- Your Grammar Sucks ([[Jacksfilms]] webseries)
 - YouTubers React (React series in general)
 - [[Hot Topic]] - Used to Sell his shirts.
 - [[Taco Bell]] Commercial (https://www.youtube.com/watch?v=8OKMdLZDocQ)
@@ -137,8 +137,8 @@ Spottable in the audience at a taping of [[Big Brother (US)]] Season 15, Episode
 [[Babbel]] (via The Shane Dawson Podcast)
 [[BarkBox]] (via Shane Dawson video (We Got Another Dog!))
 [[Best Fiends]] (app) - (via Shane Dawson video (Boyfriend Punk Edits In Real Life))
-[[BetterHelp]] (via Shane Dawson video (The Dark Side of Jake Paul))
-[[Buffy (Mattress)]] (via Shane Dawson video (The New World of Jeffree Star))
+[[BetterHelp]] (via Shane Dawson video (The Dark Side of [[Jake Paul]]))
+[[Buffy (Mattress)]] (via Shane Dawson video (The New World of [[Jeffree Star]]))
 [[CookUnity]] (via The Shane Dawson Podcast)
 [[Displate]] (via The Shane Dawson Podcast)
 [[Dollar Shave Club]] (via Shane Dawson video (Buying My Hater A Car!))
@@ -153,9 +153,9 @@ Spottable in the audience at a taping of [[Big Brother (US)]] Season 15, Episode
 [[PDS Debt]] (via The Shane Dawson Podcast)
 [[PrizePicks]] (via The Shane Dawson Podcast)
 [[Quidd]] (via Shane Dawson video (\$1000 Mystery Box)) - Defunct Sponsor
-[[QwikMatch]] (via Shane Dawson video (The Secret Life of Jeffree Star)) - Defunct Sponsor
+[[QwikMatch]] (via Shane Dawson video (The Secret Life of [[Jeffree Star]])) - Defunct Sponsor
 [[Raycons]] (via The Shane Dawson Podcast)
-[[Ridge Wallet]] (via Shane Dawson video (The End of Jeffree Star and Shane Dawson))
+[[Ridge Wallet]] (via Shane Dawson video (The End of [[Jeffree Star]] and Shane Dawson))
 [[Rocket Money]] (via The Shane Dawson Podcast)
 [[SeatGeek]] (via both of his podcasts)
 [[Squarespace]] (via both of his podcasts)

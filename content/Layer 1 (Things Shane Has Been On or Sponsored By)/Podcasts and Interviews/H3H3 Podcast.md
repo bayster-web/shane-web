@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 1 (Things Shane Has Been On or Sponsored By)/Podcasts and Interviews/H3H3 Podcast.md
 created: 2026-06-27T21:10:45.369Z
-modified: 2026-12-29T01:25:42.763Z
-published: 2026-12-29T01:25:42.763Z
+modified: 2026-12-30T11:10:33.462Z
+published: 2026-12-30T11:10:33.462Z
 tags:
   - ShaneOn
 ---
@@ -16,7 +16,7 @@ Bella Poarch
 Bill Burr
 Bill Wurtz
 [[Bobby Lee]]
-Bob Saget
+[[Bob Saget]]
 [[Bo Burnham]]
 Boogie2988
 Brendan Greene
@@ -49,7 +49,7 @@ Julien Solomita
 Justin Roiland
 Keemstar
 Kyle Gass ([[Tenacious D]])
-Logic
+[[Logic (Artist)]]
 Markiplier
 Martin Shkreli
 MKBHD (Marques Brownlee)
@@ -70,7 +70,7 @@ Tim Heidecker
 [[Tom Segura]]
 totalBiscuit
 VideoGameDunkey
-Vsauce
+[[Vsauce]]
 Whitney Cummings
 Yung Gravy
 

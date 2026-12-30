@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Actors and Models/Neil Newbon.md
 created: 2026-07-19T00:18:29.508Z
-modified: 2026-10-24T16:53:41.530Z
-published: 2026-10-24T16:53:41.530Z
+modified: 2026-12-30T10:57:44.636Z
+published: 2026-12-30T10:57:44.636Z
 tags:
   - DateEverything
 ---
@@ -21,7 +21,7 @@ Dalziel and Pascoe
 Dead Take
 Deliver Us Mars
 [[Detroit Become Human]] - Detroit: Become Human
-[[Layer 3 - Projects (Date Everything)/Soap Operas/Doctors (UK Soap)]]
+[[Doctors (UK Soap)]]
 Dream Team
 Elite Dangerous
 Extinction
@@ -50,7 +50,7 @@ Spacelords
 Stranded
 Strange Brigade
 The Afternoon Play
-[[The Bill]]
+[[The Bill (UK Crime Show)]]
 The Discovery of Heaven
 The Last Drop
 The Secret World

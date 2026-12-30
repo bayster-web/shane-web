@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/John DiMaggio.md
 created: 2026-07-07T08:12:34.779Z
-modified: 2026-11-24T18:10:42.479Z
-published: 2026-11-24T18:10:42.479Z
+modified: 2026-12-30T11:02:00.002Z
+published: 2026-12-30T11:02:00.002Z
 tags:
   - AnnoyingOrange
 ---
@@ -47,7 +47,7 @@ Ben 10 Versus the Universe: The Movie
 Best Medicine
 [[Better Call Saul]]
 [[Bolt (2008)]]
-[[Bones]]
+[[Bones (FOX Show)]]
 [[Breadwinners]]
 [[Brickleberry]]
 Cartoon Network Universe: FusionFall

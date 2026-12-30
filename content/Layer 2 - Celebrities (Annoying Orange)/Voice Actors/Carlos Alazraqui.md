@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Carlos Alazraqui.md
 created: 2026-07-07T08:12:34.768Z
-modified: 2026-12-12T04:11:21.437Z
-published: 2026-12-12T04:11:21.437Z
+modified: 2026-12-30T11:01:59.997Z
+published: 2026-12-30T11:01:59.997Z
 tags:
   - AnnoyingOrange
 ---
@@ -38,7 +38,7 @@ Beware the Batman
 Big Time in Hollywood, FL
 [[Big Time Rush]]
 Black Dynamite
-[[Bones]]
+[[Bones (FOX Show)]]
 [[Bordertown]]
 [[Brickleberry]]
 Bruno the Kid

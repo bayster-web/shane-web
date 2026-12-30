@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Sonic VAs/Kirk Thornton.md
+created: 2026-11-24T17:55:47.804Z
+modified: 2026-12-30T10:46:59.774Z
+published: 2026-12-30T10:46:59.774Z
+tags:
+  - SonicVAs
+---
+
 [[Afro Samurai]]
 Akane-banashi
 [[Akira]]

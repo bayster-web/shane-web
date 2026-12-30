@@ -1,3 +1,13 @@
+---
+publish: true
+permalink: /Unfinished Links/Layer - Sonic VAs/Colleen O'Shaughnessey.md
+created: 2026-11-24T17:56:05.120Z
+modified: 2026-12-30T10:46:59.768Z
+published: 2026-12-30T10:46:59.768Z
+tags:
+  - SonicVAs
+---
+
 Adventures in Voice Acting
 [[Alpha Protocol]]
 Axel: The Biggest Little Hero (2013)

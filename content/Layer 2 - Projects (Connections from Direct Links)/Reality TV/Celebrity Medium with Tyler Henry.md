@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Reality TV/Celebrity Medium with Tyler Henry.md
 created: 2026-07-07T08:12:35.621Z
-modified: 2026-12-18T21:41:55.188Z
-published: 2026-12-18T21:41:55.188Z
+modified: 2026-12-30T11:03:46.120Z
+published: 2026-12-30T11:03:46.120Z
 tags: []
 ---
 
@@ -81,20 +81,20 @@ Jen Harley
 Jenna Dewan
 Jennifer Esposito
 Jenni 'Jwoww' Farley
-Jesse Tyler Ferguson
+[[Jesse Tyler Ferguson]]
 Jillian Rose Reed
 Jill Zarin
-Jim Parsons
+[[Jim Parsons]]
 JoAnna Garcia Swisher
 Joanna Krupa
-Jodie Sweetin
+[[Jodie Sweetin]]
 Joey Lawrence
 Johnny Weir
 Julie Chrisley
 Kacey Musgraves
 [[Karamo Brown]]
 Katy Mixon Greer
-Kendall Jenner
+[[Kendall Jenner]]
 Kendra Wilkinson
 Kenya Moore
 Khloé Kardashian
@@ -121,9 +121,9 @@ Luann de Lesseps
 Lucy Hale
 Macklemore
 Maddie Ziegler
-Madison Beer
+[[Madison Beer]]
 [[Margaret Cho]]
-Maria Menounos
+[[Maria Menounos]]
 Marlee Matlin
 Matthew Lawrence
 [[Megan Fox]]
@@ -145,7 +145,7 @@ Nikki Garcia
 Odette Annable
 Olivia Culpo
 Omarosa Manigault Newman
-Padma Lakshmi
+[[Padma Lakshmi]]
 Patti Stanger
 Paula Hart
 Paul Nassif
@@ -178,7 +178,7 @@ Sofía Vergara
 Soleil Moon Frye
 Spencer Pratt
 Stassi Schroeder
-Stephanie Beatriz
+[[Stephanie Beatriz]]
 Steve Hofstetter
 [[Steve-O]]
 Tabatha Coffey
@@ -201,6 +201,6 @@ Tori Spelling
 Tracey Gold
 Trisha Hart
 [[Tyler Oakley]]
-Wendi McLendon-Covey
+[[Wendi McLendon-Covey]]
 Whitney Port
 William Hart

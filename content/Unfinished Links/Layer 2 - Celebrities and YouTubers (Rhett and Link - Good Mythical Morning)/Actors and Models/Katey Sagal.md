@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Layer 2 - Celebrities and YouTubers (Rhett and Link - Good Mythical Morning)/Actors and Models/Katey Sagal.md
 created: 2026-07-07T08:12:38.297Z
-modified: 2026-12-29T01:22:18.527Z
-published: 2026-12-29T01:22:18.527Z
+modified: 2026-12-30T11:02:21.684Z
+published: 2026-12-30T11:02:21.684Z
 tags:
   - GMM
 ---
@@ -13,7 +13,7 @@ tags:
 Maid to Order
 The Good Mother
 Dropping Out
-Recess: School's Out
+[[Recess]]: School's Out
 Following Tildy
 I'm Reed Fish
 House Broken

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/The Internet/Good Mythical Morning.md
 created: 2026-07-07T08:12:35.867Z
-modified: 2026-12-29T01:26:38.115Z
-published: 2026-12-29T01:26:38.115Z
+modified: 2026-12-30T11:12:01.005Z
+published: 2026-12-30T11:12:01.005Z
 tags:
   - ShaneLinks
   - GMM
@@ -148,7 +148,7 @@ Cookie Monster ([[Sesame Street]]) - yes, really.
 Alex Wasabi
 [[Angela Giarratana]]
 Anna Akana
-AsapSCIENCE
+[[AsapSCIENCE]]
 [[Basement Yard]]
 [[Binging With Babish]]
 [[Colleen Ballinger]] - Miranda Sings
@@ -172,10 +172,10 @@ H3H3Productions - [[H3H3 Podcast]]
 [[Hank Green]] & [[John Green]]
 [[Hannah Hart]]
 [[iJustine (Justine Ezarik)]]
-Jack Conte and Nataly Dawn (Pomplamoose)
+Jack Conte and Nataly Dawn ([[Pomplamoose]])
 [[Jacksepticeye]]
 [[Jacksfilms]]
-Jake and Amir (Collegehumor / [[Dropout (streaming service)]])
+[[Jake and Amir]] (Collegehumor / [[Dropout (streaming service)]])
 [[Jarvis Johnson]]
 Jennelle Eliana
 JennXPenn
@@ -186,7 +186,7 @@ Ken 4 Life
 [[King Bach]]
 LaurDIY
 [[Lilly Singh]]
-Mamrie Hart
+[[Mamrie Hart]]
 [[Markiplier]]
 [[Marques Brownlee (MKBHD)]]
 [[MatPat (Game Theory)]]
@@ -211,7 +211,7 @@ Team Edge
 ThreaBanger
 [[TomSka]]
 Trevor Wallace
-Vsauce
+[[Vsauce]]
 Zach King
 Zay Dupree
 

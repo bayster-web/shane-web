@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Shannon Chan-Kent.md
 created: 2026-07-07T08:12:38.012Z
-modified: 2026-12-16T17:36:41.058Z
-published: 2026-12-16T17:36:41.058Z
+modified: 2026-12-30T10:55:41.912Z
+published: 2026-12-30T10:55:41.912Z
 tags:
   - Smosh
 ---
@@ -15,7 +15,7 @@ Another Life
 [[Barbie Direct-to-DVD Movies]] - Barbie: A Fashion Fairytale, Barbie: Princess Charm School, Barbie & Her Sisters in A Pony Tale, Barbie in a Christmas Carol, Barbie in a Mermaid Tale, Barbie: Video Game Hero, Barbie: Dolphin Magic
 Beat Bugs
 Being Ian
-Black Lagoon: Roberta's Blood Trail
+[[Black Lagoon]]: Roberta's Blood Trail
 [[Care Bears]]: Adventures in Care-a-lot
 [[Care Bears]]: Big Wish Movie
 [[Care Bears]]: The Giving Festival
@@ -43,18 +43,18 @@ Life Sentence
 Life Unexpected
 Little Battlers Experience
 [[Littlest Pet Shop]]
-Littlest Pet Shop: A World of Our Own
+[[Littlest Pet Shop]]: A World of Our Own
 Madeline: Madeline in Tahiti
 Madeline: My Fair Madeline
 Maryoku Yummy
 [[Mega Man (Franchise)]] - Mega Man: Fully Charged
-Mobile Suit Gundam 00
-Mobile Suit Gundam 00 the Movie: A Wakening of the Trailblazer
+[[Mobile Suit Gundam]] 00
+[[Mobile Suit Gundam]] 00 the Movie: A Wakening of the Trailblazer
 [[My Little Pony]] - [[My Little Pony]]: Equestria Girls, [[My Little Pony]]: Equestria Girls – Rainbow Rocks, [[My Little Pony]]: Equestria Girls – Friendship Games, [[My Little Pony]]: Equestria Girls – Legend of Everfree, [[My Little Pony]]: Equestria Girls – Forgotten Friendship, [[My Little Pony]]: The Movie, [[My Little Pony]]: Equestria Girls – Sunset's Backstage Pass, [[My Little Pony]]: Friendship Is Magic, [[My Little Pony]]: Rainbow Roadtrip, [[My Little Pony]]: Pony Life
 Nerds and Monsters
 [[Ninjago]]
 Novelmore
-Open Season: Scared Silly
+[[Open Season]]: Scared Silly
 Orion and the Dark
 [[Polly Pocket]]
 Pucca
