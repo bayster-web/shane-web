@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Jennifer Hale.md
 created: 2026-07-07T08:12:34.775Z
-modified: 2026-09-05T07:06:13.184Z
-published: 2026-09-05T07:06:13.184Z
+modified: 2026-12-30T11:52:12.740Z
+published: 2026-12-30T11:52:12.740Z
 tags:
   - AnnoyingOrange
 ---
@@ -25,8 +25,8 @@ Batman: Assault on Arkham
 [[Batman - The Brave and the Bold]]
 [[Bayonetta (Franchise)]] - Bayonetta 3, Bayonetta Origins: Cereza and the Lost Demon
 [[Ben 10]]
-Ben 10/Generator Rex: Heroes United
-Ben 10: Omniverse
+[[Ben 10]]/[[Generator Rex]]: Heroes United
+[[Ben 10]]: Omniverse
 Biker Mice from Mars
 Billy & Mandy's Big Boogey Adventure
 [[BioShock (Franchise)]] - BioShock Infinite
@@ -56,7 +56,7 @@ Code Name: S.T.E.A.M.
 [[Cow and Chicken]]
 [[Cowboy Bebop]]: Knockin' on Heaven's Door
 Darkwatch: Curse of the West
-Desperate Housewives: The Game
+[[Desperate Housewives]]: The Game
 [[Detention]]
 [[Dexter's Laboratory]]
 [[Diablo Franchise]] - Diablo III
@@ -153,7 +153,7 @@ Motorcity
 Once Upon a Studio
 [[Onimusha (Franchise)]] - Onimusha 3: Demon Siege
 Orphen: Scion of Sorcery
-[[Overwatch]]/Overwatch 2
+[[Overwatch]]/[[Overwatch]] 2
 [[Paranormal Activity Franchise]] - Paranormal Activity 4
 Phantom 2040
 [[Pinky and the Brain]]
@@ -177,7 +177,7 @@ Rise of the Argonauts
 RTX Red Rock
 Sacrifice
 [[Samurai Jack]]
-Samurai Jack: The Shadow of Aku
+[[Samurai Jack]]: The Shadow of Aku
 Samurai Western
 Scooby-Doo and the Alien Invaders, Scooby-Doo! and the Legend of the Vampire, Scooby-Doo! and the Witch's Ghost, Scooby-Doo! in Arabian Nights, Scooby-Doo! Moon Monster Madness, Scooby-Doo! Mystery Incorporated, Scooby Doo: Mystery Mayhem
 Shadow of Rome
@@ -216,16 +216,16 @@ The Long Dark
 The Matrix: Path of Neo (Game)
 The Mummy Returns
 [[The Powerpuff Girls]]
-The Powerpuff Girls: Chemical X-traction
-The Powerpuff Girls Movie
-The Powerpuff Girls Rule!
-The Powerpuff Girls: Twas the Fight Before Christmas
+[[The Powerpuff Girls]]: Chemical X-traction
+[[The Powerpuff Girls]] Movie
+[[The Powerpuff Girls]] Rule!
+[[The Powerpuff Girls]]: Twas the Fight Before Christmas
 The Real Adventures of Jonny Quest
 The Savage Dragon
 The Tick
 The Zeta Project
 [[Totally Spies]]!
-Totally Spies! The Movie
+[[Totally Spies]]! The Movie
 [[T.U.F.F. Puppy]]
 Turbo FAST
 [[Ultimate Spider-Man]]

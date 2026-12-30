@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Musicians/Kylie Minogue.md
 created: 2026-07-07T08:12:34.751Z
-modified: 2026-09-05T07:06:12.891Z
-published: 2026-09-05T07:06:12.891Z
+modified: 2026-12-30T11:16:23.052Z
+published: 2026-12-30T11:16:23.052Z
 tags:
   - AnnoyingOrange
 ---
@@ -31,7 +31,7 @@ Kylie (Netflix Docuseries)
 Men Behaving Badly
 [[Moulin Rouge!]]
 [[Neighbours]]
-Neighbours 30th: The Stars Reunite
+[[Neighbours]] 30th: The Stars Reunite
 Playhouse Presents
 [[Project Runway - All Stars]]
 Sample People

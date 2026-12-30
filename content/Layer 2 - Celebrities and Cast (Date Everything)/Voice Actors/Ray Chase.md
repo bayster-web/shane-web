@@ -2,14 +2,14 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Ray Chase.md
 created: 2026-07-19T00:18:21.563Z
-modified: 2026-12-12T04:11:21.520Z
-published: 2026-12-12T04:11:21.520Z
+modified: 2026-12-30T11:51:49.010Z
+published: 2026-12-30T11:51:49.010Z
 tags:
   - DateEverything
 ---
 
 Akiba's Beat
-Akiba's Trip: Hellbound & Debriefed
+[[Akiba's Trip]]: Hellbound & Debriefed
 Altered Carbon: Resleeved
 Anohana: The Flower We Saw That Day
 [[Anthem]]
@@ -25,7 +25,7 @@ Bastard!! Heavy Metal, Dark Fantasy
 [[BlazBlue (Franchise)]] - BlazBlue: Cross Tag Battle
 Bloodstained: Ritual of the Night
 [[Borderlands]] - [[Borderlands]] 3, [[Borderlands]] 4
-[[Boruto]]: Naruto Next Generations
+[[Boruto]]: [[Naruto]] Next Generations
 B: the Beginning
 [[Bungo Stray Dogs]]
 [[Call of Duty Franchise]] - Call of Duty: Black Ops 6, Call of Duty: Modern Warfare, Call of Duty: Modern Warfare II
@@ -113,7 +113,7 @@ Noblesse
 [[Octopath Traveler (Franchise)]] - Octopath Traveler
 [[One Piece]]
 [[One-Punch Man]]
-One-Punch Man: A Hero Nobody Knows
+[[One-Punch Man]]: A Hero Nobody Knows
 Pathfinder: Kingmaker
 [[Persona (Franchise)]] - Persona 5, Persona 5 Royal
 [[Pokémon]]
@@ -136,7 +136,7 @@ Sirius the Jaeger
 [[Star Ocean (Franchise)]] - Star Ocean: Integrity and Faithlessness, Star Ocean: The Divine Force
 [[Street Fighter (Franchise)]] - Street Fighter 6
 [[Super Smash Brothers - Franchise]] - Super Smash Bros Ultimate
-Sword Art Online Alternative Gun Gale Online
+[[Sword Art Online]] Alternative Gun Gale Online
 [[Tales (Game Franchise)]] - Tales of Arise, Tales of Berseria
 [[The Boss Baby]] Christmas Bonus
 The Deer King

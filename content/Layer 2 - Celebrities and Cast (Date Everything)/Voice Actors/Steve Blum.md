@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Steve Blum.md
 created: 2026-07-19T00:14:24.401Z
-modified: 2026-12-30T10:58:06.556Z
-published: 2026-12-30T10:58:06.556Z
+modified: 2026-12-30T11:44:20.903Z
+published: 2026-12-30T11:44:20.903Z
 tags:
   - DateEverything
 ---
@@ -28,14 +28,14 @@ Army of Two: The 40th Day
 [[Avengers Assemble]]
 Baki
 Bastard!!
-[[Batman Franchise]] - Bat-Fam, Batman: Arkham Asylum, Batman: Arkham City, Batman: Arkham Knight, Batman: Arkham Origins, Batman: Arkham VR, Batman: Bad Blood, [[Batman - The Brave and the Bold]], Batman: The Telltale Series, Batman Unlimited: Monster Mayhem, Batman: Year One
+[[Batman Franchise]] - Bat-Fam, Batman: Arkham Asylum, Batman: Arkham City, Batman: Arkham Knight, Batman: Arkham Origins, Batman: Arkham VR, Batman: Bad Blood, [[Batman - The Brave and the Bold]], Batman: The Telltale Series, [[Batman Unlimited]]: Monster Mayhem, Batman: Year One
 Be Cool, Scooby-Doo!
 [[Bee and PuppyCat]]: Lazy in Space
 [[Ben 10]]
-Ben 10: Destroy All Aliens
-Ben 10: Omniverse
-Ben 10: Protector of Earth
-Ben 10: Secret of the Omnitrix
+[[Ben 10]]: Destroy All Aliens
+[[Ben 10]]: Omniverse
+[[Ben 10]]: Protector of Earth
+[[Ben 10]]: Secret of the Omnitrix
 [[Bionic Commando (Franchise)]]
 [[Bionicle]]
 [[BioShock (Franchise)]] - BioShock Infinite
@@ -133,9 +133,9 @@ Great Teacher Onizuka
 Green Lantern: Emerald Knights
 Ground Control II: Operation Exodus
 [[Guild Wars 2]]
-Guild Wars 2: End of Dragons
-Guild Wars 2: Heart of Thorns
-Guild Wars 2: Path of Fire
+[[Guild Wars 2]]: End of Dragons
+[[Guild Wars 2]]: Heart of Thorns
+[[Guild Wars 2]]: Path of Fire
 Guild Wars Factions
 Gundam Side Story 0079: Rise from the Ashes
 [[Gungrave]]: Overdose
@@ -166,7 +166,7 @@ Jurassic World: Chaos Theory
 Justice League Heroes
 Justice League: The Flashpoint Paradox
 Justice League: Throne of Atlantis
-Justice League vs. Teen Titans
+Justice League vs. [[Teen Titans]]
 Justice League: War
 [[KaBlam!]]
 Killer7
@@ -184,8 +184,8 @@ Lego DC Batman: Family Matters
 Lego Marvel Avengers: Code Red
 Lego Marvel Avengers: Mission Demolition
 Lego Marvel Avengers: Strange Tails
-Lego Marvel Super Heroes
-Lego Marvel Super Heroes: Maximum Overload
+[[Lego Marvel Super Heroes]]
+[[Lego Marvel Super Heroes]]: Maximum Overload
 Lego Monkie Kid
 Lego The Lord of the Rings
 Lightning Returns: [[Final Fantasy]] XIII
@@ -214,7 +214,7 @@ Marvel Powers United VR
 Marvel's Avengers
 Marvel's Midnight Suns
 Marvel Super Hero Adventures: Frost Fight!
-Marvel Super Hero Squad series
+[[Marvel Super Hero Squad]] series
 Marvel Tōkon: Fighting Souls
 [[Marvel Ultimate Alliance (Series)]] - Marvel: Ultimate Alliance
 Marvel Ultimate Alliance 3: The Black Order
@@ -237,10 +237,10 @@ Monkie Kid: A Hero is Born
 [[Mortal Kombat Franchise]] - Mortal Kombat 1, Mortal Kombat 11, Mortal Kombat Legends: Scorpion's Revenge, Mortal Kombat: Onslaught, Mortal Kombat X
 MotorStorm: Apocalypse
 [[My Life as a Teenage Robot]]
-\[\[Naruto]
+[[Naruto]]
 [[Naruto]]: Shippuden
-Naruto Shippuden: Clash of Ninja Revolution III
-Naruto: The Broken Bond
+[[Naruto]] Shippuden: Clash of Ninja Revolution III
+[[Naruto]]: The Broken Bond
 Neon White
 [[Neopets]]: The Darkest Faerie
 Niko and the Sword of Light
@@ -263,12 +263,12 @@ Prey
 [[Quake Franchise]] - Quake 4
 Quantum Theory
 Quest for Glory 5: Dragon Fire
-Rapunzel's Tangled Adventure
+[[Rapunzel's Tangled Adventure]]
 [[Ratchet & Clank (Franchise)]] - Ratchet & Clank: All 4 One, Ratchet & Clank Future: A Crack in Time, Ratchet & Clank Future: Quest for Booty, Ratchet & Clank: Going Commando
 Rave Master
 [[Red Dead Redemption 2]]
 [[Regular Show]]
-Regular Show: The Movie
+[[Regular Show]]: The Movie
 [[Resident Evil (Franchise)]] - Resident Evil: Degeneration
 Ridley Jones
 Robert Ludlum's The Bourne Conspiracy
@@ -312,8 +312,8 @@ Strait Jacket
 Street Fighter Alpha: The Animation
 [[Street Fighter (Franchise)]] - Street Fighter II: The Movie
 Super Dimensional Fortress Macross II: Lovers Again
-Sword Art Online: Alicization
-Syndicate
+[[Sword Art Online]]: Alicization
+[[Syndicate]]
 Taz: Quest for Burger
 [[Teenage Mutant Ninja Turtles Franchise]] - Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Mutants in Manhattan
 
@@ -321,7 +321,7 @@ The Avengers: Earth's Mightiest Heroes
 The Big O
 The Bouncer
 [[The Boxtrolls]]
-The Callisto Protocol
+[[The Callisto Protocol]]
 The Chronicles of Riddick: Assault on Dark Athena
 The Dig
 [[Elder Scrolls Franchise]] - The Elder Scrolls Online, The Elder Scrolls Online: Blackwood, The Elder Scrolls Online: Elsweyr, The Elder Scrolls Online: Greymoor, The Elder Scrolls Online: Morrowind, The Elder Scrolls Online: Summerset, The Elder Scrolls Online: Tamriel Unlimited
@@ -347,7 +347,7 @@ The Punisher
 The Rocketeer
 The Saboteur
 The Secret World
-The Sopranos: Road to Respect
+[[The Sopranos]]: Road to Respect
 [[The Spectacular Spider-Man]]
 [[The Super Hero Squad Show]]
 The Villains of Valley View
@@ -404,5 +404,5 @@ Legends of Tomorrow
 Everybody
 YSIV
 The Angel of Vine
-The Mandalorian
+[[The Mandalorian]]
 Ultra 85

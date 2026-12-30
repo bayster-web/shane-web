@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Voice Actors/Bryce Papenbrook.md
 created: 2026-07-07T08:12:38.004Z
-modified: 2026-11-26T02:50:51.825Z
-published: 2026-11-26T02:50:51.825Z
+modified: 2026-12-30T11:47:27.332Z
+published: 2026-12-30T11:47:27.332Z
 tags:
   - Smosh
   - DateEverything
@@ -16,7 +16,7 @@ A Lull in the Sea
 Ar Tonelico Qoga: Knell of Ar Ciel
 [[Assassination Classroom]]
 Atelier Ayesha: The Alchemist of Dusk
-Attack on Titan: Junior High
+[[Attack on Titan]]: Junior High
 [[Attack on Titan]] series
 B-Daman Crossfire
 [[Beastars]]
@@ -26,7 +26,7 @@ Blame!
 [[BlazBlue (Franchise)]] - BlazBlue Alter Memory
 Blood Lad
 [[Blue Exorcist]]
-Blue Exorcist: The Movie
+[[Blue Exorcist]]: The Movie
 [[Boruto]]: Naruto Next Generations
 [[Bravely Default (Series)]]
 Bravely Second: End Layer
@@ -110,7 +110,7 @@ Nura: Rise of the Yokai Clan series
 [[Pac-Man (Franchise)]] - [[Pac-Man and the Ghostly Adventures]]
 [[Persona (Franchise)]] - Persona 3: Dancing in Moonlight, Persona Q: Shadow of the Labyrinth
 Phantasy Star Online 2
-[[Pokémon]] - Pokémon Generations, Pokémon Horizons – The Search for Laqua, Pokémon Masters, Pokémon Origins
+[[Pokémon]] - [[Pokémon]] Generations, [[Pokémon]] Horizons – The Search for Laqua, [[Pokémon]] Masters, [[Pokémon]] Origins
 [[Mighty Morphin Power Rangers]] - Power Rangers Megaforce, Power Rangers Super Megaforce
 Radiata Stories
 Ranking of Kings
@@ -146,7 +146,7 @@ To Your Eternity
 Twin Star Exorcists
 [[Unicorn Overlord]]
 [[Vampire Knight (Series)]] series
-War of the Visions: Final Fantasy Brave Exvius
+War of the Visions: [[Final Fantasy]] Brave Exvius
 [[Xenoblade (Franchise)]] - Xenoblade Chronicles X, Xenoblade Chronicles X: Definitive Edition
 Yakuza Kiwami 3 & Dark Ties
 [[Yakuza & Like A Dragon Franchise]] - Yakuza: Like A Dragon

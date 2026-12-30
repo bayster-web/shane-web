@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Rob Paulsen.md
 created: 2026-07-07T08:12:34.782Z
-modified: 2026-12-11T18:33:22.003Z
-published: 2026-12-11T18:33:22.003Z
+modified: 2026-12-30T11:49:50.314Z
+published: 2026-12-30T11:49:50.314Z
 tags:
   - AnnoyingOrange
 ---
@@ -24,23 +24,23 @@ Aladdin (TV Show)
 [[All Hail King Julien]]
 [[All Hail King Julien]]: Exiled
 Als je begrijpt wat ik bedoel
-Alvin and the Chipmunks Meet the Wolfman
+[[Alvin and the Chipmunks]] Meet the Wolfman
 [[American Dragon - Jake Long]]
 [[An Extremely Goofy Movie]]
 [[Animaniacs]]
-Animaniacs Game Pack
-Animaniacs: Helloooo Holidays!
-Animaniacs Splat Ball
-Animaniacs: Ten Pin Alley
-Animaniacs: The Great Edgar Hunt
-Animaniacs: Wakko's Wish
-Animaniacs x [[MasterClass]]: The Brain Teaches World Domination
+[[Animaniacs]] Game Pack
+[[Animaniacs]]: Helloooo Holidays!
+[[Animaniacs]] Splat Ball
+[[Animaniacs]]: Ten Pin Alley
+[[Animaniacs]]: The Great Edgar Hunt
+[[Animaniacs]]: Wakko's Wish
+[[Animaniacs]] x [[MasterClass]]: The Brain Teaches World Domination
 [[Annoying Orange (TV Show or YouTube Series)]]
 Another Egg and Chicken Movie
 A Pup Named Scooby-Doo
 Armed & Dangerous
 Armikrog
-Around the World with Timon & Pumbaa
+Around the World with [[Timon & Pumbaa]]
 Attack of the Killer Tomatoes
 Avenging Justice
 [[Back at the Barnyard]]
@@ -59,24 +59,24 @@ Be Cool, Scooby-Doo!
 Belle's Magical World
 Belle's Tales of Friendship
 [[Ben 10]]
-Ben 10: Alien Force
-Ben 10: Alien Force - Vilgax Attacks
-Ben 10 Galactic Racing
-Ben 10: Omniverse
-Ben 10 Omniverse
-Ben 10: Ultimate Alien
-Ben 10 Ultimate Alien: Cosmic Destruction
+[[Ben 10]]: Alien Force
+[[Ben 10]]: Alien Force - Vilgax Attacks
+[[Ben 10]] Galactic Racing
+[[Ben 10]]: Omniverse
+[[Ben 10]] Omniverse
+[[Ben 10]]: Ultimate Alien
+[[Ben 10]] Ultimate Alien: Cosmic Destruction
 [[Big Time Rush]]
 Biker Mice from Mars
 Bill & Ted's Excellent Adventures (Cartoon)
 Blazing Dragons
-Bobby's World
+[[Bobby's World]]
 Body Double
 Body Double
 Bongee Bear and the Kingdom of Rhythm
 Bonkers
 [[Brandy & Mr. Whiskers]]
-Bravest Warriors
+[[Bravest Warriors]]
 Bravoman
 Bruno the Kid
 [[Bubsy (Franchise)]] - Bubsy, Bubsy II, Bubsy in: Fractured Furry Tales
@@ -127,7 +127,7 @@ Dan Dare, Pilot of the Future
 Danger Rangers
 Daniel and the Lion's Den
 [[Danny Phantom]]
-Danny Phantom: The Ultimate Enemy
+[[Danny Phantom]]: The Ultimate Enemy
 [[Darkwing Duck]]
 [[Dave the Barbarian]]
 David and Goliath
@@ -135,7 +135,7 @@ DC Showcase Collection
 Denver, the Last Dinosaur
 [[Detention]]
 [[Dexter's Laboratory]]
-Dexter's Laboratory: Greatest Adventures
+[[Dexter's Laboratory]]: Greatest Adventures
 Dino-Riders
 Dino-Riders in the Ice Age
 Disney Learning Adventure: Search for the Secret Keys
@@ -180,7 +180,7 @@ Giants: Citizen Kabuto
 Girls Mode 4: Star Stylist
 [[God of War (Franchise)]] - God of War
 [[Goof Troop]]
-Goof Troop Christmas
+[[Goof Troop]] Christmas
 Got Milk: Aaron Burr
 Got Milk? (First Ad was produced by [[Michael Bay]], starring Sean Whalen and Rob Paulsen)
 Gramps
@@ -288,7 +288,7 @@ Mission Force One
 Monster in My Pocket: The Big Scream
 Moses
 [[Mulan II]]
-MultiVersus
+[[MultiVersus]]
 Mutant on the Bounty
 My Friends Tigger & Pooh
 [[My Little Pony]]
@@ -335,7 +335,7 @@ Queen Esther
 Random! Cartoons
 [[Randy Cunningham]]: 9th Grade Ninja
 [[Recess]]
-Return to Never Land
+[[Return to Never Land]]
 [[Rick and Morty]]
 Road Rovers
 Robbie the Reindeer in Hooves of Fire
@@ -345,7 +345,7 @@ Robot and Monster
 Rockin' with Judy Jetson
 Rotten Ralph
 Rude Dog and the Dweebs
-Rugrats Pre-School Daze
+[[Rugrats]] Pre-School Daze
 Run Like Hell
 Saber Rider and the Star Sheriffs
 Sabrina: The Animated Series
@@ -353,12 +353,12 @@ Sacrifice
 S.A.L.E.M.
 Samson and Delilah
 [[Samurai Jack]]
-Samurai Jack: Battle Through Time
+[[Samurai Jack]]: Battle Through Time
 [[Saturday Night Live]]
 [[Scooby-Doo Franchise]] - Scooby Doo 2: Monsters Unleashed, Scooby-Doo and the Reluctant Werewolf, Scooby-Doo! Ghastly Goals, Scooby-Doo in Arabian Nights, Scooby-Doo Meets the Boo Brothers, Scooby-Doo! Music of the Vampire, Scooby-Doo! Mystery Incorporated
 Secret of the Wings
 [[Seinfeld]]
-Seinfeld
+[[Seinfeld]]
 Shelf Life
 Sheriff Callie's Wild West
 Skylanders: SuperChargers
@@ -372,7 +372,7 @@ Spacecats
 Special Agent Oso
 [[Spider-Man Franchise]] - Spider-Man: The Animated Series
 [[SpongeBob SquarePants]]
-SpongeBob SquarePants featuring Nicktoons: Globs of Doom
+[[SpongeBob SquarePants]] featuring Nicktoons: Globs of Doom
 [[Star vs. the Forces of Evil]]
 [[Star Wars Franchise]] - Star Wars: Galactic Battlegrounds, Star Wars: Jedi Starfighter, Star Wars: Rogue Squadron II - Rogue Leader, Star Wars: Starfighter
 [[St. Elsewhere]]
@@ -399,17 +399,17 @@ Tell Me Why Two
 [[The 7D]]
 The Addams Family
 The Adventures of [[Jimmy Neutron]]: Boy Genius
-The Adventures of Jimmy Neutron Boy Genius: Attack of the Twonkies
-The Adventures of Jimmy Neutron Boy Genius: Jimmy Neutron Vs Jimmy Negatron
+The Adventures of [[Jimmy Neutron]] Boy Genius: Attack of the Twonkies
+The Adventures of [[Jimmy Neutron]] Boy Genius: [[Jimmy Neutron]] Vs Jimmy Negatron
 The Adventures of Raggedy Ann & Andy
 The Adventures of the Disney Fairies
 The Alan Brady Show
 [[The Angry Beavers]]
 [[The Ant Bully]]
-The Ant Bully: It Takes a Colony
+[[The Ant Bully]]: It Takes a Colony
 The Batman
 The Blues Brothers Animated Series
-The Boondocks
+[[The Boondocks]]
 The Completely Mental Misadventures of Ed Grimley
 The Creation
 The Crow: Stairway to Heaven
@@ -418,9 +418,9 @@ The Easter Story
 The Emperor's New School
 The Escapades of Action Jones
 The [[Fairly OddParents]]
-The Fairly OddParents in Fairy Idol
+The [[Fairly OddParents]] in Fairy Idol
 The Fairly Odd Parents: Shadow Showdown
-The Fairly OddParents Wishology!
+The [[Fairly OddParents]] Wishology!
 The Flintstone Kids
 The Funny Cartoons Show
 The Further Adventures of SuperTed
@@ -434,7 +434,7 @@ The Heart and Lungs Play Ball
 The Incredibles: Rise of the Underminer
 The Incredible Toon Machine
 [[The Irate Gamer]]
-The Jetsons
+The [[Jetsons]]
 The Jimmy Timmy Power Hour
 The Jimmy Timmy Power Hour 2: When Nerds Collide
 The Jimmy Timmy Power Hour 3: The Jerkinators!
@@ -455,11 +455,11 @@ The Mask
 [[The Mighty B!]]
 The Miracles of Jesus
 The Moo Family Holiday Hoe-Down
-The Mr. Peabody & Sherman Show
+[[The Mr. Peabody & Sherman Show]]
 The Nativity
 The New Adventures of Jonny Quest
 The New Yogi Bear Show
-The Nightmare Before Christmas: Oogie's Revenge
+[[The Nightmare Before Christmas]]: Oogie's Revenge
 The [[Nostalgia Critic]]
 The Online Adventures of Ozzie the Elf
 [[The Penguins of Madagascar]]
@@ -468,14 +468,14 @@ The Perfect Match
 The Plucky Duck Show
 [[The Powerpuff Girls]]
 [[The Powerpuff Girls]]
-The Powerpuff Girls Movie
+[[The Powerpuff Girls]] Movie
 The Real Adventures of Jonny Quest
 The Replacements
 The Savage Dragon
 The Secret Saturdays
 The Secret Saturdays: Beasts of the 5th Sun
 [[Smurfs Franchise]] - The Smurfs
-The Sopranos: Road to Respect
+[[The Sopranos]]: Road to Respect
 The Spectre
 The SpongeBob Movie: Sponge Out of Water
 The Spooktacular New Adventures of Casper
@@ -494,13 +494,13 @@ ThunderCats
 Timeless Tales from Hallmark
 Time Squad
 [[Timon & Pumbaa]]
-Timon & Pumbaa Virtual Safari
+[[Timon & Pumbaa]] Virtual Safari
 Tinker Bell
 [[Tinker Bell and the Great Fairy Rescue]]
 [[Tinker Bell and the Lost Treasure]]
 [[Tinker Bell and the Pirate Fairy]]
-Tiny Toon Adventures
-Tiny Toon Adventures: How I Spent My Vacation
+[[Tiny Toon Adventures]]
+[[Tiny Toon Adventures]]: How I Spent My Vacation
 Tiny Toons Spring Break
 Today You Are a Fountain Pen
 [[Tom and Jerry]]: Back to Oz
@@ -534,7 +534,7 @@ What's New, Scooby-Doo?
 Wildfire
 Wild West C.O.W.-Boys of Moo Mesa
 X-Men: Evolution
-Yakko's World: An Animaniacs Singalong
+Yakko's World: An [[Animaniacs]] Singalong
 Yogi's Treasure Hunt
 Yogi the Easter Bear
 Yogi & the Invasion of the Space Bears

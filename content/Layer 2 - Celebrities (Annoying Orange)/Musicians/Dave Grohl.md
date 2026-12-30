@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Musicians/Dave Grohl.md
 created: 2026-07-07T08:12:34.750Z
-modified: 2026-12-29T01:22:57.512Z
-published: 2026-12-29T01:22:57.512Z
+modified: 2026-12-30T11:50:40.399Z
+published: 2026-12-30T11:50:40.399Z
 tags:
   - AnnoyingOrange
 ---
@@ -85,7 +85,7 @@ Pete Yorn
 [[Queens of the Stone Age]]
 RDGLDGRN
 Reeves Gabrels
-[[Rush]]
+[[Rush (Band)]]
 [[Slash]] (Guns N' Roses)
 St. Vincent
 Taylor Hawkins and the Coattail Riders

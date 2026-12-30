@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Grey DeLisle.md
 created: 2026-07-16T09:12:22.984Z
-modified: 2026-12-10T04:47:58.518Z
-published: 2026-12-10T04:47:58.518Z
+modified: 2026-12-30T11:43:19.201Z
+published: 2026-12-30T11:43:19.201Z
 tags:
   - DateEverything
   - Fortnite
@@ -28,7 +28,7 @@ Avatar: The Last Airbender – The Burning Earth
 [[Bayonetta (Franchise)]] - Bayonetta, Bayonetta 2, Bayonetta 3, Bayonetta: Bloody Fate
 Be Cool, Scooby-Doo!
 [[Ben 10]]
-Ben 10/Generator Rex: Heroes United
+[[Ben 10]]/[[Generator Rex]]: Heroes United
 [[Beverly Hills Chihuahua (Franchise)]] - Beverly Hills Chihuahua
 Beware the Batman
 [[Big City Greens]]
@@ -140,7 +140,7 @@ Lego DC Shazam! Magic and Monsters
 Lego [[DC Super Hero Girls]]: Brain Drain
 Lego [[DC Super Hero Girls]]: Super-Villain High
 [[Lego Dimensions]]
-Lego Marvel Super Heroes: Maximum Overload
+[[Lego Marvel Super Heroes]]: Maximum Overload
 Lego Scooby-Doo! Blowout Beach Bash
 Lego Scooby-Doo! Haunted Hollywood
 Lego Star Wars: The Freemaker Adventures
@@ -149,7 +149,7 @@ Luck
 Mad
 Marvel Dimension of Heroes
 Marvel's Super Hero Adventures: Frost Fight
-Marvel Super Hero Squad: The Infinity Gauntlet
+[[Marvel Super Hero Squad]]: The Infinity Gauntlet
 [[Marvel vs. Capcom (Franchise)]] - Marvel vs. Capcom: Infinite
 [[Mass Effect Franchise]] - Mass Effect
 Masters of the Universe: Revolution
@@ -178,7 +178,7 @@ Pantheon
 Pinky Malinky
 [[PlayStation All-Stars Battle Royale]]
 [[Pound Puppies]]
-Puppy Dog Pals
+[[Puppy Dog Pals]]
 Pupstruction
 [[Randy Cunningham]]: 9th Grade Ninja
 Rapsittie Street Kids: Believe in Santa
@@ -189,7 +189,7 @@ Rapsittie Street Kids: Believe in Santa
 Rugrats Pre-School Daze
 Run Like Hell
 [[Samurai Jack]]
-Samurai Jack: Battle Through Time
+[[Samurai Jack]]: Battle Through Time
 [[Sanjay and Craig]]
 [[Sausage Party]]: Foodtopia
 Saving Bikini Bottom: The Sandy Cheeks Movie
@@ -206,13 +206,13 @@ Spider-Man
 [[Star vs. the Forces of Evil]]
 [[Star Wars Franchise]] - Star Wars: Clone Wars, Star Wars Episode I: Jedi Power Battles, Star Wars Episode I: The Phantom Menace, Star Wars Jedi Knight: Jedi Academy, Star Wars: Knights of the Old Republic, Star Wars: Knights of the Old Republic II – The Sith Lords, Star Wars: Obi-Wan, Star Wars Rebels, Star Wars Rogue Squadron II: Rogue Leader, Star Wars: Super Bombad Racing
 Star Wars: The Clone Wars, Star Wars: The Old Republic
-Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog
+Straight Outta Nowhere: Scooby-Doo! Meets [[Courage the Cowardly Dog]]
 Super Best Friends Forever
 Superman vs. The Elite
 [[Supernatural]]
 [[Teen Titans Go!]]
-Teen Titans Go! & [[DC Super Hero Girls]]: Mayhem in the Multiverse
-Teen Titans Go! vs. Teen Titans
+[[Teen Titans Go!]] & [[DC Super Hero Girls]]: Mayhem in the Multiverse
+[[Teen Titans Go!]] vs. [[Teen Titans]]
 [[That '70s Show]]
 [[The 7D]]
 The Adventures of [[Jimmy Neutron]]: Boy Genius
@@ -230,7 +230,7 @@ The [[Fairly OddParents]]
 The [[Fairly OddParents]]: A New Wish
 The [[Fairly OddParents]]: Breakin' da Rules
 [[The Flintstones]]: On the Rocks
-[[The Flintstones]] & WWE: Stone Age SmackDown!
+[[The Flintstones]] & [[WWE]]: Stone Age SmackDown!
 [[Garfield Franchise]] - The Garfield Show
 [[The Ghost and Molly McGee]]
 [[The Grim Adventures of Billy & Mandy]]
@@ -240,7 +240,7 @@ The Legend of Frosty the Snowman
 The Little Mermaid: Ariel's Beginning
 [[The Looney Tunes Show]]
 [[The Loud House]]
-The Loud House Movie
+[[The Loud House]] Movie
 [[The Marvelous Misadventures of Flapjack]]
 [[The Mighty B!]]
 The [[Mitchells vs. the Machines]]
@@ -251,7 +251,7 @@ The New Woody Woodpecker Show
 [[The Penguins of Madagascar]]
 The Pirate Fairy
 [[The Powerpuff Girls]]
-The Powerpuff Girls Movie
+[[The Powerpuff Girls]] Movie
 The Replacements
 [[The Simpsons]]
 [[The Spectacular Spider-Man]]
@@ -264,7 +264,7 @@ The Zeta Project
 ThunderCats
 Tigtone
 Tinker Bell and the Legend of the NeverBeast
-Tinker Bell and the Lost Treasure
+[[Tinker Bell and the Lost Treasure]]
 [[Tom and Jerry]] and the Wizard of Oz
 [[Tom and Jerry]]: Back to Oz
 [[Tom and Jerry]] Meet Sherlock Holmes
@@ -296,7 +296,7 @@ W.I.T.C.H.
 Wolverine and the X-Men
 [[WordGirl]]
 [[Wow! Wow! Wubbzy!]]
-Wow! Wow! Wubbzy!: Wubb Idol
+[[Wow! Wow! Wubbzy!]]: Wubb Idol
 Wrath of the Spider Queen
 Wubbzy's Big Movie!
 Xiaolin Showdown

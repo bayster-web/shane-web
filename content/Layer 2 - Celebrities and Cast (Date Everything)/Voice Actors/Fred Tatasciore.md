@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Date Everything)/Voice Actors/Fred Tatasciore.md
 created: 2026-07-19T00:14:52.301Z
-modified: 2026-12-16T17:45:16.793Z
-published: 2026-12-16T17:45:16.793Z
+modified: 2026-12-30T11:41:45.491Z
+published: 2026-12-30T11:41:45.491Z
 tags:
   - DateEverything
   - Fortnite
@@ -13,9 +13,9 @@ tags:
 007: Quantum of Solace
 9
 300: March to Glory
-A Chuck E. Cheese Christmas
-Adventure Time
-Afro Samurai
+A [[Chuck E. Cheese]] Christmas
+[[Adventure Time]]
+[[Afro Samurai]]
 [[Age of Empires (Franchise)]] - Age of Empires III
 A Letter to Momo
 All-Star Superman
@@ -29,7 +29,7 @@ Anarchy Reigns
 [[The Conjuring (Franchise)]] - Annabelle: Creation
 Ant-Man
 [[Arcane]]
-Archibald's Next Big Thing
+[[Archibald's Next Big Thing]]
 Arlo the Alligator Boy
 [[Armored Core (Franchise)]] - Armored Core V
 Ask the [[StoryBots]]
@@ -43,16 +43,16 @@ Backstage with Little Lorenzo
 Back to the Sea
 Barnyard
 Baten Kaitos Origins
-[[Batman Franchise]] - Bat-Fam, Batman: Arkham Asylum, Batman: Arkham City, Batman: Arkham Knight, Batman: Arkham Shadow, Batman Begins, Batman Ninja, Batman: The Brave and the Bold, Batman: The Killing Joke, Batman: The Long Halloween, Batman: Under the Red Hood, Batman Unlimited: Monster Mayhem, Batman: Year One
+[[Batman Franchise]] - Bat-Fam, Batman: Arkham Asylum, Batman: Arkham City, Batman: Arkham Knight, Batman: Arkham Shadow, Batman Begins, Batman Ninja, Batman: The Brave and the Bold, Batman: The Killing Joke, Batman: The Long Halloween, Batman: Under the Red Hood, [[Batman Unlimited]]: Monster Mayhem, Batman: Year One
 [[Battlefield (Franchise)]] - Battlefield Hardline
 Bayonetta 2
 Be Cool, Scooby-Doo!
 [[Ben 10]]
-Ben 10: Destroy All Aliens
-Ben 10: Protector of Earth
-Ben 10: Secret of the Omnitrix
-Ben 10: Ultimate Alien
-Ben 10 Ultimate Alien: Cosmic Destruction
+[[Ben 10]]: Destroy All Aliens
+[[Ben 10]]: Protector of Earth
+[[Ben 10]]: Secret of the Omnitrix
+[[Ben 10]]: Ultimate Alien
+[[Ben 10]] Ultimate Alien: Cosmic Destruction
 Beowulf
 [[Big Hero 6 - The Series]]
 Bilal: A New Breed of Hero
@@ -76,7 +76,7 @@ Bunnicula
 Cabela's Survival: Shadows of Katmai
 [[Call of Duty Franchise]] - Call of Duty: Advanced Warfare, Call of Duty: Black Ops, Call of Duty: Black Ops 4, Call of Duty: Black Ops 7, Call of Duty: Black Ops II, Call of Duty: Black Ops III, Call of Duty: Mobile, Call of Duty: Modern Warfare, Call of Duty: Modern Warfare 2, Call of Duty: World at War
 [[Camp Lazlo]]
-Camp Lazlo: Where's Lazlo?
+[[Camp Lazlo]]: Where's Lazlo?
 [[Carmen Sandiego (2019, Netflix)]]
 Cartoon Network: Punch Time Explosion
 [[Castlevania (Franchise)]] - Castlevania
@@ -102,9 +102,9 @@ Dark Void
 [[Date Everything!]]
 DC Showcase: Adam Strange
 [[DC Super Hero Girls]]
-DC Super Hero Girls: Intergalactic Games
-DC Super Hero Girls: Legends of Atlantis
-DC Super Hero Girls: Super Hero High
+[[DC Super Hero Girls]]: Intergalactic Games
+[[DC Super Hero Girls]]: Legends of Atlantis
+[[DC Super Hero Girls]]: Super Hero High
 [[Deadpool]]
 Dead Silence
 Dead to Rights: Retribution
@@ -202,7 +202,7 @@ Hulk: Where Monsters Dwell
 Infinite Crisis
 [[Injustice Franchise]] - Injustice, Injustice 2, Injustice: Gods Among Us
 [[Invader Zim]]
-Invader Zim: Enter the Florpus
+[[Invader Zim]]: Enter the Florpus
 [[Invincible]]
 Invincible Fight Girl
 Iron Man
@@ -241,7 +241,7 @@ LawBreakers
 [[LEGO]] DC Batman: Family Matters
 [[LEGO]] DC Comics Super Heroes: Aquaman – Rage of Atlantis
 [[LEGO]] DC: Shazam!: Magic and Monsters
-[[LEGO]] DC Super Hero Girls: Super-Villain High
+[[LEGO]] [[DC Super Hero Girls]]: Super-Villain High
 [[LEGO]] DC Super-Villains
 [[LEGO]] Dimensions
 [[LEGO]] Hero Factory
@@ -261,7 +261,7 @@ LawBreakers
 [[LEGO]] Star Wars: The Freemaker Adventures
 [[LEGO]] Star Wars: The Skywalker Saga
 Let It Die
-Lightning Returns: Final Fantasy XIII
+Lightning Returns: [[Final Fantasy]] XIII
 [[Yakuza & Like A Dragon Franchise]] - Like a Dragon: Infinite Wealth, Like a Dragon: Pirate Yakuza in Hawaii
 Lineage II
 Line Rider 2: Unbound
@@ -298,8 +298,8 @@ Marvel Tōkon: Fighting Souls
 Master of Orion: Conquer the Stars
 Mato Anomalies
 [[Meet the Robinsons]]
-Megamind: Mega Team Unite
-Megamind: Ultimate Showdown
+[[Megamind]]: Mega Team Unite
+[[Megamind]]: Ultimate Showdown
 Merry Little Batman
 [[Metal Gear Solid Franchise]] - Metal Gear Solid 3: Snake Eater, Metal Gear Solid 4: Guns of the Patriots
 Mickey Mouse
@@ -317,16 +317,16 @@ Motorcity
 [[MrBeast Lab]]
 [[¡Mucha Lucha!]]
 [[Naruto]]
-Naruto: Shippuden
-Naruto Shippūden: Clash of Ninja Revolution 3
-Naruto Shippuden: Ultimate Ninja Impact
-Naruto Shippuden: Ultimate Ninja Storm 2
-Naruto Shippuden: Ultimate Ninja Storm 3
-Naruto Shippuden: Ultimate Ninja Storm 4
-Naruto Shippuden: Ultimate Ninja Storm Generations
-Naruto Shippuden: Ultimate Ninja Storm Revolution
-Naruto: Ultimate Ninja Heroes 3
-Naruto x Boruto: Ultimate Ninja Storm Connections
+[[Naruto]]: Shippuden
+[[Naruto]] Shippūden: Clash of Ninja Revolution 3
+[[Naruto]] Shippuden: Ultimate Ninja Impact
+[[Naruto]] Shippuden: Ultimate Ninja Storm 2
+[[Naruto]] Shippuden: Ultimate Ninja Storm 3
+[[Naruto]] Shippuden: Ultimate Ninja Storm 4
+[[Naruto]] Shippuden: Ultimate Ninja Storm Generations
+[[Naruto]] Shippuden: Ultimate Ninja Storm Revolution
+[[Naruto]]: Ultimate Ninja Heroes 3
+[[Naruto]] x [[Boruto]]: Ultimate Ninja Storm Connections
 [[Neopets]]: Petpet Adventures: The Wand of Wishing
 [[Neopets]]: The Darkest Faerie
 New [[Looney Tunes]]
@@ -347,7 +347,7 @@ Orlando's Joint
 Penn Zero: Part-Time Hero
 [[Persona (Franchise)]] - Persona 3 Reload
 [[Phineas and Ferb]]
-Phineas and Ferb the Movie: Across the 2nd Dimension
+[[Phineas and Ferb]] the Movie: Across the 2nd Dimension
 [[Pig Goat Banana Cricket]]
 Pinky Malinky
 [[Pirates of the Caribbean (Franchise)]] - Pirates : The Legend of Jack Sparrow
@@ -369,7 +369,7 @@ Project A
 Pursuit Force: Extreme Justice
 Random! Cartoons
 [[Randy Cunningham]]: 9th Grade Ninja
-Rango
+[[Rango]]
 [[Ranma ½]]
 [[Rapunzel's Tangled Adventure]]
 [[Ratchet & Clank (Franchise)]] - Ratchet & Clank, Ratchet & Clank Future: A Crack in Time, Ratchet & Clank: Into the Nexus, Ratchet & Clank: Rift Apart, Ratchet & Clank: Up Your Arsenal
@@ -384,14 +384,14 @@ Rise of Nightmares
 Rise of the Argonauts
 Rise of the Guardians: The Video Game
 [[Teenage Mutant Ninja Turtles Franchise]] - Rise of the Teenage Mutant Ninja Turtles
-Road to Ninja: Naruto the Movie
+Road to Ninja: [[Naruto]] the Movie
 Robot and Monster
 [[Robot Chicken]]
 Rogue Galaxy
 Royal Crackers
 Rumble
 [[Saints Row Franchise]] - Saints Row 2
-Sanjay and Craig
+[[Sanjay and Craig]]
 Scoob!, Scooby-Doo and Guess Wh, Scooby-Doo! and Krypto, To, Scooby-Doo! & Batman: The Brave and the Bo, Scooby-Doo! Frankencree, Scooby-Doo: Frights! Camery! Myster, Scooby-Doo! Haunted Holida, Scooby-Doo! Mask of the Blue Falc, Scooby-Doo! Moon Monster Madne, Scooby-Doo! Mystery Incorporat, Scooby-Doo! The Sword and the Sco, Scooby-Doo! Unmask, Scooby-Doo! Who's Watching Who?, Scooby-Doo! WrestleMania Mystery
 Secret Level
 [[Sekiro - Shadows Die Twice]]
@@ -406,7 +406,7 @@ Shimmer and Shine
 Son of Batman
 [[Space Jam]]: A New Legacy
 Speed Racer: The Videogame
-[[Spider-Man Franchise]] - Spider-Man, Spider-Man: Edge of Time, Spider-Man: Friend or Foe, Spider-Man: Miles Morales, Spider-Man: Shattered Dimensions, Spider-Man Unlimited, Spider-Man: Web of Shadows, [[Spidey and His Amazing Friends]]
+[[Spider-Man Franchise]] - Spider-Man, Spider-Man: Edge of Time, Spider-Man: Friend or Foe, Spider-Man: Miles Morales, Spider-Man: Shattered Dimensions, [[Spider-Man Unlimited]], Spider-Man: Web of Shadows, [[Spidey and His Amazing Friends]]
 Splatterhouse
 [[SpongeBob SquarePants]]
 [[Spyro Franchise]] - Spyro: A Hero's Tail
@@ -418,7 +418,7 @@ Starhawk
 Star Wars: The Old Republic
 Stewie Griffin: The Untold Story
 Stranger of Paradise: [[Final Fantasy]] Origin
-StuGo
+[[StuGo]]
 [[Sunset Overdrive]]
 Superman: Brainiac Attacks
 Superman vs. The Elite
@@ -426,7 +426,7 @@ Superman vs. The Elite
 SWAT 4
 Swordsman II
 Sym-Bionic Titan
-Syndicate
+[[Syndicate]]
 [[Tak (Franchise)]] - Tak and the Guardians of Gross
 [[Tales (Game Franchise)]] - Tales of Symphonia
 
@@ -434,9 +434,9 @@ Tangled
 Team America: World Police
 [[Teenage Mutant Ninja Turtles Franchise]] - Tales of the Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Empire City, Teenage Mutant Ninja Turtles: Mutants in Manhattan, Teenage Mutant Ninja Turtles: Mutants Unleashed, Teenage Mutant Ninja Turtles: Splintered Fate, Teenage Mutant Ninja Turtles: Wrath of the Mutants
 [[Teen Titans Go!]]
-Teen Titans Go! & DC Super Hero Girls: Mayhem in the Multiverse
-Teen Titans Go! See Space Jam
-Teen Titans Go! To the Movies
+[[Teen Titans Go!]] & [[DC Super Hero Girls]]: Mayhem in the Multiverse
+[[Teen Titans Go!]] See Space Jam
+[[Teen Titans Go!]] To the Movies
 [[Terminator - Franchise]] - Terminator 3: Rise of the Machines, Terminator Salvation, Terminator Zero
 [[The Adventures of Kid Danger]]
 The Amazing Spider-Man
@@ -447,7 +447,7 @@ The Avengers: Earth's Mightiest Heroes
 [[The Bard's Tale (Series)]] - The Bard's Tale
 The Bodyguard from Beijing
 [[The Boxtrolls]]
-The Boys Presents: Diabolical
+[[The Boys]] Presents: Diabolical
 The Buzz on Maggie
 [[The Casagrandes]]
 The Cat in the Hat
@@ -490,13 +490,13 @@ The Outback
 [[The Princess and the Frog]]
 The Prophet
 The Replacements
-The Secret Life of Pets 2
+[[The Secret Life of Pets]] 2
 The Secret Saturdays
 The Secret Saturdays: Beasts of the 5th Sun
 [[The Sims Franchise]] - The Sims 4
 The Spiderwick Chronicles
-The SpongeBob SquarePants Movie
-The SpongeBob SquarePants Movie: The Video Game
+The [[SpongeBob SquarePants]] Movie
+The [[SpongeBob SquarePants]] Movie: The Video Game
 The Star
 [[The Wild]]
 The Wonderful 101

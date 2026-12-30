@@ -16,17 +16,47 @@ I recommend starting here on the [[Shane Dawson]] page. This has links to most o
 
 ### [[Brittany Broski's Royal Court]]
 
+### [[Carlos Alazraqui]]
+
 ### [[Cherami Leigh]]
+
+### [[Cree Summer]]
 
 ### [[Date Everything!]]
 
+### [[Dee Bradley Baker]]
+
+### [[Eric Bauza]]
+
+### [[Fred Tatasciore]]
+
+### [[Fortnite]]
+
+### [[Grey DeLisle]]
+
+### [[Jacksfilms]]
+
+### [[Jennifer Hale]]
+
+### [[Jim Cummings]]
+
+### [[John DiMaggio]]
+
 ### [[John Michael Higgins]]
+
+### [[Keith David]]
 
 ### [[Last Meals (Mythical Kitchen)]]
 
 ### [[MrBeast]] / [[MrBeast Lab]]
 
+### [[Not Too Deep with Grace Helbig]]
+
+### [[Rob Paulsen]]
+
 ### [[Shane Dawson]]
+
+### [[Smosh]]
 
 ### [[Star Trek Franchise]]
 
@@ -34,6 +64,10 @@ I recommend starting here on the [[Shane Dawson]] page. This has links to most o
 
 ### [[The Simpsons]]
 
+### [[Tom Kenny]]
+
 ### [[Trisha Paytas]]
+
+### [[Troy Baker]]
 
 ### [[Weird Al Yankovic]]

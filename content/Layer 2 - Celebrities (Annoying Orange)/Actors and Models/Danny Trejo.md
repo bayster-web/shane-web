@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Actors and Models/Danny Trejo.md
 created: 2026-07-07T08:12:34.687Z
-modified: 2026-12-30T11:01:59.979Z
-published: 2026-12-30T11:01:59.979Z
+modified: 2026-12-30T11:40:30.965Z
+published: 2026-12-30T11:40:30.965Z
 tags:
   - AnnoyingOrange
 ---
@@ -31,7 +31,7 @@ American Gods
 [[American Horror Stories]]
 American Lowrider
 American Nightmares
-American Pie Presents: Girls' Rules
+[[American Pie]] Presents: Girls' Rules
 American Sicario
 Anaconda
 Anchorman: The Legend of Ron Burgundy
@@ -215,7 +215,7 @@ In the Blood
 In the Shadow
 [[Iron Chef]]: Quest for an Iron Legend
 Irwindale
-Jake and the Fatman
+[[Jake and the Fatman]]
 Jake's Corner
 Joe Bob's Drive-In Theater
 Juarez 2045
@@ -259,7 +259,7 @@ Maya and the Three
 McDick
 Miami Bici 2
 Mickey Mouse
-Minions: The Rise of Gru
+[[Minions]]: The Rise of Gru
 Mi Vida Loca
 [[Modern Family]]
 Modus Operandi
@@ -332,13 +332,13 @@ Rudy
 Runaway Train
 [[Running Wild with Bear Grylls]]
 [[RuPaul's Drag Race]]
-RuPaul's Drag Race: Untucked
+[[RuPaul's Drag Race]]: Untucked
 Saint George
 Saint John of Las Vegas
 [[Scooby-Doo Franchise]] - Scooby-Doo! Ghastly Goals
 Scum
 Seis Manos
-Sepultura: We Are What We Are
+[[Sepultura]]: We Are What We Are
 Settled Account
 Seven Cemeteries
 Seven Mummies
@@ -355,7 +355,7 @@ Six Days, Seven Nights
 Six Shots of Tequila
 Skippy
 Slasher Party
-Slayer
+[[Slayer]]
 Slayer: The Repentless Killogy
 Smile or Hug
 Smiley Face
@@ -391,7 +391,7 @@ The Black Hole
 The Blue Rose
 The Book of Boba Fett
 The Book of Life
-The Boys of Ghost Town
+[[The Boys]] of Ghost Town
 The Brothers García
 The Burning Dead
 [[The Casagrandes]]
@@ -431,7 +431,7 @@ The Next Thing You Eat
 The Night Crew
 The Night They Came Home
 The Outsider
-The Patrick Star Show
+[[The Patrick Star Show]]
 The Prey: Legend of Karnoctus
 The Rebels of PT-218
 The Replacement Killers
@@ -552,7 +552,7 @@ Zombie Hunter
 |           | James Bergener: Los Abogados de Accidentes                 |                                            | Also known in English as Accident Lawyers. This commercial is for Spanish only.                                                                                                                                     |
 |           | The Lost [[Snickers]] Commercial Starring Danny Trejo      | Himself / The Regulator                    | This new commercial was from the season 4 premiere of The Flash which premiered on October 6, 2015. Also, this commercial was to promote season 2 of From Dusk till Dawn: The Series on the defunct El Rey Network. |
 |           | CS:GO "Cutthroat" feat. Danny Trejo                        | Himself                                    | Short film                                                                                                                                                                                                          |
-| 2015–2016 | [[Dodge]]                                                  |                                            | The Dodge commercials for Trejo are for Spain (Spanish) only.                                                                                                                                                       |
+| 2015–2016 | [[Dodge]]                                                  |                                            | The [[Dodge]] commercials for Trejo are for Spain (Spanish) only.                                                                                                                                                       |
 | 2016–2018 | [[Sling TV]]                                               |                                            | Various A La Carte and Get Picky commercials.                                                                                                                                                                       |
 | 2017      | [[AARP]]: Tougher than Tough                               |                                            |                                                                                                                                                                                                                     |
 | 2018      | Magic: The Gathering Arena: Open Beta Announce Trailer     |                                            | Short film                                                                                                                                                                                                          |
@@ -562,9 +562,9 @@ Zombie Hunter
 | 2021      | [[AT&T]] Wireless Active Armor: March Madness: Muscle      |                                            | This commercial was to promote the 2021 NCAA March Madness basketball game.                                                                                                                                         |
 |           | Escape Your Roommates: MTG Arena on Mobile                 |                                            | Short film                                                                                                                                                                                                          |
 |           | Tostitos: 5 Ways to Cinco with Danny Trejo                 |                                            | The commercial to celebrate Cinco de Mayo.                                                                                                                                                                          |
-|           | Clorox Product Ad Campaign Starring Danny Trejo            |                                            | The commercial for Clorox Turbo Disinfectant Cleaner.                                                                                                                                                               |
+|           | [[Clorox]] Product Ad Campaign Starring Danny Trejo            |                                            | The commercial for [[Clorox]] Turbo Disinfectant Cleaner.                                                                                                                                                               |
 |           | Escape Room: Magic: The Gathering x [[Dungeons & Dragons]] |                                            | Short film                                                                                                                                                                                                          |
 |           | Try Not to Eat - Trejo's Tacos (ft. Danny Trejo!)          |                                            |                                                                                                                                                                                                                     |
-| 2022      | [[Planet Fitness]] - What's Gotten into Lindsay?           |                                            | With Lindsay Lohan and William Shatner. This commercial was to promote the NFL 2022 Super Bowl game which was entitled Super Bowl LVI.                                                                              |
+| 2022      | [[Planet Fitness]] - What's Gotten into Lindsay?           |                                            | With [[Lindsay Lohan]] and William Shatner. This commercial was to promote the NFL 2022 Super Bowl game which was entitled Super Bowl LVI.                                                                              |
 [[McDonalds]] - https://youtu.be/8\_ujovOhn2I
 [[Del Taco]] - https://youtu.be/ENuomrgujgc

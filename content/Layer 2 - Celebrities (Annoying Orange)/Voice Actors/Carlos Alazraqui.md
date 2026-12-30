@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities (Annoying Orange)/Voice Actors/Carlos Alazraqui.md
 created: 2026-07-07T08:12:34.768Z
-modified: 2026-12-30T11:01:59.997Z
-published: 2026-12-30T11:01:59.997Z
+modified: 2026-12-30T11:51:06.617Z
+published: 2026-12-30T11:51:06.617Z
 tags:
   - AnnoyingOrange
 ---
@@ -31,8 +31,8 @@ Avatar: Super Deformed Shorts
 [[Beavis and Butt-Head]]
 [[Beavis and Butt-Head]] Do the Universe
 [[Ben 10]]
-Ben 10: Omniverse
-Ben 10: Race Against Time
+[[Ben 10]]: Omniverse
+[[Ben 10]]: Race Against Time
 Beware the Batman
 [[Big Mouth]]
 Big Time in Hollywood, FL
@@ -69,7 +69,7 @@ Dance Baby Dance
 [[Dan Vs. (Show)]]
 Delhi Safari
 [[Despicable Me Franchise]] - Despicable Me 3
-[[Despicable Me Franchise]] - Minions
+[[Despicable Me Franchise]] - [[Minions]]
 [[Detention]]
 Dirt Merchant
 Dragons: Rescue Riders
@@ -105,18 +105,18 @@ Half Like Me
 [[Happy Feet]] Two
 [[Hercules (1997)]]
 [[Hey Arnold!]]
-Hey Arnold!: The Jungle Movie
+[[Hey Arnold!]]: The Jungle Movie
 Higglytown Heroes
 House of Mouse
 I Downloaded a Ghost
 I Know That Voice
 [[I'm in the Band]]
 [[Inside Out (2015)]]
-Jackie Chan Adventures
+[[Jackie Chan Adventures]]
 [[Jane the Virgin]]
 Jeff & Some Aliens
 [[Jimmy Neutron]]: Boy Genius
-Jimmy Neutron: Win, Lose and Kaboom
+[[Jimmy Neutron]]: Win, Lose and Kaboom
 [[Johnny Bravo]]
 Justice League: Crisis on Two Earths
 Justice League: Doom
@@ -187,7 +187,7 @@ Randy the Vegetarian Zombie
 [[Reno 911!]] The Hunt for QAnon
 [[Rocket Power]]
 [[Rocko's Modern Life]]
-Rocko's Modern Life: Static Cling
+[[Rocko's Modern Life]]: Static Cling
 [[Rock Paper Scissors]]
 [[Rugrats]]
 Rumble
@@ -205,7 +205,7 @@ Soccer Dog: European Cup
 [[Sofia the First]]
 [[Solar Opposites]]
 [[Space Chimps]]
-Space Chimps 2: Zartog Strikes Back
+[[Space Chimps]] 2: Zartog Strikes Back
 [[Space Jam]]
 Spanish Fly
 Special Agent Oso
@@ -222,7 +222,7 @@ Sword of the Atom
 Taco Shop
 Taina
 Take the 10
-Talking Tom & Friends
+[[Talking Tom & Friends]]
 [[That '70s Show]]
 [[The Adventures of Kid Danger]]
 [[The Adventures of Puss in Boots]]
@@ -238,7 +238,7 @@ The Crossroads of History
 The [[Fairly OddParents]]
 The [[Fairly OddParents]]: A New Wish
 The [[Fairly OddParents]]: Fairly Odder
-The Fairly OddParents in Fairy Idol
+The [[Fairly OddParents]] in Fairy Idol
 The Funhouse Massacre
 The Godson
 [[The Goode Family]]
@@ -269,7 +269,7 @@ The New Woody Woodpecker Show
 [[The Powerpuff Girls]] Movie
 [[The Proud Family]]
 [[The Proud Family - Louder and Prouder]]
-The Proud Family Movie
+[[The Proud Family]] Movie
 The Re-Education of Molly Singer
 The Replacements
 The Rocketeer
@@ -319,11 +319,11 @@ Cars Race-O-Rama
 [[Disney Infinity]]: Marvel Super Heroes
 [[Disney Speedstorm]]
 [[Dune (Franchise)]] - Dune Awakening
-Fairly OddParents: Breakin' da Rules
+[[Fairly OddParents]]: Breakin' da Rules
 [[Flushed Away]]
 GoldenEye: Rogue Agent
-Happy Feet
-Happy Feet Two
+[[Happy Feet]]
+[[Happy Feet]] Two
 Justice League Heroes
 [[Kinect (Game Series)]]: Disneyland Adventures
 [[Kingdom Hearts Franchise]] - Kingdom Hearts III
@@ -331,11 +331,11 @@ Justice League Heroes
 [[Marvel Heroes]]
 Maximo: Ghosts to Glory
 Mike's Monstrous Adventure
-Monsters, Inc.
-Monsters, Inc. Scare Island
-Monsters, Inc. Scream Arena
-Monsters, Inc. Scream Team
-Monsters, Inc. Wreck Room Arcade
+[[Monsters, Inc]].
+[[Monsters, Inc]]. Scare Island
+[[Monsters, Inc]]. Scream Arena
+[[Monsters, Inc]]. Scream Team
+[[Monsters, Inc]]. Wreck Room Arcade
 Nickelodeon 3D Movie Maker
 Nickelodeon All-Star Brawl
 Nickelodeon All-Star Brawl 2
@@ -343,9 +343,9 @@ Nickelodeon Extreme Tennis
 Nickelodeon Kart Racers 3: Slime Speedway
 Nicktoons: Attack of the Toybots
 Nicktoons Unite!
-Open Season
-Planes
-Rocko's Modern Life: Spunky's Dangerous Day
+[[Open Season]]
+[[Planes]]
+[[Rocko's Modern Life]]: Spunky's Dangerous Day
 Rush: A Disney-Pixar Adventure
 [[Saints Row Franchise]] - Saints Row
 Secret Weapons Over Normandy
@@ -359,12 +359,12 @@ Star Warped
 Supreme Commander 2
 [[Teenage Mutant Ninja Turtles Franchise]] - Teenage Mutant Ninja Turtles: Out of the Shadows
 [[The Bard's Tale (Series)]] - The Bard's Tale
-The Sopranos: Road to Respect
+[[The Sopranos]]: Road to Respect
 Titan Quest
 Top Gun: Fire at Will
 [[World of Warcraft]]: Mists of Pandaria
 
-[[Taco Bell]] Commercials (Taco Bell Chihuahua)
+[[Taco Bell]] Commercials ([[Taco Bell]] Chihuahua)
 [[LA Clippers]] Commercial
 [[Bayer]] Aspirin Commercial
 [[Chuck E. Cheese]] Commercials

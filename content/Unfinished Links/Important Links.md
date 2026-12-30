@@ -2,8 +2,8 @@
 publish: true
 permalink: /Unfinished Links/Important Links.md
 created: 2026-06-29T23:51:20.351Z
-modified: 2026-12-29T01:16:19.913Z
-published: 2026-12-29T01:16:19.913Z
+modified: 2026-12-30T11:16:12.148Z
+published: 2026-12-30T11:16:12.148Z
 ---
 
 [[Logan Paul]] > [[Impaulsive]] Podcast > Donald Trump
@@ -32,7 +32,7 @@ Mark Cuban > Movies under **Magnet Releasing / Magnolia Pictures / 2929 Entertai
 
 ---
 
-[[American High Shorts]] > [[Gaydar]] > Jinkx Monsoon > Smosh > Shane Dawson
+[[American High Shorts]] > [[Gaydar]] > [[Jinkx Monsoon]] > Smosh > Shane Dawson
 [[American High Shorts]] > Randall Park >
 [[American High Shorts]] > Grace Reiter > [[Saturday Night Live]] > Trisha Paytas > Shane Dawson
 

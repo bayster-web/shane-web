@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and Cast (Smosh)/Drag Queens and Adjacent/Jinkx Monsoon.md
 created: 2026-07-07T08:12:37.913Z
-modified: 2026-09-05T07:06:13.813Z
-published: 2026-09-05T07:06:13.813Z
+modified: 2026-12-30T11:16:09.933Z
+published: 2026-12-30T11:16:09.933Z
 tags:
   - Smosh
 ---
@@ -11,7 +11,7 @@ tags:
 Waxie Moon in Fallen Jewel
 East of Adin
 Drag Becomes Him
-Trixie Mattel: Moving Parts
+[[Trixie Mattel]]: Moving Parts
 The Queens
 [[Happiest Season]]
 The Jinkx & Dela Holiday Special
@@ -32,13 +32,13 @@ Here & Queer
 [[HouseBroken]]
 [[Krapopolis]]
 [[Late Night with Seth Meyers]]
-Mighty Magiswords
+[[Mighty Magiswords]]
 NewNowNext Awards
 Red Head Redemption
 [[Resident Alien]]
 [[RuPaul's Drag Race]]
-RuPaul's Drag Race All Stars
-RuPaul's Drag Race: Untucked
+[[RuPaul's Drag Race]] All Stars
+[[RuPaul's Drag Race]]: Untucked
 [[Steven Universe]]
 Teenage Euthanasia
 [[The View]]
