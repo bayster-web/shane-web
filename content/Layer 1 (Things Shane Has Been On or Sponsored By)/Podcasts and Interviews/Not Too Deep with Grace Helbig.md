@@ -156,7 +156,7 @@ Lane Moore
 Jane Marie
 Chris Geere
 [[Mitchell Davis]] & Jack Ferry
-[[Joey Graceffa]] & Daniel Prada
+[[Joey Graceffa]] & Daniel Preda
 Lily Marston (Defy Media)
 Barbara Dunkelman ([[Rooster Teeth]])
 Carly Craig

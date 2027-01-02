@@ -2,8 +2,8 @@
 publish: true
 permalink: /Shane Dawson.md
 created: 2026-07-07T08:12:38.423Z
-modified: 2026-12-30T11:14:24.890Z
-published: 2026-12-30T11:14:24.890Z
+modified: 2027-01-02T03:49:51.002Z
+published: 2027-01-02T03:49:51.002Z
 ---
 
 Married to [[Ryland Adams]], with children. Constantly making content and podcasts with each other.
@@ -73,6 +73,7 @@ Married to [[Ryland Adams]], with children. Constantly making content and podcas
 - [[Rosanna Pansino]] (via YouTube collabs)
 - [[Ross Matthews]] (via Shane and Friends podcast)
 - [[Ryan Radis]] (via Not Cool, and short film I Hate Myselfie 2)
+- [[Safiya Nygaard]] (via collabs, https://www.youtube.com/watch?v=OCCKNCvNbkc / https://www.youtube.com/watch?v=XSE4hHvNnV4)
 - [[Scott Chernoff]] (via Shane Dawson TV videos, "Santa's Dead: A Love Story", and "HOT TEENS GONE WILD ON DEGRASSI!")
 - [[Shanna Malcolm]] (via so many of his videos, [[Smiley]], and being ex-friends with him)
 - [[Steve-O]] (via Shane and Friends podcast, as well as Shane being on the [[Steve-O's Wild Ride!]] Podcast)

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Projects (Connections from Direct Links)/Other (Companies and Software)/Fast Food and Restaurants/Dominos.md
 created: 2026-07-07T08:12:35.551Z
-modified: 2026-12-14T04:10:21.693Z
-published: 2026-12-14T04:10:21.693Z
+modified: 2027-01-01T10:16:44.352Z
+published: 2027-01-01T10:16:44.352Z
 tags:
   - ShaneLinks
 ---

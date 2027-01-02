@@ -2,8 +2,8 @@
 publish: true
 permalink: /Layer 2 - Celebrities and YouTubers (Brittany Broski's Royal Court)/Actors and Models/Nicholas Hoult.md
 created: 2026-07-07T08:12:38.197Z
-modified: 2026-12-30T10:57:44.650Z
-published: 2026-12-30T10:57:44.650Z
+modified: 2027-01-02T02:06:19.815Z
+published: 2027-01-02T02:06:19.815Z
 tags:
   - RoyalCourt
 ---
@@ -53,7 +53,7 @@ The Current War
 The Favourite
 [[Garfield Franchise]] - The Garfield Movie
 The Great
-[[The Menu]]
+[[The Menu (Movie)]]
 The Order
 [[The Rolling Stones]] Music Video (Mess It Up)
 The Ruth Rendell Mysteries

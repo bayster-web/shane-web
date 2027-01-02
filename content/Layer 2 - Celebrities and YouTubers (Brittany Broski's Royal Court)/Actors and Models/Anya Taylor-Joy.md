@@ -15,7 +15,7 @@ Here Are the Young Men
 [[X-Men (Live-Action Film Series)]] - The New Mutants
 Last Night in Soho
 The Northman
-[[The Menu]]
+[[The Menu (Movie)]]
 Amsterdam
 [[The Super Mario Bros. Movie]]
 [[Dune (Franchise)]] - Dune: Part Two
